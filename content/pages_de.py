@@ -1,5 +1,5 @@
-# Deutsche Inhaltsseiten für collagebuilder.app (siehe PAGES_SPEC.md). Die App-Oberfläche ist Englisch;
-# UI-Begriffe und Stilnamen bleiben englisch. Nur Fakten aus dem Spec, keine Preise, Bewertungen oder Nutzerzahlen.
+# Deutsche Inhaltsseiten für collagebuilder.app (siehe PAGES_SPEC.md). Die App-Oberfläche ist auf Deutsch übersetzt;
+# UI-Begriffe und Stilnamen folgen den deutschen App-Labels (strings.xml). Nur Fakten aus dem Spec, keine Preise, Bewertungen oder Nutzerzahlen.
 
 PAGES = [
 dict(key="photo-grid", kind="k1", lang="de", path="/de/collagen/fotogitter/",
@@ -29,12 +29,12 @@ dict(key="photo-grid", kind="k1", lang="de", path="/de/collagen/fotogitter/",
 <p>Ein schmaler weißer Abstand zwischen den Zellen lässt die Fotos atmen und wirkt modern. Ohne Abstand entsteht ein dichter Mosaik-Look, der bei sehr vielen Bildern gut aussieht, bei wenigen aber schnell unruhig wird. Ein Außenrand in gleicher Breite rahmt das Ganze ein, ähnlich wie ein Passepartout. Abgerundete Ecken machen das Raster weicher und verspielter, ideal für Kinder- oder Tierfotos; eckige Zellen wirken sachlicher.</p>
 <h2>So erstellst du ein Fotogitter in der App</h2>
 <ol>
-<li>Öffne Collage Builder und tippe auf dem Startbildschirm im Bereich CREATE auf Grid.</li>
+<li>Öffne Collage Builder und tippe unten auf den orangen Plus-Button. Im Blatt „Erstellen“ wählst du unter „Wähle, wie du starten möchtest“ die Kachel Raster.</li>
 <li>Wähle deine Fotos aus, 1 bis 100 sind möglich. Die App verteilt sie automatisch ausgewogen auf die Zellen.</li>
 <li>Probiere verschiedene Layouts aus und stelle Abstände, Ränder und abgerundete Ecken ein.</li>
 <li>Halte ein Foto lange gedrückt, um es mit einem anderen zu tauschen. Innerhalb jeder Zelle kannst du verschieben und zoomen, bis der Bildausschnitt stimmt.</li>
-<li>Über Adjust und Filters gleichst du Helligkeit und Farben an, damit die Bilder zusammenpassen.</li>
-<li>Tippe auf Export, wähle Format und Größe und speichere die Collage.</li>
+<li>Über „Anpassen“ und „Filter“ gleichst du Helligkeit und Farben an, damit die Bilder zusammenpassen.</li>
+<li>Tippe auf „Exportieren“, wähle Format und Größe und speichere die Collage.</li>
 </ol>
 <h2>Exportieren für Feed und Druck</h2>
 <p>Für soziale Netzwerke reicht meist Standard mit 1080×1350 im Hochformat 4:5 oder ein Quadrat mit 1080×1080. Diese Empfehlungen der Plattformen können sich ändern, prüfe sie daher kurz vor dem Posten. Für den Druck solltest du größer exportieren: Mit 300 DPI braucht ein Abzug im A4-Format etwa 2480×3508 Pixel. Exporte über 2160 px sind in der App Teil von Pro. JPEG ist der gute Allrounder, PNG lohnt sich bei Text und Grafiken, PDF eignet sich zum Drucken.</p>
@@ -46,12 +46,12 @@ dict(key="photo-grid", kind="k1", lang="de", path="/de/collagen/fotogitter/",
      related=["freestyle-collage", "collage-design-tips", "collage-sizes-for-social-media"]),
 
 dict(key="freestyle-collage", kind="k1", lang="de", path="/de/collagen/freestyle-collage/",
-     title="Freestyle-Collage: Fotos frei anordnen mit Ebenen und Text",
+     title="Freistil-Collage: Fotos frei anordnen mit Ebenen und Text",
      desc="Freie Fotocollage gestalten: Bilder auf Ebenen platzieren, drehen und maskieren, dazu Schatten, Text, Sticker und Papierhintergrund. So gelingt der Look.",
-     h1="Freestyle-Collage: Fotos frei anordnen",
-     intro="Bei der Freestyle-Collage bestimmst du selbst, wo jedes Foto liegt, wie groß es ist und was darüber oder darunter liegt. Das Ergebnis wirkt persönlicher und lebendiger als ein starres Raster.",
+     h1="Freistil-Collage: Fotos frei anordnen",
+     intro="Bei der Freistil-Collage bestimmst du selbst, wo jedes Foto liegt, wie groß es ist und was darüber oder darunter liegt. Das Ergebnis wirkt persönlicher und lebendiger als ein starres Raster.",
      img="freestyle",
-     body="""<h2>Was eine Freestyle-Collage ist</h2>
+     body="""<h2>Was eine Freistil-Collage ist</h2>
 <p>Eine freie Collage funktioniert wie ein Tisch voller Abzüge, die du nach Gefühl verschiebst. Fotos dürfen sich überlappen, schräg liegen, unterschiedlich groß sein und von Text, Formen oder Stickern begleitet werden. Statt eines festen Gitters arbeitest du mit Ebenen: Was oben liegt, verdeckt, was darunter liegt. So entstehen Seiten, die an Fotoalben, Pinnwände oder Magazinlayouts erinnern.</p>
 <h2>Wofür sich der freie Stil eignet</h2>
 <ul>
@@ -63,34 +63,34 @@ dict(key="freestyle-collage", kind="k1", lang="de", path="/de/collagen/freestyle
 <h2>Die Werkzeuge im Überblick</h2>
 <ol class="checks">
 <li><b>Ebenen und Gruppen</b> Ordne Fotos, Text und Sticker übereinander an und fasse zusammengehörige Elemente zu Gruppen zusammen, damit du sie gemeinsam verschieben kannst.</li>
-<li><b>Hilfslinien und Einrasten</b> Alignment Guides und Snapping helfen, Elemente bündig auszurichten, auch wenn das Layout locker aussehen soll.</li>
-<li><b>Masken</b> Mit Mask gibst du einem Foto eine andere Form, etwa einen Kreis oder ein Rechteck mit weichen Ecken.</li>
+<li><b>Hilfslinien und Einrasten</b> Hilfslinien und das Einrasten helfen, Elemente bündig auszurichten, auch wenn das Layout locker aussehen soll.</li>
+<li><b>Masken</b> Mit „Maske“ gibst du einem Foto eine andere Form, etwa einen Kreis oder ein Rechteck mit weichen Ecken.</li>
 <li><b>Rahmen und Schatten</b> Ein weißer Rahmen mit weichem Schatten lässt ein Foto wie einen echten Abzug wirken.</li>
 <li><b>Text, Sticker, Formen</b> Überschriften in schönen Schriften, kleine Sticker und Formen setzen Akzente.</li>
 <li><b>Papierhintergründe</b> Eine Papierstruktur macht aus der digitalen Seite eine Albumseite.</li>
 </ol>
-<h2>So baust du eine Freestyle-Collage in der App</h2>
+<h2>So baust du eine Freistil-Collage in der App</h2>
 <ol>
-<li>Tippe in Collage Builder auf dem Startbildschirm unter CREATE auf Freestyle.</li>
+<li>Tippe in Collage Builder unten auf den orangen Plus-Button und wähle im Blatt „Erstellen“ die Kachel Freistil.</li>
 <li>Wähle ein Format, zum Beispiel 4:5 für den Feed oder 9:16 für eine Story, und lege einen Hintergrund fest.</li>
 <li>Füge deine Fotos hinzu. Beginne mit dem wichtigsten Bild und gib ihm die größte Fläche.</li>
 <li>Platziere die übrigen Fotos rundherum, drehe einzelne leicht und nutze die Hilfslinien, damit Abstände ungefähr gleich bleiben.</li>
-<li>Ergänze Text und Sticker sparsam. Über das Ebenen-Symbol im Editor änderst du die Reihenfolge.</li>
-<li>Prüfe das Ganze verkleinert und tippe dann auf Export.</li>
+<li>Ergänze Text und Sticker sparsam. Über „Ebenen“ im Editor änderst du die Reihenfolge.</li>
+<li>Prüfe das Ganze verkleinert und tippe dann auf „Exportieren“.</li>
 </ol>
 <h2>Gestaltungstipps für freie Layouts</h2>
 <p>Frei heißt nicht beliebig. Lege ein Hauptmotiv fest und ordne alles andere darum herum an. Drei bis sieben Fotos sind meist genug, mehr wirkt schnell überladen. Halte die Drehung klein, wenige Grad reichen für einen lässigen Look. Wiederhole Abstände und Rahmenbreiten, dann wirkt selbst eine verspielte Seite durchdacht. Bei Schrift gilt: höchstens zwei Schriftarten, eine für den Titel und eine für kurze Texte.</p>
 <p>Lass bewusst leere Fläche. Weißraum ist kein verschenkter Platz, sondern gibt den Fotos Bühne. Und achte auf Blickrichtungen: Wenn eine Person nach rechts schaut, sollte sie eher links auf der Seite liegen, damit der Blick ins Bild führt.</p>
 <h2>Export</h2>
-<p>Für Social Media genügt meist die Standardgröße. Hast du viel feinen Text oder willst die Seite drucken, wähle eine höhere Auflösung und PNG oder PDF. Dein Entwurf bleibt unter Projects gespeichert, sodass du später weiter daran arbeiten kannst. Über die Suche und die Sortierung nach Recent, Name oder Favorites findest du ihn schnell wieder.</p>""",
-     faq=[("Was ist der Unterschied zwischen Grid und Freestyle?", "Grid ordnet Fotos automatisch in einem Raster an. In Freestyle platzierst du jedes Foto selbst auf Ebenen und kannst überlappen, drehen, maskieren und Text oder Sticker hinzufügen."),
-          ("Wie viele Fotos kann ich in Freestyle verwenden?", "So viele, wie du möchtest. Für ein ruhiges Ergebnis empfehlen sich meist drei bis sieben Fotos pro Seite."),
-          ("Kann ich die Collage später weiterbearbeiten?", "Ja. Deine Designs bleiben unter Projects gespeichert, und du kannst sie jederzeit wieder öffnen.")],
+<p>Für Social Media genügt meist die Standardgröße. Hast du viel feinen Text oder willst die Seite drucken, wähle eine höhere Auflösung und PNG oder PDF. Dein Entwurf bleibt unter „Projekte“ gespeichert, sodass du später weiter daran arbeiten kannst. Über die Suche und die Sortierung nach „Zuletzt“, „Name“ oder „Favoriten“ findest du ihn schnell wieder.</p>""",
+     faq=[("Was ist der Unterschied zwischen Raster und Freistil?", "Raster ordnet Fotos automatisch in Zellen an. Im Freistil platzierst du jedes Foto selbst auf Ebenen und kannst überlappen, drehen, maskieren und Text oder Sticker hinzufügen."),
+          ("Wie viele Fotos kann ich im Freistil verwenden?", "So viele, wie du möchtest. Für ein ruhiges Ergebnis empfehlen sich meist drei bis sieben Fotos pro Seite."),
+          ("Kann ich die Collage später weiterbearbeiten?", "Ja. Deine Designs bleiben unter „Projekte“ gespeichert, und du kannst sie jederzeit wieder öffnen.")],
      related=["scrapbook-collage", "moodboard", "photo-grid"]),
 
 dict(key="smart-collage", kind="k1", lang="de", path="/de/collagen/smart-collage/",
      title="Smart Collage: Automatisch passende Collage-Layouts finden",
-     desc="Smart Collage analysiert deine Fotos auf dem Gerät und sortiert Designs in elf Stilen wie Minimal oder Cinematic. So nutzt du Shuffle und Use best richtig.",
+     desc="Smart Collage analysiert deine Fotos auf dem Gerät und sortiert Designs in elf Stilen wie Minimal oder Filmisch. So nutzt du „Zufällig mischen“ und „Bestes verwenden“ richtig.",
      h1="Smart Collage: Layouts, die zu deinen Fotos passen",
      intro="Smart Collage nimmt dir die Suche nach dem passenden Layout ab. Du wählst Fotos, und die App schlägt fertig gestaltete Designs vor, sortiert danach, wie gut sie zu deinen Bildern passen.",
      img="smart",
@@ -102,10 +102,10 @@ dict(key="smart-collage", kind="k1", lang="de", path="/de/collagen/smart-collage
 <ul>
 <li><b>Minimal:</b> viel Weißraum, wenige Fotos, ruhige Wirkung.</li>
 <li><b>Editorial:</b> klare Typografie und Layouts wie aus einer Reportage.</li>
-<li><b>Magazine:</b> Titelseiten-Optik mit großem Hauptbild.</li>
-<li><b>Cinematic:</b> breite, filmische Formate mit dunkler Stimmung.</li>
+<li><b>Magazin:</b> Titelseiten-Optik mit großem Hauptbild.</li>
+<li><b>Filmisch:</b> breite, filmische Formate mit dunkler Stimmung.</li>
 <li><b>Polaroid:</b> Sofortbild-Rahmen mit weißem Rand.</li>
-<li><b>Fashion und Luxury:</b> elegante Layouts für Outfits, Produkte oder besondere Anlässe.</li>
+<li><b>Mode und Luxus:</b> elegante Layouts für Outfits, Produkte oder besondere Anlässe.</li>
 </ul>
 <h2>Welche Fotos gut funktionieren</h2>
 <ol class="checks">
@@ -116,23 +116,23 @@ dict(key="smart-collage", kind="k1", lang="de", path="/de/collagen/smart-collage
 </ol>
 <h2>So nutzt du Smart Collage</h2>
 <ol>
-<li>Öffne Collage Builder und tippe auf dem Startbildschirm bei „Smart Collage — Pick photos, get designed layouts in seconds“ auf Try it.</li>
+<li>Öffne Collage Builder und tippe auf dem Startbildschirm bei „Smart Collage – Fotos wählen, in Sekunden gestaltete Layouts erhalten“ auf „Ausprobieren“. Alternativ öffnest du mit dem orangen Plus-Button das Blatt „Erstellen“, in dem Smart Collage ganz oben steht.</li>
 <li>Wähle deine Fotos aus.</li>
-<li>Du siehst die Ergebnisse mit dem Hinweis „Ranked by how well each layout fits your photos. Tap one to edit.“ Ganz vorn steht der Vorschlag mit dem Label Best match, zum Beispiel ein Cinematic-Layout.</li>
-<li>Gefällt dir keiner der Vorschläge, tippe auf Shuffle und lass dir neue Varianten zeigen.</li>
-<li>Tippe auf ein Design oder direkt auf Use best, um es im Editor zu öffnen.</li>
+<li>Du siehst die Ergebnisse, sortiert danach, wie gut jedes Layout zu deinen Fotos passt. Ganz vorn steht der Vorschlag mit dem Label „Beste Übereinstimmung“, zum Beispiel ein Layout im Stil Filmisch.</li>
+<li>Gefällt dir keiner der Vorschläge, tippe auf „Zufällig mischen“ und lass dir neue Varianten zeigen.</li>
+<li>Tippe auf ein Design oder direkt auf „Bestes verwenden“, um es im Editor zu öffnen.</li>
 <li>Passe Bildausschnitte, Filter und Text an und exportiere wie gewohnt.</li>
 </ol>
 <h2>Tipps für bessere Vorschläge</h2>
-<p>Gib Smart Collage eine durchdachte Auswahl statt aller Fotos des Tages. Fünf bis zehn starke Bilder ergeben in der Regel stimmigere Designs als dreißig ähnliche. Sortiere Doppelte vorher aus und behalte von einer Serie nur das beste Bild. Wenn ein Stil dir gefällt, aber ein Foto nicht passt, öffne das Design und tausche das Bild im Editor über Replace aus.</p>
-<p>Nutze die Vorschläge auch als Inspiration. Manchmal zeigt ein Magazine- oder Editorial-Layout eine Anordnung, auf die du selbst nicht gekommen wärst, und du kannst sie danach in Freestyle weiterentwickeln.</p>
+<p>Gib Smart Collage eine durchdachte Auswahl statt aller Fotos des Tages. Fünf bis zehn starke Bilder ergeben in der Regel stimmigere Designs als dreißig ähnliche. Sortiere Doppelte vorher aus und behalte von einer Serie nur das beste Bild. Wenn ein Stil dir gefällt, aber ein Foto nicht passt, öffne das Design und tausche das Bild im Editor über „Ersetzen“ aus.</p>
+<p>Nutze die Vorschläge auch als Inspiration. Manchmal zeigt ein Magazin- oder Editorial-Layout eine Anordnung, auf die du selbst nicht gekommen wärst, und du kannst sie danach im Freistil weiterentwickeln.</p>
 <h2>Smart Collage und Pro</h2>
 <p>Smart Collage gehört zu den Funktionen von Collage Builder Pro, dem optionalen Abo. Neue Abonnenten können bei der wöchentlichen Variante, sofern berechtigt, drei Tage kostenlos testen.</p>
 <h2>Häufige Stolpersteine</h2>
 <p>Wirken die Vorschläge unpassend, liegt es oft an der Auswahl. Sehr dunkle Bilder, viele fast identische Aufnahmen oder Screenshots zwischen echten Fotos machen es schwer, ein stimmiges Design zu finden. Entferne solche Bilder und starte neu. Auch ein einzelnes Querformat zwischen lauter Hochformaten kann die Auswahl einschränken. Hast du ein Design gefunden, das fast perfekt ist, lohnt sich der Feinschliff im Editor: Bildausschnitt in der Zelle verschieben, einen Filter mit geringer Intensität über alle Fotos legen und die Ränder prüfen. So wird aus dem automatischen Vorschlag schnell ein Design, das sich nach dir anfühlt.</p>""",
      faq=[("Werden meine Fotos für Smart Collage hochgeladen?", "Nein. Gesichter, Motive, Schärfe, Ausrichtung und Farbe werden direkt auf deinem Gerät gemessen. Die Fotos verlassen dein Handy nicht."),
-          ("Was macht Shuffle?", "Shuffle erzeugt neue Varianten aus deinen Fotos, wenn dir die aktuellen Vorschläge nicht gefallen. Mit Use best öffnest du den bestplatzierten Vorschlag direkt im Editor."),
-          ("Welche Stile gibt es?", "Insgesamt elf, darunter Minimal, Editorial, Magazine, Cinematic, Polaroid, Fashion und Luxury.")],
+          ("Was macht „Zufällig mischen“?", "„Zufällig mischen“ erzeugt neue Varianten aus deinen Fotos, wenn dir die aktuellen Vorschläge nicht gefallen. Mit „Bestes verwenden“ öffnest du den bestplatzierten Vorschlag direkt im Editor."),
+          ("Welche Stile gibt es?", "Insgesamt elf, darunter Minimal, Editorial, Magazin, Filmisch, Polaroid, Mode und Luxus.")],
      related=["magazine-collage", "choosing-photos-for-a-collage", "photo-grid"]),
 
 dict(key="instagram-carousel", kind="k1", lang="de", path="/de/collagen/instagram-karussell/",
@@ -160,11 +160,11 @@ dict(key="instagram-carousel", kind="k1", lang="de", path="/de/collagen/instagra
 </table></div>
 <h2>So erstellst du ein Karussell in der App</h2>
 <ol>
-<li>Tippe in Collage Builder auf dem Startbildschirm unter CREATE auf Carousel.</li>
-<li>Lege die Anzahl der Slides und das Format fest.</li>
+<li>Tippe in Collage Builder unten auf den orangen Plus-Button und wähle im Blatt „Erstellen“ die Kachel Karussell („Ein nahtloses Design über wischbare Posts hinweg“).</li>
+<li>Lege unter „Slides“ die Anzahl der Slides und das Format fest.</li>
 <li>Platziere deine Fotos auf der durchgehenden Fläche. Lass bewusst ein Bild über eine Slide-Kante laufen, das ist der Effekt, der zum Wischen einlädt.</li>
 <li>Ergänze einen Titel auf der ersten Slide und bei Bedarf Sticker oder Formen als verbindende Elemente.</li>
-<li>Tippe auf Export. Die App speichert die Slides einzeln und in der richtigen Reihenfolge; als ZIP hast du alle Dateien zusammen.</li>
+<li>Tippe auf „Exportieren“. Das Design läuft über alle Slides, und jede Slide wird der Reihe nach als eigenes Bild exportiert; mit „Als ZIP bündeln“ hast du alle Dateien zusammen.</li>
 </ol>
 <h2>Tipps für ein Karussell, das funktioniert</h2>
 <ol class="checks">
@@ -180,7 +180,7 @@ dict(key="instagram-carousel", kind="k1", lang="de", path="/de/collagen/instagra
 <p>Der Klassiker ist eine erste Slide ohne klares Motiv, etwa nur ein Stück Himmel, weil das Panorama zufällig dort beginnt. Plane deshalb zuerst Slide 1 und baue den Rest darum herum. Ebenfalls häufig: zu viele kleine Fotos auf einer Fläche. Auf dem Handy sieht jede Slide nur so groß aus wie ein einzelner Beitrag, also sollte jedes Foto mindestens ein Viertel der Slide einnehmen. Und vergiss nicht, dass Plattformen am Rand oft Bedienelemente einblenden. Halte wichtige Details deshalb etwas vom äußeren Rand entfernt, dann bleibt alles sichtbar, egal auf welchem Gerät der Beitrag angesehen wird.</p>""",
      faq=[("Warum passen meine Slides beim Wischen nicht zusammen?", "Meist hat die Plattform ein Bild zugeschnitten, weil die Slides nicht exakt gleich groß waren. Achte darauf, dass alle Slides dasselbe Format haben, und lade sie in der richtigen Reihenfolge hoch."),
           ("Wie viele Slides sind sinnvoll?", "Drei bis fünf Slides funktionieren für die meisten Geschichten gut. Mehr lohnt sich bei Anleitungen oder Rückblicken."),
-          ("Kann ich auch ein einzelnes Panorama teilen?", "Ja. Für ein einzelnes breites Bild gibt es auf dieser Website einen kostenlosen Karussell-Teiler im Browser. Mehrere Fotos mit Text gestaltest du in der App mit Carousel.")],
+          ("Kann ich auch ein einzelnes Panorama teilen?", "Ja. Für ein einzelnes breites Bild gibt es auf dieser Website einen kostenlosen Karussell-Teiler im Browser. Mehrere Fotos mit Text gestaltest du in der App mit Karussell.")],
      related=["collage-sizes-for-social-media", "travel-collage", "year-in-review"]),
 
 dict(key="before-and-after", kind="k1", lang="de", path="/de/collagen/vorher-nachher-bild/",
@@ -201,8 +201,8 @@ dict(key="before-and-after", kind="k1", lang="de", path="/de/collagen/vorher-nac
 <h2>Die drei Layouts</h2>
 <div class="table-scroll"><table>
 <tr><th>Layout</th><th>Passt zu</th><th>Hinweis</th></tr>
-<tr><td>Side by side</td><td>Hochformat-Fotos, Personen, Pflanzen</td><td>Der Klassiker, gut lesbar im Feed</td></tr>
-<tr><td>Stacked</td><td>Querformat-Fotos, Räume, Landschaften</td><td>Übereinander, ideal für Stories im Format 9:16</td></tr>
+<tr><td>Nebeneinander</td><td>Hochformat-Fotos, Personen, Pflanzen</td><td>Der Klassiker, gut lesbar im Feed</td></tr>
+<tr><td>Gestapelt</td><td>Querformat-Fotos, Räume, Landschaften</td><td>Übereinander, ideal für Stories im Format 9:16</td></tr>
 <tr><td>Diagonal</td><td>Gleiche Perspektive, starke Unterschiede</td><td>Wirkt dynamisch, braucht exakt deckungsgleiche Fotos</td></tr>
 </table></div>
 <h2>Die wichtigste Regel: gleiche Perspektive</h2>
@@ -210,27 +210,27 @@ dict(key="before-and-after", kind="k1", lang="de", path="/de/collagen/vorher-nac
 <p>Fast genauso wichtig ist das Licht. Ein dunkles Vorher-Foto am Abend neben einem sonnigen Nachher-Foto am Mittag wirkt unfair, weil der Unterschied teilweise nur vom Licht kommt. Ehrliche Vergleiche entstehen zur gleichen Tageszeit und bei ähnlichem Wetter.</p>
 <h2>So erstellst du den Vergleich in der App</h2>
 <ol>
-<li>Öffne in Collage Builder die Funktion Before & After und wähle zuerst das Vorher-, dann das Nachher-Foto.</li>
-<li>Die Fotos erscheinen mit den Labels BEFORE und AFTER und einem Griff in der Mitte. Wie der Hinweis „Drag the handle to compare.“ sagt, ziehst du ihn hin und her, um die Bilder zu vergleichen.</li>
-<li>Wähle das Layout: Side by side, Stacked oder Diagonal.</li>
-<li>Hast du die Reihenfolge vertauscht, tippe auf Swap order.</li>
-<li>Für weitere Anpassungen wie Text oder Filter tippe auf Open in editor.</li>
-<li>Exportiere das Ergebnis über Export.</li>
+<li>Tippe in Collage Builder unten auf den orangen Plus-Button und wähle im Blatt „Erstellen“ die Kachel „Vorher & Nachher“ („Zwei Fotos nebeneinander vergleichen“). Wähle zuerst das Vorher-, dann das Nachher-Foto.</li>
+<li>Die Fotos erscheinen mit den Beschriftungen „Vorher“ und „Nachher“ und einem Vergleichsregler in der Mitte. Ziehe den Griff hin und her, um die Bilder zu vergleichen. Die Beschriftungen lassen sich im Editor bearbeiten.</li>
+<li>Wähle das Layout: „Nebeneinander“, „Gestapelt“ oder „Diagonal“.</li>
+<li>Hast du die Reihenfolge vertauscht, tippe auf „Reihenfolge tauschen“.</li>
+<li>Für weitere Anpassungen wie Text oder Filter tippe auf „Im Editor öffnen“.</li>
+<li>Exportiere das Ergebnis über „Exportieren“.</li>
 </ol>
 <h2>Tipps für einen starken Vergleich</h2>
 <ol class="checks">
 <li><b>Ausschnitt angleichen</b> Verschiebe und zoome die Fotos, bis wichtige Linien wie Boden, Horizont oder Tischkante auf gleicher Höhe liegen.</li>
-<li><b>Nachher nicht übertreiben</b> Wenn du das Nachher-Foto mit starkem Filter bearbeitest, wirkt der Vergleich unglaubwürdig. Kleine Korrekturen mit Adjust genügen.</li>
+<li><b>Nachher nicht übertreiben</b> Wenn du das Nachher-Foto mit starkem Filter bearbeitest, wirkt der Vergleich unglaubwürdig. Kleine Korrekturen mit „Anpassen“ genügen.</li>
 <li><b>Labels lesbar halten</b> Die Beschriftungen sollten auch auf dem Handy klein noch lesbar sein.</li>
-<li><b>Hochformat für Social Media</b> Side by side im Format 4:5 oder Stacked im Format 9:16 nutzt die Bildschirmfläche am besten.</li>
+<li><b>Hochformat für Social Media</b> „Nebeneinander“ im Format 4:5 oder „Gestapelt“ im Format 9:16 nutzt die Bildschirmfläche am besten.</li>
 </ol>
 <h2>Fotos von anderen Personen</h2>
 <p>Zeigt dein Vergleich andere Menschen, etwa vor und nach einem Friseurbesuch, frag sie vorher, ob du das Bild teilen darfst. Verwende nur Fotos, an denen du die Rechte hast.</p>
 <h2>Speichern und weiterverwenden</h2>
 <p>Ein Vorher-nachher-Bild entsteht oft über Wochen. Speichere dein Vorher-Foto deshalb gleich nach der Aufnahme in einem eigenen Album, damit du es später schnell findest. Ist der Vergleich fertig, exportiere ihn im passenden Format für die Plattform, auf der du ihn zeigen willst, und behalte zusätzlich eine Version in hoher Auflösung.</p>""",
-     faq=[("Welches Layout ist für Vorher-nachher am besten?", "Für Hochformat-Fotos eignet sich Side by side, für Querformate wie Räume Stacked. Diagonal wirkt dynamisch, braucht aber Fotos mit exakt gleicher Perspektive."),
-          ("Ich habe die Fotos falsch herum gewählt. Was nun?", "Tippe auf Swap order, dann tauschen Vorher- und Nachher-Foto die Plätze."),
-          ("Kann ich Text zum Vergleich hinzufügen?", "Ja. Über Open in editor gelangst du in den Editor und kannst dort Text, Filter und Rahmen ergänzen.")],
+     faq=[("Welches Layout ist für Vorher-nachher am besten?", "Für Hochformat-Fotos eignet sich „Nebeneinander“, für Querformate wie Räume „Gestapelt“. Diagonal wirkt dynamisch, braucht aber Fotos mit exakt gleicher Perspektive."),
+          ("Ich habe die Fotos falsch herum gewählt. Was nun?", "Tippe auf „Reihenfolge tauschen“, dann tauschen Vorher- und Nachher-Foto die Plätze."),
+          ("Kann ich Text zum Vergleich hinzufügen?", "Ja. Über „Im Editor öffnen“ gelangst du in den Editor und kannst dort Text, Filter und Rahmen ergänzen.")],
      related=["photo-stitching", "collage-design-tips", "baby-month-by-month"]),
 
 dict(key="moodboard", kind="k1", lang="de", path="/de/collagen/moodboard-erstellen/",
@@ -260,16 +260,16 @@ dict(key="moodboard", kind="k1", lang="de", path="/de/collagen/moodboard-erstell
 <p>Weniger ist mehr. Zehn bis fünfzehn Bilder reichen meist völlig. Wenn ein Foto nicht klar zur Stimmung beiträgt, fliegt es raus, auch wenn es schön ist.</p>
 <h2>So erstellst du ein Moodboard in der App</h2>
 <ol>
-<li>Öffne Collage Builder und suche unter Templates nach einer Vorlage für Moodboards, oder starte mit Freestyle für volle Freiheit.</li>
+<li>Tippe in Collage Builder unten auf den orangen Plus-Button und wähle im Blatt „Erstellen“ die Kachel Moodboard („Fotos mit einer daraus abgeleiteten Palette“). Alternativ findest du unter „Vorlagen“ die Kategorie Moodboard, oder du startest mit Freistil für volle Freiheit.</li>
 <li>Füge dein Hauptbild hinzu und platziere es groß, zum Beispiel oben links oder in der Mitte.</li>
 <li>Ordne Detailfotos und Texturen darum herum an. Die Hilfslinien helfen dir, Abstände gleichmäßig zu halten.</li>
-<li>Ergänze eine Farbpalette mit Farbfeldern aus deinen Bildern. Moodboards mit Paletten sind in der App vorgesehen.</li>
+<li>Im Moodboard erscheint automatisch die „Palette aus deinen Fotos“. In anderen Designs ziehst du die Farben im Editor über „Palette“ heraus und tippst auf eine Farbe, um sie auf den Hintergrund anzuwenden.</li>
 <li>Setze ein bis drei Stichworte in einer schlichten Schrift.</li>
 <li>Exportiere als PNG für scharfe Farbfelder und Text oder als PDF, wenn du das Board ausdrucken oder weitergeben willst.</li>
 </ol>
 <h2>Layout-Tipps</h2>
 <p>Ordne ähnliche Farben nebeneinander an, dann wirkt das Board ruhig. Kontraste setzt du bewusst als Akzent, nicht zufällig. Ein heller, neutraler Hintergrund lässt die Bilder sprechen; ein Papierhintergrund gibt dem Board einen handgemachten Charakter. Für die Arbeit am Handy passt das Hochformat 4:5 oder 9:16, für Präsentationen am Laptop das Querformat 16:9.</p>
-<p>Und schließlich: Ein Moodboard darf sich verändern. Speichere es unter Projects, öffne es nach ein paar Tagen erneut und prüfe, ob es die Stimmung noch trifft. Oft fällt erst dann auf, welches Bild nicht passt.</p>""",
+<p>Und schließlich: Ein Moodboard darf sich verändern. Speichere es unter „Projekte“, öffne es nach ein paar Tagen erneut und prüfe, ob es die Stimmung noch trifft. Oft fällt erst dann auf, welches Bild nicht passt.</p>""",
      faq=[("Wie viele Bilder braucht ein Moodboard?", "Meist reichen zehn bis fünfzehn Bilder plus eine Farbpalette mit drei bis sechs Farben. Weniger, aber treffende Bilder wirken klarer."),
           ("Welches Format eignet sich?", "Für das Handy Hochformat 4:5 oder 9:16, für Präsentationen am Bildschirm Querformat 16:9. Zum Drucken empfiehlt sich PDF."),
           ("Darf ich Bilder aus dem Internet verwenden?", "Für ein privates Board zur Ideensammlung ja, öffentlich teilen solltest du nur Bilder, an denen du die Rechte hast. Am besten wirken ohnehin eigene Fotos.")],
@@ -282,7 +282,7 @@ dict(key="photo-stitching", kind="k1", lang="de", path="/de/collagen/fotos-zusam
      intro="Manchmal brauchst du keine aufwendige Collage, sondern einfach zwei oder mehr Bilder in einem. Beim Zusammenfügen werden Fotos ohne Umwege aneinandergesetzt.",
      img="quiet-pair",
      body="""<h2>Was Fotos zusammenfügen bedeutet</h2>
-<p>Beim Zusammenfügen, englisch Photo Stitching, entstehen aus mehreren Bildern ein einziges langes oder breites Bild. Die Fotos liegen direkt aneinander, oben und unten oder links und rechts, ohne verspieltes Layout. Das Ergebnis ist schlicht, aber praktisch: eine Datei statt vieler, die sich leicht verschicken, posten oder ausdrucken lässt.</p>
+<p>Beim Zusammenfügen, englisch Photo Stitching und in Collage Builder „Naht“ genannt, entsteht aus mehreren Bildern ein einziges langes oder breites Bild. Die Fotos liegen direkt aneinander, oben und unten oder links und rechts, ohne verspieltes Layout. Das Ergebnis ist schlicht, aber praktisch: eine Datei statt vieler, die sich leicht verschicken, posten oder ausdrucken lässt.</p>
 <h2>Typische Anwendungen</h2>
 <ul>
 <li><b>Lange Screenshots:</b> Ein Chatverlauf, eine Wegbeschreibung oder eine Bestellbestätigung über mehrere Bildschirme.</li>
@@ -294,23 +294,23 @@ dict(key="photo-stitching", kind="k1", lang="de", path="/de/collagen/fotos-zusam
 <h2>Nebeneinander oder untereinander?</h2>
 <div class="table-scroll"><table>
 <tr><th>Richtung</th><th>Gut für</th><th>Beachten</th></tr>
-<tr><td>Untereinander</td><td>Screenshots, Rezepte, Fotostreifen, Stories</td><td>Gleiche Breite für alle Bilder, damit keine Ränder entstehen</td></tr>
-<tr><td>Nebeneinander</td><td>Panoramen, Vergleiche, Paar-Fotos</td><td>Gleiche Höhe und ähnlicher Horizont</td></tr>
+<tr><td>Untereinander („Vertikal“)</td><td>Screenshots, Rezepte, Fotostreifen, Stories</td><td>Gleiche Breite für alle Bilder, damit keine Ränder entstehen</td></tr>
+<tr><td>Nebeneinander („Horizontal“)</td><td>Panoramen, Vergleiche, Paar-Fotos</td><td>Gleiche Höhe und ähnlicher Horizont</td></tr>
 </table></div>
 <p>Untereinander gesetzte Bilder werden schnell sehr lang. Für Messenger ist das kein Problem, für einen Feed-Beitrag eher schon, weil Plattformen extreme Formate oft zuschneiden. Für eine Story im Format 9:16 passen zwei bis drei Querformat-Fotos untereinander meist gut.</p>
 <h2>So fügst du Fotos in der App zusammen</h2>
 <ol>
-<li>Öffne Collage Builder. Das Zusammenfügen von Fotos gehört zu den zusätzlichen Möglichkeiten der App neben Grid, Freestyle und Carousel.</li>
+<li>Tippe in Collage Builder unten auf den orangen Plus-Button und wähle im Blatt „Erstellen“ die Kachel Naht („Fotos zu einem langen Bild verbinden“).</li>
 <li>Wähle die Fotos in der Reihenfolge, in der sie erscheinen sollen.</li>
-<li>Lege fest, ob die Bilder nebeneinander oder untereinander gesetzt werden.</li>
-<li>Prüfe die Übergänge und passe bei Bedarf den Ausschnitt einzelner Fotos mit Crop an.</li>
-<li>Mit Adjust gleichst du Helligkeit und Farbe an, damit die Teile wie aus einem Guss wirken.</li>
-<li>Tippe auf Export und speichere als JPEG oder, bei Screenshots mit viel Text, als PNG.</li>
+<li>Wähle „Vertikal“, um die Bilder untereinander zu setzen, oder „Horizontal“ für nebeneinander. Über „Abstand“ legst du fest, ob zwischen den Bildern eine Lücke bleibt.</li>
+<li>Prüfe die Übergänge und passe bei Bedarf den Ausschnitt einzelner Fotos mit dem Werkzeug „Zuschneiden“ an.</li>
+<li>Mit „Anpassen“ gleichst du Helligkeit und Farbe an, damit die Teile wie aus einem Guss wirken.</li>
+<li>Tippe auf „Exportieren“ und speichere als JPEG oder, bei Screenshots mit viel Text, als PNG.</li>
 </ol>
-<p>Alternativ kannst du auch über Grid ein Layout mit zwei oder drei Zellen in einer Reihe wählen und den Abstand auf null setzen. Das ist praktisch, wenn du die Fotos in gleich große Felder zwingen willst.</p>
+<p>Alternativ kannst du auch über Raster ein Layout mit zwei oder drei Zellen in einer Reihe wählen und den Abstand auf null setzen. Das ist praktisch, wenn du die Fotos in gleich große Felder zwingen willst.</p>
 <h2>Tipps für saubere Übergänge</h2>
 <ol class="checks">
-<li><b>Gleiche Belichtung</b> Bei Panoramen aus mehreren Fotos fallen Helligkeitssprünge sofort auf. Gleiche sie mit Adjust aus.</li>
+<li><b>Gleiche Belichtung</b> Bei Panoramen aus mehreren Fotos fallen Helligkeitssprünge sofort auf. Gleiche sie mit „Anpassen“ aus.</li>
 <li><b>Horizont auf einer Höhe</b> Nebeneinander gesetzte Landschaftsfotos wirken nur stimmig, wenn der Horizont durchläuft.</li>
 <li><b>Überflüssiges abschneiden</b> Bei Screenshots Statusleisten und doppelte Bereiche wegschneiden, damit der Text flüssig weiterläuft.</li>
 <li><b>Persönliches entfernen</b> Bei Chats und Bestellungen Namen, Telefonnummern oder Adressen vor dem Teilen abschneiden.</li>
@@ -319,7 +319,7 @@ dict(key="photo-stitching", kind="k1", lang="de", path="/de/collagen/fotos-zusam
 <p>Lange Bilder werden schnell sehr groß. Für das Versenden per Messenger genügt die Standardgröße; Messenger komprimieren Bilder meist ohnehin. Willst du das Ergebnis drucken, zum Beispiel einen Fotostreifen, exportiere in hoher Auflösung. Für Text eignet sich PNG, weil Buchstaben scharf bleiben. Da die App deine Fotos auf dem Gerät verarbeitet, bleiben auch private Screenshots auf deinem Handy, bis du sie selbst teilst.</p>
 <h2>Zusammenfügen oder Collage?</h2>
 <p>Die Grenze ist fließend. Als Faustregel gilt: Wenn die Bilder eine Abfolge zeigen, die man von oben nach unten oder von links nach rechts liest, ist das einfache Zusammenfügen die bessere Wahl. Wenn die Bilder gleichwertig nebeneinanderstehen oder ein Bild klar der Star ist, lohnt sich eine richtige Collage mit Raster oder freiem Layout. Beides kannst du in derselben App ausprobieren und das Ergebnis direkt vergleichen.</p>""",
-     faq=[("Wie füge ich zwei Fotos nebeneinander zusammen?", "Wähle in Collage Builder die Fotos aus und lass sie nebeneinander setzen, oder nutze unter Grid ein Layout mit zwei Zellen in einer Reihe und setze den Abstand auf null."),
+     faq=[("Wie füge ich zwei Fotos nebeneinander zusammen?", "Öffne in Collage Builder über den Plus-Button die Kachel Naht und wähle „Horizontal“, oder nutze unter Raster ein Layout mit zwei Zellen in einer Reihe und setze den Abstand auf null."),
           ("Welches Format eignet sich für zusammengefügte Screenshots?", "PNG, weil Text darin scharf bleibt. Für Fotos ist JPEG die platzsparende Wahl."),
           ("Werden meine Screenshots irgendwo hochgeladen?", "Nein. Die App verarbeitet Fotos auf deinem Gerät. Sie verlassen es nur, wenn du sie exportierst und selbst teilst.")],
      related=["before-and-after", "photo-grid", "instagram-carousel"]),
@@ -343,24 +343,24 @@ dict(key="scrapbook-collage", kind="k1", lang="de", path="/de/collagen/scrapbook
 <h2>Die Zutaten</h2>
 <ol class="checks">
 <li><b>Papierhintergrund</b> Kraftpapier, cremefarbenes Papier oder ein zarter Farbton schaffen sofort Album-Atmosphäre.</li>
-<li><b>Fotos mit Rand</b> Ein weißer Border und ein weicher Schatten machen aus jedem Bild einen Abzug zum Anfassen.</li>
+<li><b>Fotos mit Rand</b> Ein weißer Rahmen und ein weicher Schatten machen aus jedem Bild einen Abzug zum Anfassen.</li>
 <li><b>Leichte Drehung</b> Ein paar Grad nach links oder rechts wirken lässig, wie von Hand gelegt.</li>
 <li><b>Sticker und Formen</b> Herzen, Sterne, Pfeile oder Formen, die wie Klebeband aussehen, verbinden Fotos und Text.</li>
 <li><b>Kurze Notizen</b> Datum, Ort, ein Zitat oder ein Insider-Witz. Ein bis drei Zeilen genügen.</li>
 </ol>
 <h2>So gestaltest du eine Scrapbook-Seite in der App</h2>
 <ol>
-<li>Öffne Collage Builder und schau unter Templates nach Scrapbook- oder Memory-Layouts. Sie geben dir eine fertige Grundstruktur.</li>
-<li>Für volle Freiheit startest du stattdessen unter CREATE mit Freestyle und wählst einen Papierhintergrund.</li>
+<li>Tippe in Collage Builder unten auf den orangen Plus-Button und wähle im Blatt „Erstellen“ die Kachel Scrapbook („Papier, Klebeband und handgeschriebene Notizen“) oder Erinnerungen („Layouts für Familie und Erinnerungen“). Sie geben dir eine fertige Grundstruktur.</li>
+<li>Für volle Freiheit wählst du dort stattdessen Freistil und legst unter „Hintergrund“ einen Papierhintergrund fest.</li>
 <li>Füge drei bis sechs Fotos hinzu. Ein Bild darf größer sein, die anderen gruppieren sich darum.</li>
-<li>Gib den Fotos über Border einen Rand und aktiviere einen weichen Schatten. Drehe einzelne Bilder leicht.</li>
+<li>Gib den Fotos über „Rahmen“ einen Rand und aktiviere über „Schatten“ einen weichen Schatten. Drehe einzelne Bilder leicht.</li>
 <li>Setze Sticker sparsam ein, zum Beispiel an Ecken, als würden sie das Foto festhalten.</li>
 <li>Ergänze Text in einer verspielten Schrift für Überschriften und einer gut lesbaren für Notizen.</li>
 <li>Exportiere die Seite. Für ein Fotobuch oder einen Ausdruck wählst du eine hohe Auflösung oder PDF.</li>
 </ol>
 <h2>Gestaltungstipps</h2>
 <p>Lege eine Farbwelt fest, bevor du Sticker auswählst. Wenn Papier, Sticker und Schrift zwei, drei Farbtöne aus deinen Fotos aufgreifen, wirkt die Seite stimmig statt bunt zusammengewürfelt. Überlappungen sind erlaubt, sollten aber keine Gesichter verdecken. Lass am Rand etwas Platz, dann wirkt die Seite großzügig, und beim Drucken wird nichts Wichtiges abgeschnitten.</p>
-<p>Wenn du eine ganze Serie gestaltest, etwa für ein Urlaubsalbum, behalte Papier, Schriften und Rahmen über alle Seiten bei. So entsteht ein zusammenhängendes Album. Gespeicherte Seiten findest du unter Projects und kannst sie dort als Vorlage für die nächste Seite nutzen.</p>
+<p>Wenn du eine ganze Serie gestaltest, etwa für ein Urlaubsalbum, behalte Papier, Schriften und Rahmen über alle Seiten bei. So entsteht ein zusammenhängendes Album. Gespeicherte Seiten findest du unter „Projekte“ und kannst sie dort als Vorlage für die nächste Seite nutzen.</p>
 <h2>Drucken oder teilen</h2>
 <p>Für Social Media eignet sich das Hochformat 4:5. Für einen Ausdruck im Format A4 brauchst du bei 300 DPI etwa 2480×3508 Pixel; Exporte über 2160 px gehören in der App zu Pro. Eine gedruckte Scrapbook-Seite im Rahmen ist übrigens ein schönes, persönliches Geschenk, gerade für Großeltern, die Fotos lieber an der Wand als auf dem Bildschirm sehen. Schreib dann ruhig etwas mehr dazu, etwa wer auf den Fotos zu sehen ist und wann sie entstanden sind.</p>""",
      faq=[("Brauche ich für eine Scrapbook-Collage Bastelmaterial?", "Nein. Papierhintergründe, Rahmen, Schatten, Sticker und Schriften gibt es digital in der App. Du brauchst nur deine Fotos."),
@@ -370,7 +370,7 @@ dict(key="scrapbook-collage", kind="k1", lang="de", path="/de/collagen/scrapbook
 
 dict(key="magazine-collage", kind="k1", lang="de", path="/de/collagen/magazin-collage/",
      title="Magazin-Collage: Fotos im Look einer Zeitschrift gestalten",
-     desc="Magazin-Collage erstellen: Fotos wie ein Titelblatt oder eine Modestrecke gestalten, mit großem Hauptbild, starker Typografie und Stilen wie Magazine.",
+     desc="Magazin-Collage erstellen: Fotos wie ein Titelblatt oder eine Modestrecke gestalten, mit großem Hauptbild, starker Typografie und Stilen wie Magazin.",
      h1="Magazin-Collage: dein Foto auf dem Titelblatt",
      intro="Eine Magazin-Collage gibt deinen Fotos den Auftritt einer Zeitschrift: ein großes Hauptbild, klare Typografie und viel Raum. Sie eignet sich für Porträts, Outfits, Reisen und besondere Anlässe.",
      img="magazine",
@@ -381,16 +381,16 @@ dict(key="magazine-collage", kind="k1", lang="de", path="/de/collagen/magazin-co
 <li><b>Porträts und Geburtstage:</b> die Hauptperson als Titelstar mit einer augenzwinkernden Schlagzeile.</li>
 <li><b>Mode und Outfits:</b> ein Ganzkörperfoto plus Details wie Schuhe, Tasche oder Schmuck.</li>
 <li><b>Reisen:</b> ein Landschaftsfoto als Aufmacher und kleinere Eindrücke wie in einer Reportage.</li>
-<li><b>Hochzeiten und Jubiläen:</b> elegante Seiten im Stil von Luxury oder Editorial.</li>
+<li><b>Hochzeiten und Jubiläen:</b> elegante Seiten im Stil von Luxus oder Editorial.</li>
 <li><b>Produkte und Projekte:</b> ein Gericht, ein Möbelstück oder ein selbst gemachtes Objekt in Szene gesetzt.</li>
 </ul>
 <h2>Die Stile im Vergleich</h2>
 <div class="table-scroll"><table>
 <tr><th>Stil</th><th>Wirkung</th><th>Passende Fotos</th></tr>
-<tr><td>Magazine</td><td>Titelblatt mit großem Hauptbild</td><td>Porträts, Personen mit Blick in die Kamera</td></tr>
+<tr><td>Magazin</td><td>Titelblatt mit großem Hauptbild</td><td>Porträts, Personen mit Blick in die Kamera</td></tr>
 <tr><td>Editorial</td><td>Ruhige Reportage-Seite mit klarer Typografie</td><td>Reisen, Alltagsszenen, Serien</td></tr>
-<tr><td>Fashion</td><td>Modestrecke mit Details</td><td>Outfits, Ganzkörperfotos, Accessoires</td></tr>
-<tr><td>Luxury</td><td>Elegant, zurückhaltend, edel</td><td>Hochzeit, Schmuck, festliche Anlässe</td></tr>
+<tr><td>Mode</td><td>Modestrecke mit Details</td><td>Outfits, Ganzkörperfotos, Accessoires</td></tr>
+<tr><td>Luxus</td><td>Elegant, zurückhaltend, edel</td><td>Hochzeit, Schmuck, festliche Anlässe</td></tr>
 </table></div>
 <h2>Die richtigen Fotos</h2>
 <ol class="checks">
@@ -401,18 +401,18 @@ dict(key="magazine-collage", kind="k1", lang="de", path="/de/collagen/magazin-co
 </ol>
 <h2>So erstellst du eine Magazin-Collage in der App</h2>
 <ol>
-<li>Der schnellste Weg in Collage Builder: Tippe auf Try it bei Smart Collage, wähle deine Fotos und schau, ob ein Magazine-, Editorial-, Fashion- oder Luxury-Design weit oben steht.</li>
-<li>Alternativ öffnest du Templates und filterst mit den Stil-Chips nach Editorial oder Luxury. Über die Größen-Chips wählst du zum Beispiel 4:5 oder 9:16.</li>
-<li>Tippe auf ein Design, um es im Editor zu öffnen, und ersetze Platzhalter über Replace durch deine Fotos.</li>
+<li>Der schnellste Weg in Collage Builder: Tippe auf „Ausprobieren“ bei Smart Collage, wähle deine Fotos und schau, ob ein Magazin-, Editorial-, Mode- oder Luxus-Design weit oben steht.</li>
+<li>Alternativ tippst du auf den orangen Plus-Button und wählst im Blatt „Erstellen“ die Kachel Magazin („Editorial-Titel und Doppelseiten“), oder du öffnest „Vorlagen“ und filterst mit den Stil-Chips nach Editorial oder Luxus. Über die Größen-Chips wählst du zum Beispiel 4:5 oder 9:16.</li>
+<li>Tippe auf ein Design, um es im Editor zu öffnen, und ersetze Platzhalter über „Ersetzen“ durch deine Fotos.</li>
 <li>Passe den Titel an. Kurze Schlagzeilen mit zwei bis vier Wörtern wirken am stärksten.</li>
-<li>Gleiche die Fotos mit Filters an und regle die Wirkung über den Intensity-Regler, bis die Seite einheitlich aussieht.</li>
-<li>Tippe auf Export und wähle die gewünschte Größe.</li>
+<li>Gleiche die Fotos mit „Filter“ an und regle die Wirkung über den Regler „Intensität“, bis die Seite einheitlich aussieht.</li>
+<li>Tippe auf „Exportieren“ und wähle die gewünschte Größe.</li>
 </ol>
 <h2>Typografie-Tipps</h2>
 <p>Die Schrift macht den Magazin-Look. Eine große, elegante Überschrift und eine kleine, schlichte Schrift für Nebenzeilen reichen völlig. Setze den Titel so, dass er das Gesicht nicht verdeckt; Zeitschriften lassen Köpfe gern ein wenig über den Schriftzug ragen, das wirkt professionell. Kleine Zeilen wie „Ausgabe Sommer“ oder ein Datum am Rand verstärken den Effekt, ohne aufdringlich zu sein. Wenn du die Collage verschenken willst, ist eine witzige Titelzeile mit dem Namen der Person oft das Highlight.</p>
 <h2>Export</h2>
 <p>Für eine Story wählst du 9:16, für den Feed 4:5. Wenn du dein Titelblatt ausdrucken und rahmen möchtest, exportiere in hoher Auflösung als PDF oder PNG, damit feine Schrift gestochen scharf bleibt. Für A4 bei 300 DPI sind etwa 2480×3508 Pixel nötig. Größen über 2160 px sind Teil von Pro, ebenso alle Vorlagen und Premium-Schriften.</p>""",
-     faq=[("Wie bekomme ich den Zeitschriften-Look?", "Ein großes Hauptbild, eine kurze Überschrift in eleganter Schrift, viel Weißraum und eine einheitliche Farbwelt. In Collage Builder helfen die Stile Magazine, Editorial, Fashion und Luxury."),
+     faq=[("Wie bekomme ich den Zeitschriften-Look?", "Ein großes Hauptbild, eine kurze Überschrift in eleganter Schrift, viel Weißraum und eine einheitliche Farbwelt. In Collage Builder helfen die Stile Magazin, Editorial, Mode und Luxus."),
           ("Welche Fotos eignen sich als Titelbild?", "Scharfe Hochformat-Porträts mit ruhigem Hintergrund und etwas Platz für den Titel oberhalb oder neben dem Kopf."),
           ("Kann ich ein Magazin-Cover als Geschenk drucken?", "Ja. Exportiere in hoher Auflösung als PDF oder PNG. Für A4 bei 300 DPI brauchst du etwa 2480×3508 Pixel.")],
      related=["smart-collage", "birthday-collage", "collage-design-tips"]),
@@ -424,12 +424,12 @@ dict(key="year-in-review", kind="k1", lang="de", path="/de/collagen/jahresrueckb
      intro="Am Jahresende zurückzuschauen gehört für viele dazu. Eine Rückblick-Collage verdichtet zwölf Monate auf eine Seite und macht sichtbar, wie viel in einem Jahr passiert.",
      img="still-trio",
      body="""<h2>Formen des Jahresrückblicks</h2>
-<p>Es gibt nicht den einen Jahresrückblick. Manche wollen die neun schönsten Momente zeigen, andere jeden Monat dokumentieren, wieder andere das Lebensjahr eines Kindes von Geburtstag zu Geburtstag. Collage Builder bietet für diese Ideen eigene Layouts, darunter „My Year in Nine“, Monat-für-Monat-Rückblicke und Geburtstagsrückblicke.</p>
+<p>Es gibt nicht den einen Jahresrückblick. Manche wollen die neun schönsten Momente zeigen, andere jeden Monat dokumentieren, wieder andere das Lebensjahr eines Kindes von Geburtstag zu Geburtstag. Collage Builder bietet dafür im Blatt „Erstellen“ einen eigenen Bereich „Jahresrückblick“ mit den Kacheln „Mein Jahr in Neun“, „Monat für Monat“ und „Geburtstagsrückblick“.</p>
 <div class="table-scroll"><table>
 <tr><th>Format</th><th>Anzahl Fotos</th><th>Ideal für</th></tr>
-<tr><td>My Year in Nine</td><td>9</td><td>Highlights des Jahres als 3×3-Raster, perfekt für den Feed</td></tr>
+<tr><td>Mein Jahr in Neun</td><td>9</td><td>Highlights des Jahres als 3×3-Raster, perfekt für den Feed</td></tr>
 <tr><td>Monat für Monat</td><td>12</td><td>Lückenlose Chronik, auch für Babys, Gärten oder Projekte</td></tr>
-<tr><td>Geburtstagsrückblick</td><td>frei</td><td>Ein Lebensjahr bis zum nächsten Geburtstag</td></tr>
+<tr><td>Geburtstagsrückblick</td><td>frei</td><td>Geburtstage im Lauf der Jahre</td></tr>
 </table></div>
 <h2>Fotos auswählen: so geht es leichter</h2>
 <p>Die größte Hürde ist nicht das Layout, sondern die Auswahl aus Hunderten oder Tausenden Fotos. Ein bewährter Weg: Geh die Galerie Monat für Monat durch und markiere pro Monat ein bis drei Favoriten. Erst danach entscheidest du, welche es in die Collage schaffen. So ist das Jahr ausgewogen vertreten und nicht nur der Urlaub im August.</p>
@@ -442,19 +442,19 @@ dict(key="year-in-review", kind="k1", lang="de", path="/de/collagen/jahresrueckb
 </ol>
 <h2>So erstellst du den Rückblick in der App</h2>
 <ol>
-<li>Öffne Collage Builder und such unter Templates nach dem Jahresrückblick, etwa „My Year in Nine“, oder nach Monat-für-Monat-Layouts.</li>
-<li>Füge deine ausgewählten Fotos in chronologischer Reihenfolge hinzu. Beim Raster liest das Auge von links oben nach rechts unten, also beginnt der Januar oben links.</li>
+<li>Tippe in Collage Builder unten auf den orangen Plus-Button. Im Blatt „Erstellen“ findest du den Bereich „Jahresrückblick“ mit „Mein Jahr in Neun“, „Monat für Monat“ und „Geburtstagsrückblick“.</li>
+<li>Wähle Fotos aus dem Jahr; das beste Foto jedes Monats wird direkt auf deinem Gerät ausgewählt. Beim Raster liest das Auge von links oben nach rechts unten, also beginnt der Januar oben links.</li>
 <li>Tausche Fotos mit langem Tippen, wenn zwei Bilder nebeneinander zu ähnlich wirken.</li>
 <li>Verschiebe und zoome in den Zellen, damit Gesichter nicht angeschnitten werden.</li>
-<li>Ergänze bei Bedarf die Jahreszahl oder kurze Monatsnamen als Text.</li>
+<li>Ergänze bei Bedarf die Jahreszahl oder kurze Monatsnamen als Text. Die Beschriftungen lassen sich im Editor bearbeiten.</li>
 <li>Gleiche die Fotos mit einem gemeinsamen Filter in niedriger Intensität an und exportiere.</li>
 </ol>
 <h2>Als Karussell erzählen</h2>
-<p>Neun Fotos auf einer Seite sind ein schneller Überblick. Wer mehr erzählen will, nutzt Carousel und verteilt das Jahr über mehrere Slides, zum Beispiel ein Quartal pro Slide. Die Slides schließen beim Wischen nahtlos aneinander an, und jede Slide bekommt Raum für drei Monate mit Text.</p>
+<p>Neun Fotos auf einer Seite sind ein schneller Überblick. Wer mehr erzählen will, nutzt die Kachel Karussell und verteilt das Jahr über mehrere Slides, zum Beispiel ein Quartal pro Slide. Die Slides schließen beim Wischen nahtlos aneinander an, und jede Slide bekommt Raum für drei Monate mit Text.</p>
 <h2>Teilen und drucken</h2>
 <p>Für den Feed eignet sich das Hochformat 4:5 mit 1080×1350 Pixeln oder das Quadrat mit 1080×1080. Diese Empfehlungen können sich ändern, prüfe sie also kurz. Ein ausgedruckter Jahresrückblick ist eine schöne Tradition: Jedes Jahr ein Poster, und nach ein paar Jahren hast du eine Galerie deines Lebens an der Wand. Für ein Poster im Format A3 brauchst du bei 300 DPI etwa 3508×4961 Pixel; Exporte über 2160 px sind Teil von Pro.</p>
 <p>Fotos von Freunden oder Familie solltest du vor dem öffentlichen Teilen kurz absprechen, besonders bei Kindern. Für den privaten Familienchat genügt meist die Standardgröße, so bleibt die Datei klein und lädt auch unterwegs schnell.</p>""",
-     faq=[("Was ist „My Year in Nine“?", "Ein Layout in Collage Builder, das neun Fotos als Rückblick auf dein Jahr anordnet. Es passt gut in den Feed und zwingt zu einer klaren Auswahl."),
+     faq=[("Was ist „Mein Jahr in Neun“?", "Eine Kachel im Bereich „Jahresrückblick“ des Blatts „Erstellen“ in Collage Builder. Sie zeigt die neun schönsten Momente deines Jahres. Es passt gut in den Feed und zwingt zu einer klaren Auswahl."),
           ("Wie wähle ich Fotos für den Jahresrückblick aus?", "Geh die Galerie Monat für Monat durch, markiere pro Monat ein bis drei Favoriten und wähle daraus die Fotos aus, die das Jahr am vielfältigsten zeigen."),
           ("Kann ich den Rückblick als Poster drucken?", "Ja. Exportiere in hoher Auflösung, für A3 bei 300 DPI sind etwa 3508×4961 Pixel nötig. Größen über 2160 px erfordern Pro.")],
      related=["instagram-carousel", "choosing-photos-for-a-collage", "family-collage"]),
@@ -467,20 +467,20 @@ dict(key="birthday-collage", kind="k2", lang="de", path="/de/ideen/geburtstagsco
      img="luxury",
      body="""<h2>Fünf Ideen für die Geburtstagscollage</h2>
 <h3>1. Damals und heute</h3>
-<p>Ein Kinderfoto neben einem aktuellen Foto in ähnlicher Pose. Das funktioniert besonders gut zu runden Geburtstagen und lässt sich mit dem Before-&-After-Layout in Szene setzen: Side by side für Hochformate, Stacked für Querformate.</p>
+<p>Ein Kinderfoto neben einem aktuellen Foto in ähnlicher Pose. Das funktioniert besonders gut zu runden Geburtstagen und lässt sich mit „Vorher & Nachher“ in Szene setzen: „Nebeneinander“ für Hochformate, „Gestapelt“ für Querformate.</p>
 <h3>2. Ein Foto pro Lebensjahr</h3>
-<p>Zum 18., 30. oder 50. Geburtstag eine Collage mit einem Foto aus jedem Jahr. Das klassische Raster nimmt bis zu 100 Fotos auf, auch ein 80. Geburtstag passt also auf eine Seite. Als Poster gedruckt, wird daraus ein Hingucker auf der Feier.</p>
+<p>Zum 18., 30. oder 50. Geburtstag eine Collage mit einem Foto aus jedem Jahr. Das klassische Raster nimmt bis zu 100 Fotos auf, auch ein 80. Geburtstag passt also auf eine Seite. Als Poster gedruckt, wird daraus ein Hingucker auf der Feier. Alternativ findest du im Blatt „Erstellen“ unter „Jahresrückblick“ die Kachel „Geburtstagsrückblick“ für Geburtstage im Lauf der Jahre.</p>
 <h3>3. Das letzte Lebensjahr</h3>
-<p>Ein Rückblick vom letzten Geburtstag bis heute. In Collage Builder gibt es dafür eigene Geburtstagsrückblicke. Ideal für Kinder, deren Entwicklung man so schön sieht, aber auch für Partner oder Freunde.</p>
+<p>Ein Rückblick vom letzten Geburtstag bis heute, etwa als Raster oder als Karussell. Ideal für Kinder, deren Entwicklung man so schön sieht, aber auch für Partner oder Freunde.</p>
 <h3>4. Das Titelblatt</h3>
-<p>Das Geburtstagskind als Star auf einem Magazin-Cover, mit Schlagzeile wie „30 und kein bisschen leise“. Die Stile Magazine oder Fashion liefern den Rahmen.</p>
+<p>Das Geburtstagskind als Star auf einem Magazin-Cover, mit Schlagzeile wie „30 und kein bisschen leise“. Die Stile Magazin oder Mode liefern den Rahmen.</p>
 <h3>5. Grüße von allen</h3>
 <p>Freunde und Familie schicken je ein Foto mit einem Schild oder einer Geste. Zusammen ergibt das eine Gruß-Collage, die man nicht so schnell vergisst.</p>
 <h2>Fotos sammeln</h2>
-<p>Für Ideen wie „ein Foto pro Jahr“ brauchst du Zeit. Frag früh bei Eltern, Geschwistern und alten Freunden nach, ob sie Fotos haben. Alte Papierabzüge kannst du mit dem Handy abfotografieren: am besten bei Tageslicht am Fenster, gerade von oben und ohne Blitz, damit nichts spiegelt. Später schneidest du sie mit Crop zu und frischst sie mit Adjust auf.</p>
+<p>Für Ideen wie „ein Foto pro Jahr“ brauchst du Zeit. Frag früh bei Eltern, Geschwistern und alten Freunden nach, ob sie Fotos haben. Alte Papierabzüge kannst du mit dem Handy abfotografieren: am besten bei Tageslicht am Fenster, gerade von oben und ohne Blitz, damit nichts spiegelt. Später schneidest du sie mit dem Werkzeug „Zuschneiden“ zu und frischst sie mit „Anpassen“ auf.</p>
 <h2>So erstellst du die Collage in der App</h2>
 <ol>
-<li>Wähle je nach Idee einen Start: Grid für viele Fotos, Freestyle für eine individuelle Grußseite, Smart Collage für schnelle, fertige Designs.</li>
+<li>Tippe auf den orangen Plus-Button und wähle im Blatt „Erstellen“ je nach Idee einen Start: Raster für viele Fotos, Freistil für eine individuelle Grußseite, Smart Collage für schnelle, fertige Designs.</li>
 <li>Füge die Fotos hinzu. Bei Lebensjahr-Collagen in chronologischer Reihenfolge, von oben links nach unten rechts.</li>
 <li>Setze den Namen und das Alter groß in Szene, zum Beispiel als Überschrift oder in der Mitte des Rasters.</li>
 <li>Ergänze ein paar Sticker oder Formen, aber sparsam, damit die Fotos die Hauptrolle behalten.</li>
@@ -526,9 +526,9 @@ dict(key="travel-collage", kind="k2", lang="de", path="/de/ideen/urlaubscollage/
 <h2>So erstellst du die Urlaubscollage in der App</h2>
 <ol>
 <li>Sortiere in deiner Galerie vorab zwanzig bis dreißig Favoriten aus.</li>
-<li>Öffne Collage Builder und probiere Smart Collage: Die App analysiert Ausrichtung, Motive und Farben auf deinem Gerät und schlägt passende Designs vor, etwa im Stil Cinematic oder Editorial.</li>
-<li>Für ein klassisches Raster tippe stattdessen auf Grid, für ein Panorama über mehrere Slides auf Carousel.</li>
-<li>Gleiche die Farben an. Der Filter Golden unterstreicht warme Sommerstimmung, Nordic passt zu kühlen Landschaften im Norden. Mit dem Intensity-Regler hältst du den Effekt dezent.</li>
+<li>Öffne Collage Builder und probiere Smart Collage: Die App analysiert Ausrichtung, Motive und Farben auf deinem Gerät und schlägt passende Designs vor, etwa im Stil Filmisch oder Editorial.</li>
+<li>Für ein klassisches Raster wählst du im Blatt „Erstellen“ (orangener Plus-Button) stattdessen Raster, für ein Panorama über mehrere Slides Karussell.</li>
+<li>Gleiche die Farben an. Der Filter Golden unterstreicht warme Sommerstimmung, Nordic passt zu kühlen Landschaften im Norden. Mit dem Regler „Intensität“ hältst du den Effekt dezent.</li>
 <li>Ergänze den Namen des Ortes und das Jahr als kleinen Schriftzug.</li>
 <li>Exportiere und speichere das Projekt, falls du später weitere Seiten im gleichen Stil gestalten möchtest.</li>
 </ol>
@@ -545,10 +545,10 @@ dict(key="travel-collage", kind="k2", lang="de", path="/de/ideen/urlaubscollage/
 <h2>Kleiner Tipp für unterwegs</h2>
 <p>Du musst nicht bis nach dem Urlaub warten. Abends im Hotel eine schnelle Collage vom Tag zu machen, hilft beim Aussortieren, und am Ende der Reise hast du schon die halbe Arbeit erledigt. Da die App ohne Konto auskommt und deine Fotos auf dem Gerät verarbeitet, brauchst du dafür auch kein schnelles WLAN.</p>
 <h2>Fehler, die Urlaubscollagen langweilig machen</h2>
-<p>Zehn fast gleiche Strandfotos nebeneinander erzählen nichts, auch wenn jedes für sich schön ist. Wähle aus einer Serie immer nur das stärkste Bild. Ebenso ermüdend sind Collagen, in denen alle Fotos aus derselben Entfernung aufgenommen wurden. Wechsle bewusst zwischen Übersicht, mittlerer Distanz und Detail. Und schließlich: Schiefe Horizonte fallen in einem Raster sofort auf, weil die Zellränder gerade sind. Richte sie vorher mit Crop aus.</p>""",
+<p>Zehn fast gleiche Strandfotos nebeneinander erzählen nichts, auch wenn jedes für sich schön ist. Wähle aus einer Serie immer nur das stärkste Bild. Ebenso ermüdend sind Collagen, in denen alle Fotos aus derselben Entfernung aufgenommen wurden. Wechsle bewusst zwischen Übersicht, mittlerer Distanz und Detail. Und schließlich: Schiefe Horizonte fallen in einem Raster sofort auf, weil die Zellränder gerade sind. Richte sie vorher mit dem Werkzeug „Zuschneiden“ aus.</p>""",
      faq=[("Wie viele Fotos sollte eine Urlaubscollage haben?", "Für den Feed sind sechs bis neun Fotos ideal. Für ein Poster oder ein Reisetagebuch dürfen es deutlich mehr sein, das Raster nimmt bis zu 100 Fotos auf."),
           ("Welcher Filter passt zu Urlaubsfotos?", "Golden unterstreicht warmes Sommerlicht, Nordic passt zu kühlen Landschaften. Halte die Intensität niedrig, damit die Fotos natürlich bleiben."),
-          ("Kann ich ein Panorama auf mehrere Slides verteilen?", "Ja, mit Carousel in der App oder mit dem kostenlosen Karussell-Teiler auf dieser Website. Die Slides schließen beim Wischen nahtlos an.")],
+          ("Kann ich ein Panorama auf mehrere Slides verteilen?", "Ja, mit Karussell in der App oder mit dem kostenlosen Karussell-Teiler auf dieser Website. Die Slides schließen beim Wischen nahtlos an.")],
      related=["instagram-carousel", "scrapbook-collage", "collage-sizes-for-social-media"]),
 
 dict(key="wedding-collage", kind="k2", lang="de", path="/de/ideen/hochzeitscollage/",
@@ -559,7 +559,7 @@ dict(key="wedding-collage", kind="k2", lang="de", path="/de/ideen/hochzeitscolla
      img="white-room",
      body="""<h2>Ideen für die Hochzeitscollage</h2>
 <h3>Die Dankeskarte</h3>
-<p>Ein großes Paarfoto und zwei, drei kleinere Momente, dazu ein kurzer Dank und das Datum. Die Karte kannst du digital verschicken oder drucken lassen. Elegante Layouts im Stil Minimal oder Luxury passen hier besonders gut.</p>
+<p>Ein großes Paarfoto und zwei, drei kleinere Momente, dazu ein kurzer Dank und das Datum. Die Karte kannst du digital verschicken oder drucken lassen. Elegante Layouts im Stil Minimal oder Luxus passen hier besonders gut.</p>
 <h3>Der Tag in Kapiteln</h3>
 <p>Getting Ready, Trauung, Sektempfang, Feier, letzter Tanz: Eine Collage, die den Ablauf des Tages nachzeichnet, erzählt die Hochzeit von morgens bis nachts. Als Raster mit sechs bis neun Fotos oder als Karussell mit einem Kapitel pro Slide.</p>
 <h3>Die Gäste-Collage</h3>
@@ -567,7 +567,7 @@ dict(key="wedding-collage", kind="k2", lang="de", path="/de/ideen/hochzeitscolla
 <h3>Das Wandbild</h3>
 <p>Eine große, ruhige Collage mit wenigen Bildern und viel Weißraum, gedruckt und gerahmt für Flur oder Wohnzimmer.</p>
 <h3>Der erste Jahrestag</h3>
-<p>Ein Foto vom Hochzeitstag neben einem Foto ein Jahr später, an einem ähnlichen Ort oder in ähnlicher Pose. Mit dem Before-&-After-Layout wird daraus eine liebevolle Erinnerung.</p>
+<p>Ein Foto vom Hochzeitstag neben einem Foto ein Jahr später, an einem ähnlichen Ort oder in ähnlicher Pose. Mit „Vorher & Nachher“ wird daraus eine liebevolle Erinnerung.</p>
 <h2>Vorbereitung und Moodboard</h2>
 <p>Schon vor der Hochzeit hilft eine Collage: Ein Moodboard mit Farbpalette, Blumen, Deko und Kleidung macht es leichter, Ideen mit Partner, Familie oder Dienstleistern abzustimmen. Später greifst du dieselben Farben in der Hochzeitscollage wieder auf, und alles wirkt wie aus einem Guss.</p>
 <h2>Die Fotoauswahl</h2>
@@ -579,18 +579,18 @@ dict(key="wedding-collage", kind="k2", lang="de", path="/de/ideen/hochzeitscolla
 </ol>
 <h2>So erstellst du die Collage in der App</h2>
 <ol>
-<li>Öffne Collage Builder und schau unter Templates mit den Stil-Chips nach Minimal oder Luxury. Vorlagen wie Quiet Pair mit zwei Fotos eignen sich wunderbar für ein Paar.</li>
-<li>Oder lass Smart Collage arbeiten: Wähle deine Favoriten und prüfe die vorgeschlagenen Designs, zum Beispiel Luxury oder Editorial.</li>
-<li>Ersetze Platzhalter über Replace durch deine Fotos und passe die Ausschnitte an.</li>
+<li>Öffne Collage Builder und schau unter „Vorlagen“ mit den Stil-Chips nach Minimal oder Luxus. Vorlagen wie Quiet Pair mit zwei Fotos eignen sich wunderbar für ein Paar.</li>
+<li>Oder lass Smart Collage arbeiten: Wähle deine Favoriten und prüfe die vorgeschlagenen Designs, zum Beispiel Luxus oder Editorial.</li>
+<li>Ersetze Platzhalter über „Ersetzen“ durch deine Fotos und passe die Ausschnitte an.</li>
 <li>Füge eure Namen und das Datum in einer eleganten Schrift hinzu.</li>
-<li>Gleiche die Fotos über Filters an und regle die Intensity, bis alle Bilder harmonieren.</li>
+<li>Gleiche die Fotos über „Filter“ an und regle die Intensität, bis alle Bilder harmonieren.</li>
 <li>Exportiere als PDF für die Druckerei oder als JPEG zum Versenden.</li>
 </ol>
 <h2>Drucken in guter Qualität</h2>
 <p>Hochzeitscollagen werden häufig gedruckt, deshalb lohnt sich ein hoher Export. Die Faustregel lautet 300 DPI: Eine Karte in 10×15 cm braucht etwa 1200×1800 Pixel, ein Wandbild in A3 etwa 3508×4961 Pixel. Größen über 2160 px sind in der App Teil von Pro. Für Karten mit viel Text ist PDF die sauberste Wahl, weil Schrift scharf bleibt.</p>
 <h2>Rechte und Absprachen</h2>
 <p>Profifotos sind meist für die private Nutzung freigegeben. Wenn du sie öffentlich teilen willst, klär das kurz mit deinem Fotografen. Bei Gästefotos gilt: Wer auf dem Bild gut erkennbar ist, sollte vor einem öffentlichen Post gefragt werden. Für Dankeskarten an die Gäste selbst ist das in der Regel kein Thema, trotzdem freut sich jeder, wenn er vorher Bescheid weiß.</p>""",
-     faq=[("Welches Layout passt zu einer Hochzeitscollage?", "Ruhige Layouts mit viel Weißraum, etwa im Stil Minimal oder Luxury. Für Dankeskarten genügen ein großes Paarfoto und zwei bis drei kleinere Bilder."),
+     faq=[("Welches Layout passt zu einer Hochzeitscollage?", "Ruhige Layouts mit viel Weißraum, etwa im Stil Minimal oder Luxus. Für Dankeskarten genügen ein großes Paarfoto und zwei bis drei kleinere Bilder."),
           ("Wie bekomme ich Profi- und Gästefotos einheitlich?", "Mit einem gemeinsamen Filter in niedriger Intensität, zum Beispiel Mono für Schwarz-Weiß oder einem dezent warmen Look."),
           ("Welche Auflösung brauche ich für ein Wandbild?", "Bei 300 DPI braucht ein A3-Druck etwa 3508×4961 Pixel. Exporte über 2160 px erfordern Pro.")],
      related=["moodboard", "print-a-photo-collage", "magazine-collage"]),
@@ -621,7 +621,7 @@ dict(key="baby-month-by-month", kind="k2", lang="de", path="/de/ideen/baby-colla
 </table></div>
 <h2>So erstellst du die Collage in der App</h2>
 <ol>
-<li>Öffne Collage Builder. Monat-für-Monat-Rückblicke gehören zu den Layouts der App; alternativ startest du mit Grid und wählst zwölf Fotos.</li>
+<li>Tippe in Collage Builder unten auf den orangen Plus-Button. Im Blatt „Erstellen“ findest du im Bereich „Jahresrückblick“ die Kachel „Monat für Monat“ (ein Foto für jeden Monat); alternativ wählst du Raster und zwölf Fotos.</li>
 <li>Füge die Fotos in der richtigen Reihenfolge ein, Monat 1 oben links.</li>
 <li>Verschiebe und zoome in jeder Zelle, bis das Baby in allen Bildern ungefähr gleich groß und mittig sitzt. Das macht den Unterschied zwischen einer ordentlichen und einer wirklich schönen Collage.</li>
 <li>Beschrifte die Monate mit kleinen Zahlen oder Wörtern, und setze den Namen sowie das Geburtsjahr als Überschrift.</li>
@@ -631,7 +631,7 @@ dict(key="baby-month-by-month", kind="k2", lang="de", path="/de/ideen/baby-colla
 <h2>Gestaltungsideen</h2>
 <p>Zarte Pastelltöne und abgerundete Ecken wirken weich und passen zum Thema. Ein schmaler weißer Abstand zwischen den Fotos hält die zwölf Bilder ruhig. Wer es moderner mag, setzt alles in Schwarz-Weiß mit dem Filter Mono und lässt nur den Namen farbig. Sticker wie Sterne oder kleine Formen sind schön, solange sie nicht vom Baby ablenken.</p>
 <h2>Weitermachen nach dem ersten Jahr</h2>
-<p>Viele Eltern führen die Idee weiter: ein Foto pro Jahr am Geburtstag, immer am selben Ort. Nach ein paar Jahren entsteht daraus eine besondere Geburtstagscollage. Speichere dein Projekt unter Projects, dann kannst du die Gestaltung später wiederverwenden.</p>
+<p>Viele Eltern führen die Idee weiter: ein Foto pro Jahr am Geburtstag, immer am selben Ort. Nach ein paar Jahren entsteht daraus eine besondere Geburtstagscollage. Speichere dein Projekt unter „Projekte“, dann kannst du die Gestaltung später wiederverwenden.</p>
 <h2>Privatsphäre</h2>
 <p>Babyfotos sind besonders persönlich. Collage Builder kommt ohne Konto aus und verarbeitet deine Fotos auf dem Gerät, sie werden nicht hochgeladen. Überleg dir trotzdem gut, wo du die fertige Collage teilst. Für viele Familien ist der private Familienchat der richtige Ort, und ein gedrucktes Poster im Kinderzimmer ist ohnehin schöner als jeder Post. Für ein Poster in A3 brauchst du bei 300 DPI etwa 3508×4961 Pixel.</p>""",
      faq=[("Wann mache ich das Monatsfoto am besten?", "Am einfachsten am gleichen Tag jedes Monats, zum Beispiel am Geburtstag, und zur gleichen Tageszeit bei Tageslicht."),
@@ -657,7 +657,7 @@ dict(key="family-collage", kind="k2", lang="de", path="/de/ideen/familiencollage
 <h3>Alte Fotos neu entdeckt</h3>
 <p>Abfotografierte Abzüge aus alten Alben, zusammengestellt zu einer Collage über die Familiengeschichte. Ein wunderbares Projekt mit den Großeltern, bei dem nebenbei viele Geschichten erzählt werden.</p>
 <h2>Fotos sammeln und vorbereiten</h2>
-<p>Bitte Verwandte, dir ihre Lieblingsfotos zu schicken, und gib eine Frist vor, sonst wartest du ewig. Alte Papierfotos fotografierst du bei Tageslicht gerade von oben und ohne Blitz ab. Im Editor schneidest du sie mit Crop zu und verbesserst sie mit Adjust: Belichtung, Kontrast und Wärme helfen bei verblassten Farben.</p>
+<p>Bitte Verwandte, dir ihre Lieblingsfotos zu schicken, und gib eine Frist vor, sonst wartest du ewig. Alte Papierfotos fotografierst du bei Tageslicht gerade von oben und ohne Blitz ab. Im Editor schneidest du sie mit dem Werkzeug „Zuschneiden“ zu und verbesserst sie mit „Anpassen“: Belichtung, Kontrast und Wärme helfen bei verblassten Farben.</p>
 <ol class="checks">
 <li><b>Gesichter gut sichtbar</b> Familiencollagen leben von Gesichtern. Achte darauf, dass niemand angeschnitten oder verdeckt ist.</li>
 <li><b>Alle dabei</b> Nichts kränkt mehr als die eine Tante, die auf keinem Foto ist. Prüfe die Auswahl einmal bewusst darauf.</li>
@@ -666,8 +666,8 @@ dict(key="family-collage", kind="k2", lang="de", path="/de/ideen/familiencollage
 </ol>
 <h2>So erstellst du die Collage in der App</h2>
 <ol>
-<li>Öffne Collage Builder und wähle Grid für ein klassisches Raster oder Freestyle für eine freie Familienseite mit Text.</li>
-<li>Füge die Fotos hinzu, bei Grid sind bis zu 100 möglich, genug auch für eine Großfamilie.</li>
+<li>Tippe in Collage Builder unten auf den orangen Plus-Button und wähle im Blatt „Erstellen“ Raster für ein klassisches Gitter, Erinnerungen für Familien-Layouts oder Freistil für eine freie Familienseite mit Text.</li>
+<li>Füge die Fotos hinzu, bei Raster sind bis zu 100 möglich, genug auch für eine Großfamilie.</li>
 <li>Tausche Fotos mit langem Tippen, damit ähnliche Bilder nicht nebeneinanderstehen.</li>
 <li>Verschiebe und zoome in jeder Zelle, bis alle Gesichter gut sitzen.</li>
 <li>Setze einen Familiennamen, ein Jahr oder einen kurzen Spruch als Überschrift.</li>
@@ -678,9 +678,9 @@ dict(key="family-collage", kind="k2", lang="de", path="/de/ideen/familiencollage
 <h2>Fragen, bevor man teilt</h2>
 <p>Nicht jeder möchte öffentlich im Netz auftauchen. Frag erwachsene Familienmitglieder, bevor du eine Collage öffentlich postest, und sei bei Kinderfotos zurückhaltend. Im privaten Familienchat oder als gedrucktes Geschenk kommt die Collage ohnehin am besten an.</p>
 <h2>Eine Tradition daraus machen</h2>
-<p>Besonders schön wird es, wenn die Familiencollage jedes Jahr wiederkehrt: gleiches Layout, gleicher Ort für das Gruppenfoto, neue Bilder. Speichere dein Design unter Projects und nutze es im nächsten Jahr als Ausgangspunkt. Nach einigen Jahren hängt im Flur eine Reihe von Bildern, die zeigt, wie die Familie wächst, sich verändert und doch zusammenbleibt.</p>""",
+<p>Besonders schön wird es, wenn die Familiencollage jedes Jahr wiederkehrt: gleiches Layout, gleicher Ort für das Gruppenfoto, neue Bilder. Speichere dein Design unter „Projekte“ und nutze es im nächsten Jahr als Ausgangspunkt. Nach einigen Jahren hängt im Flur eine Reihe von Bildern, die zeigt, wie die Familie wächst, sich verändert und doch zusammenbleibt.</p>""",
      faq=[("Wie viele Fotos passen in eine Familiencollage?", "Im Raster von Collage Builder bis zu 100. Für ein Wandbild wirken zwölf bis zwanzig Fotos meist ausgewogener."),
-          ("Wie verbessere ich alte, verblasste Fotos?", "Fotografiere sie bei Tageslicht ab und passe im Editor über Adjust Belichtung, Kontrast und Wärme an. Schwarz-Weiß mit dem Filter Mono gleicht alte und neue Fotos an."),
+          ("Wie verbessere ich alte, verblasste Fotos?", "Fotografiere sie bei Tageslicht ab und passe im Editor über „Anpassen“ Belichtung, Kontrast und Wärme an. Schwarz-Weiß mit dem Filter Mono gleicht alte und neue Fotos an."),
           ("Welche Größe brauche ich für einen Ausdruck?", "Bei 300 DPI braucht ein Abzug in 8×10 Zoll etwa 2400×3000 Pixel, A4 etwa 2480×3508 Pixel.")],
      related=["birthday-collage", "print-a-photo-collage", "photo-grid"]),
 
@@ -692,7 +692,7 @@ dict(key="pet-collage", kind="k2", lang="de", path="/de/ideen/haustier-collage/"
      img="quiet-pair",
      body="""<h2>Ideen für die Haustier-Collage</h2>
 <h3>Vom Welpen bis heute</h3>
-<p>Das erste Foto vom Tag des Einzugs neben einem aktuellen Bild, gerne am selben Platz. Mit dem Before-&-After-Layout sieht man auf einen Blick, wie aus dem kleinen Knäuel ein stattlicher Hund oder eine selbstbewusste Katze geworden ist.</p>
+<p>Das erste Foto vom Tag des Einzugs neben einem aktuellen Bild, gerne am selben Platz. Mit „Vorher & Nachher“ sieht man auf einen Blick, wie aus dem kleinen Knäuel ein stattlicher Hund oder eine selbstbewusste Katze geworden ist.</p>
 <h3>Charakter-Seite</h3>
 <p>Schlafend, spielend, bettelnd, beleidigt: Eine Collage mit sechs typischen Gesichtsausdrücken und kurzen Beschriftungen zeigt die Persönlichkeit deines Tiers. Diese Collagen sind lustig und werden oft geteilt.</p>
 <h3>Ein Jahr mit dem Haustier</h3>
@@ -712,9 +712,9 @@ dict(key="pet-collage", kind="k2", lang="de", path="/de/ideen/haustier-collage/"
 <h2>So erstellst du die Collage in der App</h2>
 <ol>
 <li>Wähle in deiner Galerie zehn bis zwanzig Favoriten aus.</li>
-<li>Öffne Collage Builder und tippe auf Grid für ein Raster, oder auf Try it bei Smart Collage. Die App erkennt auf deinem Gerät Motive, Schärfe und Ausrichtung und sortiert passende Designs nach oben.</li>
+<li>Öffne Collage Builder und wähle über den orangen Plus-Button im Blatt „Erstellen“ die Kachel Raster, oder tippe auf dem Startbildschirm bei Smart Collage auf „Ausprobieren“. Die App erkennt auf deinem Gerät Motive, Schärfe und Ausrichtung und sortiert passende Designs nach oben.</li>
 <li>Prüfe jede Zelle: Ohren, Schwanz und Pfoten sollten nicht unglücklich angeschnitten sein. Verschiebe und zoome, bis es passt.</li>
-<li>Für eine Charakter-Seite wechselst du zu Freestyle und ergänzt kurze Beschriftungen und ein paar Sticker.</li>
+<li>Für eine Charakter-Seite wechselst du zu Freistil und ergänzt kurze Beschriftungen und ein paar Sticker.</li>
 <li>Passe Farben an. Ein leichter Filter wie Clean oder Golden bringt Fell schön zur Geltung.</li>
 <li>Exportiere und teile die Collage oder speichere sie zum Drucken.</li>
 </ol>
@@ -723,8 +723,8 @@ dict(key="pet-collage", kind="k2", lang="de", path="/de/ideen/haustier-collage/"
 <h2>Als Geschenk</h2>
 <p>Eine gedruckte Haustier-Collage freut nicht nur dich, sondern auch Tiersitter, Züchter oder Freunde, die dein Tier lieben. Für einen Abzug in 10×15 cm brauchst du bei 300 DPI etwa 1200×1800 Pixel. Und weil die App ohne Konto und ohne Werbung auskommt, kannst du in Ruhe gestalten, ohne dich durch Anzeigen zu klicken.</p>""",
      faq=[("Wie bekomme ich scharfe Fotos von meinem Haustier?", "Fotografiere bei Tageslicht auf Augenhöhe, achte auf scharfe Augen und nutze Serienbilder, um das beste Foto auszuwählen."),
-          ("Welches Layout passt für Hund und Kind?", "Ein Zwei-Bild-Layout wie die Vorlage Quiet Pair oder ein Before-&-After-Vergleich, wenn du zeigen willst, wie beide gemeinsam groß geworden sind."),
-          ("Kann ich lustige Beschriftungen hinzufügen?", "Ja. In Freestyle setzt du Text in verschiedenen Schriften und ergänzt Sticker und Formen.")],
+          ("Welches Layout passt für Hund und Kind?", "Ein Zwei-Bild-Layout wie die Vorlage Quiet Pair oder ein Vergleich mit „Vorher & Nachher“, wenn du zeigen willst, wie beide gemeinsam groß geworden sind."),
+          ("Kann ich lustige Beschriftungen hinzufügen?", "Ja. Im Freistil setzt du Text in verschiedenen Schriften und ergänzt Sticker und Formen.")],
      related=["family-collage", "freestyle-collage", "choosing-photos-for-a-collage"]),
 
 dict(key="how-to-make-a-photo-collage", kind="k3", lang="de", path="/de/ratgeber/fotocollage-erstellen/",
@@ -754,15 +754,15 @@ dict(key="how-to-make-a-photo-collage", kind="k3", lang="de", path="/de/ratgeber
 <h2>Schritt 4: In der App umsetzen</h2>
 <p>So gehst du in Collage Builder vor:</p>
 <ol>
-<li>Tippe auf dem Startbildschirm unter CREATE auf Grid, Freestyle oder Carousel. Alternativ öffnest du über Browse all die Vorlagen oder tippst bei Smart Collage auf Try it.</li>
+<li>Tippe unten auf den orangen Plus-Button und wähle im Blatt „Erstellen“ unter „Wähle, wie du starten möchtest“ Raster, Freistil oder Karussell. Alternativ öffnest du über „Alle ansehen“ die Vorlagen oder tippst bei Smart Collage auf „Ausprobieren“.</li>
 <li>Wähle deine Fotos. Im Raster sind 1 bis 100 möglich, die App verteilt sie automatisch.</li>
 <li>Ordne die Fotos: Mit langem Tippen tauschst du zwei Bilder, in jeder Zelle kannst du verschieben und zoomen.</li>
 <li>Stelle Abstände, Ränder und abgerundete Ecken ein.</li>
-<li>Bearbeite einzelne Fotos über die Werkzeuge unten im Editor: Replace, Crop, Adjust, Filters, Mask und Border.</li>
+<li>Bearbeite einzelne Fotos über die Werkzeuge unten im Editor: „Ersetzen“, „Zuschneiden“, „Anpassen“, „Filter“, „Maske“ und „Rahmen“.</li>
 <li>Füge bei Bedarf Text und Sticker hinzu.</li>
 </ol>
 <h2>Schritt 5: Farben angleichen</h2>
-<p>Fotos aus verschiedenen Situationen haben unterschiedliche Farben. Über Adjust regelst du Belichtung, Kontrast, Wärme, Lichter und Schatten. Ein gemeinsamer Filter, etwa Clean, Golden, Nordic oder Mono, verbindet die Bilder. Mit dem Intensity-Regler hältst du den Effekt dezent, damit die Fotos natürlich bleiben.</p>
+<p>Fotos aus verschiedenen Situationen haben unterschiedliche Farben. Über „Anpassen“ regelst du Belichtung, Kontrast, Wärme, Lichter und Tiefen. Ein gemeinsamer Filter, etwa Clean, Golden, Nordic oder Mono, verbindet die Bilder. Mit dem Regler „Intensität“ hältst du den Effekt dezent, damit die Fotos natürlich bleiben.</p>
 <h2>Schritt 6: Prüfen</h2>
 <ol class="checks">
 <li><b>Angeschnittene Köpfe</b> Kontrolliere jede Zelle. Kein Gesicht sollte am Rand abgeschnitten sein.</li>
@@ -771,10 +771,10 @@ dict(key="how-to-make-a-photo-collage", kind="k3", lang="de", path="/de/ratgeber
 <li><b>Ausgewogenheit</b> Helle und dunkle Bilder sollten nicht alle auf einer Seite liegen.</li>
 </ol>
 <h2>Schritt 7: Exportieren</h2>
-<p>Tippe auf Export. Im Export-Dialog wählst du unter FORMAT zwischen JPEG, PNG und PDF und unter SIZE die Größe, etwa Standard mit 1080×1350 oder High mit 1728×2160. Für den Druck gibt es höhere Auflösungen bis 8K; Größen über 2160 px sind Teil von Pro. JPEG ist der Allrounder, PNG bewahrt feinen Text und Grafiken verlustfrei, PDF eignet sich für Druckereien. Über den Quality-Regler steuerst du bei JPEG die Kompression, ein Wert um 90 Prozent ist ein guter Kompromiss. Direkt aus dem Dialog kannst du auch drucken.</p>
+<p>Tippe auf „Exportieren“. Im Export-Dialog wählst du unter „Format“ zwischen JPEG, PNG und PDF und unter „Größe“ die Auflösung, etwa „Standard“ mit 1080×1350 oder „Hoch“ mit 1728×2160. Für den Druck gibt es höhere Auflösungen bis 8K; Größen über 2160 px sind Teil von Pro. JPEG ist der Allrounder, PNG bewahrt feinen Text und Grafiken verlustfrei, PDF eignet sich für Druckereien. Über den Regler „Qualität“ steuerst du bei JPEG die Kompression, ein Wert um 90 Prozent ist ein guter Kompromiss. Direkt aus dem Dialog kannst du auch drucken.</p>
 <h2>Schritt 8: Speichern und weitermachen</h2>
-<p>Jedes Design bleibt unter Projects gespeichert. So kannst du später Fotos austauschen, eine zweite Version im Story-Format anlegen oder die Collage im nächsten Jahr als Vorlage nutzen.</p>""",
-     faq=[("Wie erstelle ich am schnellsten eine Fotocollage?", "Wähle die Fotos aus und nutze ein Raster oder lass dir automatisch passende Layouts vorschlagen. In Collage Builder tippst du dafür auf Grid oder bei Smart Collage auf Try it."),
+<p>Jedes Design bleibt unter „Projekte“ gespeichert. So kannst du später Fotos austauschen, eine zweite Version im Story-Format anlegen oder die Collage im nächsten Jahr als Vorlage nutzen.</p>""",
+     faq=[("Wie erstelle ich am schnellsten eine Fotocollage?", "Wähle die Fotos aus und nutze ein Raster oder lass dir automatisch passende Layouts vorschlagen. In Collage Builder wählst du dafür im Blatt „Erstellen“ Raster oder tippst bei Smart Collage auf „Ausprobieren“."),
           ("Wie viele Fotos sollte eine Collage haben?", "Für den Feed zwei bis neun, für eine Story zwei bis fünf. Für Poster dürfen es deutlich mehr sein, das Raster in der App nimmt bis zu 100 Fotos auf."),
           ("In welchem Format sollte ich speichern?", "JPEG für Fotos und zum Teilen, PNG für Collagen mit viel Text oder Grafik, PDF für den Druck.")],
      related=["choosing-photos-for-a-collage", "collage-design-tips", "photo-grid"]),
@@ -812,16 +812,16 @@ dict(key="collage-sizes-for-social-media", kind="k3", lang="de", path="/de/ratge
 <p>Bei Stories und Reels blendet die Plattform oben Profilname und unten Antwortfeld oder Buttons ein. Halte wichtige Fotos und Text deshalb etwas vom oberen und unteren Rand fern. Im Feed zeigen manche Profilansichten Beiträge zudem zugeschnitten als Vorschau. Platziere das wichtigste Motiv eher mittig.</p>
 <h2>Formate in der App einstellen</h2>
 <ol>
-<li>In Collage Builder findest du unter Templates die Größen-Chips Any size, 4:5, 1:1, 9:16, 16:9 und 2:3. Damit filterst du Vorlagen gleich nach dem passenden Format.</li>
-<li>Beim Grid- oder Freestyle-Start legst du das Format für deine eigene Collage fest. Die exakten Social-Media-Größen sind in der App hinterlegt.</li>
-<li>Im Export-Dialog wählst du unter SIZE die Ausgabegröße, zum Beispiel Standard mit 1080×1350 für einen Feed-Beitrag im Hochformat.</li>
+<li>In Collage Builder findest du unter „Vorlagen“ die Größen-Chips „Beliebige Größe“, 4:5, 1:1, 9:16, 16:9 und 2:3. Damit filterst du Vorlagen gleich nach dem passenden Format.</li>
+<li>Über den orangen Plus-Button öffnest du das Blatt „Erstellen“. Die Kachel „Social-Größen“ bietet „Exakte Größen für Posts, Stories und Pins“; bei Raster oder Freistil legst du die Canvas-Größe für deine eigene Collage fest.</li>
+<li>Im Export-Dialog wählst du unter „Größe“ die Ausgabegröße, zum Beispiel Standard mit 1080×1350 für einen Feed-Beitrag im Hochformat.</li>
 </ol>
 <h2>Eine Collage, mehrere Formate</h2>
-<p>Willst du dieselbe Collage im Feed und in der Story zeigen, gestalte zwei Versionen statt eine zu zwängen. Speichere das Design unter Projects, lege eine Kopie im anderen Format an und ordne die Fotos neu. Das dauert wenige Minuten und sieht deutlich besser aus als ein Hochformat mit dicken Balken in der Story.</p>
+<p>Willst du dieselbe Collage im Feed und in der Story zeigen, gestalte zwei Versionen statt eine zu zwängen. Speichere das Design unter „Projekte“, lege eine Kopie im anderen Format an und ordne die Fotos neu. Das dauert wenige Minuten und sieht deutlich besser aus als ein Hochformat mit dicken Balken in der Story.</p>
 <h2>Qualität beim Hochladen</h2>
 <ol class="checks">
 <li><b>Exakte Maße</b> Lade genau in der empfohlenen Größe hoch, dann muss die Plattform weniger umrechnen.</li>
-<li><b>Hohe JPEG-Qualität</b> Ein Quality-Wert um 90 Prozent hält die Datei handlich und das Bild sauber.</li>
+<li><b>Hohe JPEG-Qualität</b> Ein Wert um 90 Prozent beim Regler „Qualität“ hält die Datei handlich und das Bild sauber.</li>
 <li><b>PNG für Text</b> Collagen mit feiner Schrift profitieren von PNG, weil Buchstaben nicht verwaschen.</li>
 <li><b>Nicht größer als nötig</b> Für Social Media bringt ein 8K-Export keinen Vorteil, weil die Plattform ohnehin verkleinert.</li>
 </ol>
@@ -849,7 +849,7 @@ dict(key="print-a-photo-collage", kind="k3", lang="de", path="/de/ratgeber/fotoc
 </table></div>
 <p>Bei großen Postern, die man aus einiger Entfernung betrachtet, kann eine etwas geringere Auflösung genügen. Für alles, was man in die Hand nimmt oder aus der Nähe ansieht, solltest du die 300 DPI einhalten.</p>
 <h2>Das passende Seitenverhältnis</h2>
-<p>Gestalte die Collage gleich im Seitenverhältnis des Drucks. Ein 10×15-Abzug entspricht 2:3, A4 und A3 haben ein Verhältnis von etwa 1:1,41. Druckst du eine Collage im Format 4:5 auf A4, schneidet die Druckerei sie zu oder setzt weiße Ränder. In Collage Builder findest du unter Templates den Größen-Chip 2:3, der zu klassischen Fotoabzügen passt.</p>
+<p>Gestalte die Collage gleich im Seitenverhältnis des Drucks. Ein 10×15-Abzug entspricht 2:3, A4 und A3 haben ein Verhältnis von etwa 1:1,41. Druckst du eine Collage im Format 4:5 auf A4, schneidet die Druckerei sie zu oder setzt weiße Ränder. In Collage Builder findest du unter „Vorlagen“ den Größen-Chip 2:3, der zu klassischen Fotoabzügen passt.</p>
 <h2>Welches Dateiformat?</h2>
 <ul>
 <li><b>PDF</b> ist für Druckereien oft die beste Wahl, besonders bei Collagen mit Text.</li>
@@ -858,16 +858,16 @@ dict(key="print-a-photo-collage", kind="k3", lang="de", path="/de/ratgeber/fotoc
 </ul>
 <h2>So exportierst du für den Druck</h2>
 <ol>
-<li>Öffne dein Design in Collage Builder und tippe auf Export.</li>
-<li>Wähle unter FORMAT PDF, PNG oder JPEG.</li>
-<li>Wähle unter SIZE eine hohe Auflösung. Für A4 und größer brauchst du mehr als 2160 px; diese Größen bis 8K gehören zu Pro.</li>
-<li>Stelle bei JPEG den Quality-Regler hoch, für den Druck gern über 90 Prozent.</li>
-<li>Speichere die Datei oder tippe auf Print, um direkt zu drucken.</li>
+<li>Öffne dein Design in Collage Builder und tippe auf „Exportieren“.</li>
+<li>Wähle unter „Format“ PDF, PNG oder JPEG.</li>
+<li>Wähle unter „Größe“ eine hohe Auflösung. Für A4 und größer brauchst du mehr als 2160 px; diese Größen bis 8K gehören zu Pro.</li>
+<li>Stelle bei JPEG den Regler „Qualität“ hoch, für den Druck gern über 90 Prozent.</li>
+<li>Speichere die Datei oder tippe auf „Druck“, um direkt zu drucken.</li>
 </ol>
 <h2>Checkliste vor dem Druck</h2>
 <ol class="checks">
 <li><b>Rand lassen</b> Druckereien schneiden oft wenige Millimeter ab. Halte Gesichter und Text etwas vom Rand fern.</li>
-<li><b>Helligkeit prüfen</b> Bildschirme leuchten, Papier nicht. Drucke wirken oft dunkler. Hebe die Belichtung über Adjust leicht an, wenn deine Collage sehr dunkel ist.</li>
+<li><b>Helligkeit prüfen</b> Bildschirme leuchten, Papier nicht. Drucke wirken oft dunkler. Hebe die Belichtung über „Anpassen“ leicht an, wenn deine Collage sehr dunkel ist.</li>
 <li><b>Ausgangsfotos prüfen</b> Ein kleines, stark gezoomtes Foto wird im Druck unscharf, selbst wenn die Collage eine hohe Auflösung hat. Zoome Zellen nicht zu weit hinein.</li>
 <li><b>Probedruck</b> Bei großen Formaten lohnt sich ein kleiner Probedruck auf dem Heimdrucker, um Farben und Text zu kontrollieren.</li>
 <li><b>Text gegenlesen</b> Tippfehler fallen gedruckt plötzlich jedem auf.</li>
@@ -875,7 +875,7 @@ dict(key="print-a-photo-collage", kind="k3", lang="de", path="/de/ratgeber/fotoc
 <h2>Matt oder glänzend?</h2>
 <p>Glänzendes Papier lässt Farben kräftig leuchten, spiegelt aber im Rahmen hinter Glas. Mattes Papier wirkt edler, ist unempfindlicher gegen Fingerabdrücke und eignet sich gut für Collagen mit Text oder Schwarz-Weiß-Fotos. Für Geschenke und Wandbilder ist matt oft die angenehmere Wahl.</p>
 <h2>Ideen für gedruckte Collagen</h2>
-<p>Ein Jahresrückblick als Poster, eine Familiencollage für die Großeltern, eine Hochzeits-Dankeskarte oder eine Scrapbook-Seite fürs Fotoalbum: Gedruckte Collagen sind langlebige Erinnerungen. Speichere deine Druckvorlagen unter Projects, dann kannst du sie jederzeit erneut exportieren.</p>""",
+<p>Ein Jahresrückblick als Poster, eine Familiencollage für die Großeltern, eine Hochzeits-Dankeskarte oder eine Scrapbook-Seite fürs Fotoalbum: Gedruckte Collagen sind langlebige Erinnerungen. Speichere deine Druckvorlagen unter „Projekte“, dann kannst du sie jederzeit erneut exportieren.</p>""",
      faq=[("Wie viele Pixel brauche ich für einen A4-Druck?", "Bei 300 DPI etwa 2480×3508 Pixel. Für A3 sind es etwa 3508×4961 Pixel."),
           ("Welches Dateiformat ist für den Druck am besten?", "PDF für Druckereien und Collagen mit Text, PNG für verlustfreie Qualität, JPEG mit hoher Qualität für reine Fotocollagen."),
           ("Warum wirkt mein Ausdruck dunkler als auf dem Handy?", "Bildschirme leuchten selbst, Papier reflektiert nur Licht. Hebe die Belichtung vor dem Druck leicht an und mache bei großen Formaten einen Probedruck.")],
@@ -915,7 +915,7 @@ dict(key="choosing-photos-for-a-collage", kind="k3", lang="de", path="/de/ratgeb
 <h2>Farben zusammendenken</h2>
 <p>Fotos aus derselben Situation passen farblich meist von allein. Schwieriger wird es, wenn du Bilder aus verschiedenen Monaten oder von verschiedenen Kameras kombinierst. Achte dann auf eine gemeinsame Farbfamilie, zum Beispiel warme Töne oder kühle Blautöne. Ein einzelnes Foto, das farblich völlig herausfällt, kannst du mit einem Schwarz-Weiß-Filter retten oder bewusst als Akzent setzen.</p>
 <h2>Hilfe von der App</h2>
-<p>Wer sich mit der Auswahl schwertut, kann Smart Collage in Collage Builder ausprobieren. Die App misst auf deinem Gerät Gesichter, Motive, Schärfe, Ausrichtung und Farbe deiner Fotos und sortiert Designs danach, wie gut sie passen. Unscharfe Bilder oder unpassende Formate werden dabei eher nach hinten sortiert. Das ersetzt nicht deine Entscheidung, zeigt aber schnell, welche Kombination funktioniert. Mit Shuffle bekommst du neue Varianten.</p>
+<p>Wer sich mit der Auswahl schwertut, kann Smart Collage in Collage Builder ausprobieren. Die App misst auf deinem Gerät Gesichter, Motive, Schärfe, Ausrichtung und Farbe deiner Fotos und sortiert Designs danach, wie gut sie passen. Unscharfe Bilder oder unpassende Formate werden dabei eher nach hinten sortiert. Das ersetzt nicht deine Entscheidung, zeigt aber schnell, welche Kombination funktioniert. Mit „Zufällig mischen“ bekommst du neue Varianten.</p>
 <h2>Rechte und Rücksicht</h2>
 <p>Verwende nur Fotos, die du selbst gemacht hast oder für die du die Erlaubnis hast. Sind andere Personen gut erkennbar, frag sie, bevor du die Collage öffentlich teilst. Das gilt besonders für Kinder und für Fotos, die jemand vielleicht nicht so schmeichelhaft findet wie du.</p>
 <h2>Kurz zusammengefasst</h2>
@@ -936,7 +936,7 @@ dict(key="collage-design-tips", kind="k3", lang="de", path="/de/ratgeber/collage
 <h2>2. Weißraum ist kein verschenkter Platz</h2>
 <p>Abstände zwischen den Fotos und ein Rand außen herum lassen die Bilder atmen. Eine Collage mit etwas Luft wirkt fast immer hochwertiger als eine, die bis zum Rand vollgestopft ist.</p>
 <h2>3. Abstände konsequent halten</h2>
-<p>Ob schmal oder breit: Alle Abstände sollten gleich sein, und der Außenrand ungefähr so breit wie die Abstände dazwischen oder etwas breiter. Ungleichmäßige Lücken wirken wie ein Versehen. In Collage Builder stellst du Abstände und Ränder im Raster zentral ein, in Freestyle helfen Hilfslinien und das Einrasten beim Ausrichten.</p>
+<p>Ob schmal oder breit: Alle Abstände sollten gleich sein, und der Außenrand ungefähr so breit wie die Abstände dazwischen oder etwas breiter. Ungleichmäßige Lücken wirken wie ein Versehen. In Collage Builder stellst du Abstände und Ränder im Raster zentral ein, im Freistil helfen Hilfslinien und das Einrasten beim Ausrichten.</p>
 <h2>4. Eine Farbfamilie wählen</h2>
 <p>Fotos mit ähnlichen Farbtönen wirken zusammen ruhig. Gleiche abweichende Bilder an oder verbinde alle mit einem gemeinsamen Filter in niedriger Intensität. Schwarz-Weiß ist die eleganteste Lösung, wenn Fotos aus ganz unterschiedlichen Situationen stammen.</p>
 <h2>5. Hintergrund bewusst wählen</h2>
@@ -965,7 +965,7 @@ dict(key="collage-design-tips", kind="k3", lang="de", path="/de/ratgeber/collage
 <li><b>Text</b> Ist alles lesbar und fehlerfrei?</li>
 </ol>
 <h2>Abkürzung gefällig?</h2>
-<p>Wenn du keine Zeit für Feinschliff hast, liefern Vorlagen und automatisch vorgeschlagene Layouts eine gute Grundlage, bei der Abstände und Proportionen bereits stimmen. In Collage Builder findest du unter Templates Designs in Stilen wie Minimal, Classic, Editorial oder Luxury, und Smart Collage sortiert Designs passend zu deinen Fotos. Danach wendest du die Tipps oben nur noch auf die Details an.</p>""",
+<p>Wenn du keine Zeit für Feinschliff hast, liefern Vorlagen und automatisch vorgeschlagene Layouts eine gute Grundlage, bei der Abstände und Proportionen bereits stimmen. In Collage Builder findest du unter „Vorlagen“ Designs in Stilen wie Minimal, Klassisch, Editorial oder Luxus, und Smart Collage sortiert Designs passend zu deinen Fotos. Danach wendest du die Tipps oben nur noch auf die Details an.</p>""",
      faq=[("Was macht eine Collage schön?", "Ein klares Hauptbild, gleichmäßige Abstände, genug Weißraum, eine einheitliche Farbwelt und sparsam eingesetzter Text."),
           ("Welche Hintergrundfarbe passt zu einer Fotocollage?", "Weiß wirkt klar und modern, Schwarz dramatisch, und eine Farbe aus deinen Fotos verbindet alles zu einer Einheit."),
           ("Wie viele Schriften sollte ich verwenden?", "Höchstens zwei: eine für die Überschrift und eine für kurze Texte.")],

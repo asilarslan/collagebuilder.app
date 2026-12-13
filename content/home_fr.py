@@ -1,12 +1,12 @@
 # Textes d’interface français de collagebuilder.app (Collage Builder: Photo Editor, Android, com.asilarslan.collagebuilder).
 # Uniquement des faits issus de la fiche Google Play ou des vrais écrans ; pas de notes, d’avis, de chiffres ni de prix inventés.
-# L’app est en anglais : les libellés d’interface restent en anglais.
+# L’appli Android est traduite en français : les libellés d’interface cités sont ceux de la version française.
 
 HOME = dict(
     name="Français", locale="fr_FR", badge="fr", badge_alt="Disponible sur Google Play", lang_label="Langue",
     hubs=dict(k1="/fr/collages/", k2="/fr/idees/", k3="/fr/guides/", t1="/fr/creer-collage/", t2="/fr/decouper-carrousel/"),
     title="Collage Builder : faire un collage photo sur Android",
-    desc=("Collage photo sur Android : grilles de 1 à 100 photos, Freestyle, Smart Collage, "
+    desc=("Collage photo sur Android : grilles de 1 à 100 photos, mode Libre, Smart Collage, "
           "carrousels et export 8K. Sans compte ni pub, vos photos restent sur l’appareil."),
     manifest_desc="Appli de collage photo pour Android, avec un créateur de collage en ligne et un découpeur de carrousel gratuits.",
     nav=dict(k1="Collages", k2="Idées", k3="Guides", t1="Collage en ligne gratuit", get="Télécharger l’appli"),
@@ -15,16 +15,16 @@ HOME = dict(
     h1="Transformez vos photos en créations à garder.",
     sub=("Des grilles classiques de 1 à 100 photos, des mises en page libres avec texte et stickers, et des designs "
          "Smart Collage classés selon vos photos. Export jusqu’en 8K, sans compte et sans publicité."),
-    compat="Gratuit sur Google Play · abonnement Pro facultatif · smartphones Android · appli en anglais",
+    compat="Gratuit sur Google Play · abonnement Pro facultatif · smartphones Android · appli en français",
     qr="Scannez avec l’appareil photo de votre téléphone pour obtenir l’appli",
     gallery_h2="Créations réalisées avec Collage Builder",
-    gallery_lead="De vraies mises en page de l’appli : grilles, pages Freestyle, styles Smart Collage, modèles et comparaisons avant/après.",
-    gallery=[("grid", "Grid", "photo-grid"), ("freestyle", "Freestyle", "freestyle-collage"),
-             ("smart", "Smart Collage", "smart-collage"), ("cinematic", "Cinematic", "smart-collage"),
-             ("magazine", "Magazine", "magazine-collage"), ("fashion", "Fashion", "magazine-collage"),
-             ("luxury", "Luxury", None), ("quiet-pair", "Quiet Pair", None), ("still-trio", "Still Trio", "photo-grid"),
+    gallery_lead="De vraies mises en page de l’appli : grilles, pages en mode Libre, styles Smart Collage, modèles et comparaisons avant/après.",
+    gallery=[("grid", "Grille", "photo-grid"), ("freestyle", "Libre", "freestyle-collage"),
+             ("smart", "Collage intelligent", "smart-collage"), ("cinematic", "Cinéma", "smart-collage"),
+             ("magazine", "Magazine", "magazine-collage"), ("fashion", "Mode", "magazine-collage"),
+             ("luxury", "Luxe", None), ("quiet-pair", "Quiet Pair", None), ("still-trio", "Still Trio", "photo-grid"),
              ("white-room", "White Room", None), ("single-frame", "Single Frame", None),
-             ("before-after", "Before & After", "before-and-after")],
+             ("before-after", "Avant et après", "before-and-after")],
     k1_h2="Types de collage", k1_lead="Toutes les façons de créer un collage dans l’appli, avec des conseils sur les photos, la mise en page et l’export.",
     k2_h2="Idées de collage", k2_lead="Anniversaires, voyages, mariages, bébés, familles et animaux : quoi créer et comment.",
     k3_h2="Guides",
@@ -32,41 +32,41 @@ HOME = dict(
     t1_h2="Créateur de collage en ligne gratuit", t1_p="Choisissez quelques photos, une mise en page, et téléchargez votre collage, directement dans le navigateur.", t1_btn="Créer un collage",
     t2_h2="Découpeur de carrousel", t2_p="Coupez une image large en diapositives égales qui se raccordent quand on fait défiler.", t2_btn="Découper une image",
     how_h2="Comment ça marche",
-    steps=[("Choisissez comment commencer", "Touchez Grid, Freestyle ou Carousel, ouvrez un modèle ou essayez Smart Collage."),
+    steps=[("Choisissez comment commencer", "Touchez le bouton + puis Grille, Libre ou Carrousel, partez d’un Modèle ou essayez le Collage intelligent."),
            ("Ajoutez vos photos", "Sélectionnez de 1 à 100 photos. Les grilles les répartissent automatiquement."),
            ("Personnalisez", "Échangez les photos d’un appui long, recadrez et zoomez, ajoutez texte, stickers, filtres et bordures."),
            ("Exportez", "Enregistrez en JPEG, PNG, PDF ou ZIP, de 1080 px jusqu’en 8K, ou imprimez."),
-           ("Reprenez plus tard", "Vos créations restent dans Projects pour continuer à les modifier.")],
+           ("Reprenez plus tard", "Vos créations restent dans Projets pour continuer à les modifier.")],
     features_h2="Ce que vous obtenez",
     features=[("Grille classique", "De 1 à 100 photos, des mises en page avec espacement, marges et coins arrondis."),
-              ("Freestyle", "Calques, groupes, repères d’alignement, masques, bordures, ombres douces, texte et stickers."),
+              ("Mode Libre", "Calques, groupes, repères d’alignement, masques, bordures, ombres douces, texte et stickers."),
               ("Smart Collage", "Vos photos sont analysées sur votre appareil et les designs classés dans onze styles."),
               ("Carrousels sans raccord", "Des carrousels Instagram qui s’enchaînent parfaitement au défilement."),
               ("Retouche photo", "Exposition, contraste, chaleur, grain, vignettage et filtres inspirés de la pellicule."),
               ("Export jusqu’en 8K", "JPEG, PNG, PDF et ZIP ; enregistrez, partagez ou imprimez.")],
     shots_h2="Dans l’appli",
-    shots_alt=["Écran d’accueil de Collage Builder avec Smart Collage et Grid, Freestyle et Carousel",
-               "Résultats Smart Collage classés par pertinence : Cinematic, Magazine, Fashion et Luxury",
+    shots_alt=["Écran d’accueil de Collage Builder avec Collage intelligent et Grille, Libre et Carrousel",
+               "Résultats Smart Collage classés par pertinence : Cinéma, Magazine, Mode et Luxe",
                "Éditeur de collage avec les filtres Original, Clean, Golden, Nordic et Mono et un curseur d’intensité",
-               "Écran Templates avec recherche, filtres de style et formats 4:5, 1:1, 9:16, 16:9 et 2:3",
-               "Comparaison Before & After avec les options Side by side, Stacked et Diagonal",
+               "Écran Modèles avec recherche, filtres de style et formats 4:5, 1:1, 9:16, 16:9 et 2:3",
+               "Comparaison Avant et après avec les options Côte à côte, Empilé et Diagonale",
                "Fenêtre d’export avec JPEG, PNG et PDF et des tailles jusqu’en 4K",
-               "Écran Projects avec les créations récentes",
-               "Écran d’accueil en thème clair avec Continue editing"],
+               "Écran Projets avec les créations récentes",
+               "Écran d’accueil en thème clair avec Continuer la retouche"],
     privacy_h2="Confidentiel par conception",
     privacy_p="Collage Builder fonctionne sur votre appareil. Vos photos sont traitées localement et ne sont jamais envoyées en ligne.",
     privacy_points=["Aucun compte à créer", "Pas de publicité ni de pistage", "Photos analysées sur votre appareil",
                     "Vos photos ne quittent le téléphone que si vous exportez, partagez ou imprimez"],
     faq_h2="Questions fréquentes",
-    faq=[("Combien de photos peut-on mettre dans un collage ?", "La grille classique accepte de 1 à 100 photos et les répartit automatiquement. Freestyle vous permet de placer autant de photos que vous voulez sur des calques."),
-         ("Qu’est-ce que Smart Collage ?", "Vous choisissez des photos, et l’appli mesure sur votre appareil les visages, les sujets, la netteté, l’orientation et les couleurs. Elle classe ensuite des designs dans onze styles, comme Minimal, Editorial, Magazine, Cinematic et Polaroid. Touchez Shuffle pour de nouvelles variantes ou Use best pour commencer à modifier."),
-         ("Peut-on créer un carrousel Instagram ?", "Oui. L’option Carousel crée un design continu exporté en diapositives séparées qui se raccordent au défilement."),
+    faq=[("Combien de photos peut-on mettre dans un collage ?", "La grille classique accepte de 1 à 100 photos et les répartit automatiquement. Le mode Libre vous permet de placer autant de photos que vous voulez sur des calques."),
+         ("Qu’est-ce que Smart Collage ?", "Vous choisissez des photos, et l’appli mesure sur votre appareil les visages, les sujets, la netteté, l’orientation et les couleurs. Elle classe ensuite des designs dans onze styles, comme Minimal, Éditorial, Magazine, Cinéma et Polaroid. Touchez Aléatoire pour de nouvelles variantes ou Utiliser le meilleur pour commencer à modifier."),
+         ("Peut-on créer un carrousel Instagram ?", "Oui. Touchez le bouton +, puis Carrousel : le design se poursuit d’une diapositive à l’autre et chaque diapositive est exportée en image séparée, dans l’ordre, pour se raccorder au défilement."),
          ("Quels formats et tailles d’export ?", "JPEG, PNG, PDF et ZIP, de 1080 px jusqu’en 8K. Au-delà de 2160 px, il faut Pro."),
          ("Collage Builder est-il gratuit ?", "Oui, l’appli est gratuite à télécharger et à utiliser. Collage Builder Pro est un abonnement facultatif qui débloque tous les modèles, Smart Collage, l’export de carrousels, les polices, filtres et stickers premium, ainsi que l’export 4K/8K."),
          ("Mes photos sont-elles envoyées en ligne ?", "Non. L’appli n’a ni compte, ni publicité, ni pistage. Les photos sont traitées sur votre appareil et ne le quittent que lorsque vous exportez, partagez ou imprimez."),
          ("Existe-t-il une version iPhone ?", "L’appli est disponible sur Google Play pour Android. Le créateur de collage et le découpeur de carrousel gratuits de ce site fonctionnent dans n’importe quel navigateur.")],
     cta_h2="Prêt à faire votre premier collage ?",
-    cta_p="Grilles, pages Freestyle et designs Smart Collage, exportés jusqu’en 8K.",
+    cta_p="Grilles, pages en mode Libre et designs Smart Collage, exportés jusqu’en 8K.",
     footer_app="Appli", footer_k1="Types de collage", footer_more="Idées et guides", footer_legal="Mentions",
     privacy="Politique de confidentialité", terms="Conditions d’utilisation", support="Assistance", copyright="Collage Builder",
     sticky="Obtenir Collage Builder",
@@ -75,7 +75,7 @@ HOME = dict(
     back="Retour à l’accueil",
     example="Création réalisée avec Collage Builder",
     hub=dict(
-        k1=("Types de collage photo : grille, Freestyle, Smart Collage…", "Tous les collages possibles avec Collage Builder : grilles photo, pages libres, Smart Collage, carrousels, avant/après, moodboards et bien plus encore.",
+        k1=("Types de collage photo : grille, mode Libre, Smart Collage…", "Tous les collages possibles avec Collage Builder : grilles photo, pages libres, Smart Collage, carrousels, avant/après, moodboards et bien plus encore.",
             "Types de collage", "Choisissez le format adapté à vos photos et à l’endroit où vous les partagerez."),
         k2=("Idées de collage photo : anniversaire, voyage, mariage, bébé", "Idées de collage photo pour anniversaires, voyages, mariages, premiers mois de bébé, familles et animaux, avec mises en page, choix de photos et export.",
             "Idées de collage", "Quoi créer pour chaque occasion, et comment rendre le résultat réussi."),
@@ -116,7 +116,7 @@ HOME = dict(
 <h2>Outil en ligne ou appli Collage Builder</h2>
 <div class="table-scroll"><table>
 <tr><th></th><th>Cet outil gratuit</th><th>Appli Collage Builder</th></tr>
-<tr><td>Photos</td><td>Jusqu’à 9</td><td>De 1 à 100 en grille, illimité en Freestyle</td></tr>
+<tr><td>Photos</td><td>Jusqu’à 9</td><td>De 1 à 100 en grille, illimité en mode Libre</td></tr>
 <tr><td>Mises en page</td><td>Quelques grilles par nombre de photos</td><td>Des centaines de mises en page et modèles, Smart Collage</td></tr>
 <tr><td>Retouche</td><td>Espacement, coins, fond</td><td>Recadrage et zoom, filtres, réglages, texte, stickers, masques</td></tr>
 <tr><td>Export</td><td>JPG ou PNG, jusqu’à 1920 px</td><td>JPEG, PNG, PDF et ZIP, jusqu’en 8K</td></tr>
@@ -138,7 +138,7 @@ HOME = dict(
         empty="L’aperçu de vos diapositives s’affiche ici",
         slide="Diapositive", download_all="Télécharger toutes les diapositives",
         note="Les diapositives sont découpées dans votre navigateur et votre image n’est pas envoyée. Publiez-les dans l’ordre : la diapositive 1 en premier.",
-        upsell="Envie de créer un carrousel continu avec plusieurs photos, du texte et des stickers ? L’option Carousel de Collage Builder le fait sur votre téléphone.",
+        upsell="Envie de créer un carrousel continu avec plusieurs photos, du texte et des stickers ? Le mode Carrousel de Collage Builder le fait sur votre téléphone.",
         body="""<h2>Comment fonctionne un carrousel sans raccord</h2>
 <p>Une publication carrousel affiche plusieurs images que l’on fait défiler une à une. Si vous coupez une seule image large en diapositives égales, les bords se rejoignent parfaitement au défilement et toute la publication donne l’impression d’un long panorama. L’astuce : chaque diapositive a exactement la même taille et les lignes de coupe tombent pile là où une diapositive se termine et où la suivante commence.</p>
 <p>Cet outil fait le calcul pour vous. Si vous choisissez trois diapositives portrait de 1080×1350, l’image est mise à l’échelle pour que sa hauteur atteigne 1350 pixels et que sa largeur couvre 3×1080 pixels. Si votre image est plus large, le curseur Position du recadrage permet de choisir la partie conservée ; si elle est plus haute, il détermine la bande de l’image utilisée.</p>
@@ -155,7 +155,7 @@ HOME = dict(
 <li><b>Surveillez les lignes de coupe.</b> Évitez les visages et le texte pile sur un bord de diapositive. Changez le nombre de diapositives si quelqu’un tombe sur une ligne.</li>
 <li><b>Préférez le portrait 4:5 pour plus d’espace.</b> C’est le format qui occupe le plus de place dans un fil.</li>
 <li><b>Publiez dans l’ordre.</b> La diapositive 1 doit être la première. Les noms de fichiers sont numérotés.</li>
-<li><b>Variez les plaisirs.</b> Dans l’appli Collage Builder, l’option Carousel permet de placer plusieurs photos, du texte et des stickers sur plusieurs diapositives, pour que les éléments passent de l’une à l’autre.</li>
+<li><b>Variez les plaisirs.</b> Dans l’appli Collage Builder, le mode Carrousel permet de placer plusieurs photos, du texte et des stickers sur plusieurs diapositives, pour que les éléments passent de l’une à l’autre.</li>
 </ul>""",
         faq=[("La qualité de ma photo est-elle réduite ?", "Les diapositives sont enregistrées en JPG haute qualité de 1080 pixels de large, la taille affichée par la plupart des fils. Partez d’une grande image pour un résultat le plus net possible."),
              ("Mon image est-elle envoyée en ligne ?", "Non. Elle est découpée sur un canevas dans votre navigateur et ne quitte jamais votre appareil."),

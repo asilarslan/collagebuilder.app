@@ -55,9 +55,13 @@ Copy the exact structure and keys of content/home_en.py (read it). Translate/ada
                 FR k1 /fr/collages/ k2 /fr/idees/ k3 /fr/guides/ t1 /fr/creer-collage/ t2 /fr/decouper-carrousel/
 - gallery: same tuples and same page keys, keep in-app names (Grid, Freestyle, Smart Collage, Cinematic, Magazine, Fashion,
   Luxury, Quiet Pair, Still Trio, White Room, Single Frame, Before & After) in English since the app UI is English.
-- UI words from the app (Grid, Freestyle, Carousel, Smart Collage, Shuffle, Use best, Templates, Projects, Export,
-  Side by side …) stay in English, optionally followed by a short local explanation.
-- compat ends with " · App auf Englisch" / " · app en inglés" / " · appli en anglais".
+- The Android app UI is translated (DE/ES/FR and more): use the exact local labels from the app's strings.xml
+  (android/app/src/main/res/values-<lang>/strings.xml in the private app repo asilarslan/collage-builder), e.g. DE Raster,
+  Freistil, Karussell, Vorlagen, Projekte. Filter names (Original, Clean, Golden, Nordic, Mono) stay English on Android.
+- The + button opens the Create sheet: Smart Collage; "Year in review" (My Year in Nine, Month by Month, Birthday Recap);
+  "Choose how to start" (Grid, Freestyle, Carousel, Scrapbook, Magazine, Moodboard, Before & After, Stitch, Memories,
+  Social sizes); Template.
+- compat ends with " · App auf Deutsch" / " · app en español" / " · appli en français".
 - t1/t2: translate all strings including ratios labels (keep the keys "1:1" etc. EXACT), body HTML and faq.
 - Titles 50-65 chars, desc 140-160 chars, with natural local search phrases (DE "Collage erstellen", "Fotocollage";
   ES "hacer un collage", "collage de fotos"; FR "faire un collage", "montage photo", "collage photo").

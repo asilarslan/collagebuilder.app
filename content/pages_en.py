@@ -223,7 +223,7 @@ dict(key="before-and-after", kind="k1", lang="en", path="/collages/before-and-af
 </ul>
 <h2>How to make it in Collage Builder</h2>
 <ol>
-<li>Start the Before &amp; After layout and add your two photos.</li>
+<li>Tap the orange + button, choose Before &amp; After under Choose how to start, and add your two photos.</li>
 <li>Choose <b>Side by side</b>, <b>Stacked</b> or <b>Diagonal</b>.</li>
 <li>If the order is wrong, tap <b>Swap order</b>.</li>
 <li>Check the result with the drag handle: the screen says "Drag the handle to compare."</li>
@@ -267,7 +267,7 @@ dict(key="moodboard", kind="k1", lang="en", path="/collages/moodboard/",
 </ol>
 <h2>How to make a moodboard in Collage Builder</h2>
 <ol>
-<li>Choose the moodboard layout under the ways to create, or start a <b>Freestyle</b> page if you want full control.</li>
+<li>Tap the orange + button and choose <b>Moodboard</b> under Choose how to start; it adds a Palette from your photos. Start a <b>Freestyle</b> page instead if you want full control.</li>
 <li>Add your anchor photo and the supporting images.</li>
 <li>Add the color palette, choosing tones that appear in your photos.</li>
 <li>Use <b>Crop</b> to tighten texture shots and <b>Border</b> or soft shadows for a pinned-print feel.</li>
@@ -313,7 +313,7 @@ dict(key="photo-stitching", kind="k1", lang="en", path="/collages/photo-stitchin
 </ol>
 <h2>How to stitch photos in Collage Builder</h2>
 <ol>
-<li>Pick the photo stitching option from the ways to create.</li>
+<li>Tap the orange + button and choose Stitch ("Join photos into one long image") under Choose how to start, then pick Vertical or Horizontal.</li>
 <li>Select your photos in the order you want them to appear.</li>
 <li>Choose vertical or horizontal and check that the photos line up edge to edge.</li>
 <li>Use <b>Crop</b> to trim status bars or uneven edges and <b>Replace</b> to change a photo without starting over.</li>
@@ -455,7 +455,7 @@ dict(key="year-in-review", kind="k1", lang="en", path="/collages/year-in-review/
 </ul>
 <h2>How to make it in Collage Builder</h2>
 <ol>
-<li>Open the Year in review options and choose "My Year in Nine", month by month or a birthday recap.</li>
+<li>Tap the orange + button; the Create sheet has a Year in review section with My Year in Nine, Month by Month and Birthday Recap. The best photo of each month is chosen on your device.</li>
 <li>Add your selected photos. Long press to swap two photos and pan inside each cell to frame faces.</li>
 <li>Use <b>Filters</b> with a moderate Intensity, or <b>Adjust</b> warmth and exposure, to even out photos from different seasons.</li>
 <li>Add a title like the year or "Our year" and month labels if you like.</li>

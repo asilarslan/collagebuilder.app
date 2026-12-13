@@ -1,6 +1,6 @@
 # Textos de interfaz en español para collagebuilder.app (Collage Builder: Photo Editor, Android, com.asilarslan.collagebuilder).
 # Solo datos de la ficha de Google Play o de las pantallas reales; sin valoraciones, citas, cifras de usuarios ni precios.
-# Los nombres de la interfaz de la app (Grid, Freestyle, Smart Collage, Export…) se mantienen en inglés, como en la app.
+# La app está traducida al español: los nombres de la interfaz usan sus etiquetas en español (Cuadrícula, Libre, Exportar…).
 
 HOME = dict(
     name="Español", locale="es_ES", badge="es", badge_alt="Disponible en Google Play", lang_label="Idioma",
@@ -15,16 +15,16 @@ HOME = dict(
     h1="Convierte tus fotos en diseños que vale la pena guardar.",
     sub=("Cuadrículas clásicas de 1 a 100 fotos, diseños libres con texto y stickers, y propuestas de Smart Collage "
          "ordenadas según tus fotos. Exporta hasta 8K, sin cuenta y sin anuncios."),
-    compat="Gratis en Google Play · suscripción Pro opcional · móviles Android · app en inglés",
+    compat="Gratis en Google Play · suscripción Pro opcional · móviles Android · app en español",
     qr="Escanea con la cámara del móvil para descargar la app",
     gallery_h2="Diseños hechos con Collage Builder",
     gallery_lead="Diseños reales de la app: cuadrículas, páginas libres, estilos de Smart Collage, plantillas y comparaciones de antes y después.",
-    gallery=[("grid", "Grid", "photo-grid"), ("freestyle", "Freestyle", "freestyle-collage"),
-             ("smart", "Smart Collage", "smart-collage"), ("cinematic", "Cinematic", "smart-collage"),
-             ("magazine", "Magazine", "magazine-collage"), ("fashion", "Fashion", "magazine-collage"),
-             ("luxury", "Luxury", None), ("quiet-pair", "Quiet Pair", None), ("still-trio", "Still Trio", "photo-grid"),
+    gallery=[("grid", "Cuadrícula", "photo-grid"), ("freestyle", "Libre", "freestyle-collage"),
+             ("smart", "Smart Collage", "smart-collage"), ("cinematic", "Cinemático", "smart-collage"),
+             ("magazine", "Revista", "magazine-collage"), ("fashion", "Moda", "magazine-collage"),
+             ("luxury", "Lujo", None), ("quiet-pair", "Quiet Pair", None), ("still-trio", "Still Trio", "photo-grid"),
              ("white-room", "White Room", None), ("single-frame", "Single Frame", None),
-             ("before-after", "Before & After", "before-and-after")],
+             ("before-after", "Antes y después", "before-and-after")],
     k1_h2="Tipos de collage", k1_lead="Todas las formas de crear un collage en la app, con consejos sobre fotos, diseños y exportación.",
     k2_h2="Ideas de collage", k2_lead="Cumpleaños, viajes, bodas, bebés, familia y mascotas: qué hacer y cómo hacerlo.",
     k3_h2="Guías",
@@ -32,35 +32,35 @@ HOME = dict(
     t1_h2="Creador de collages online gratis", t1_p="Elige unas fotos, escoge un diseño y descarga tu collage, directamente en el navegador.", t1_btn="Hacer un collage",
     t2_h2="Divisor de carruseles", t2_p="Corta una imagen ancha en diapositivas iguales que encajan al deslizar.", t2_btn="Dividir una imagen",
     how_h2="Cómo funciona",
-    steps=[("Elige cómo empezar", "Toca Grid, Freestyle o Carousel, abre una plantilla o prueba Smart Collage."),
+    steps=[("Elige cómo empezar", "Toca el botón + y elige Cuadrícula, Libre o Carrusel, empieza con una plantilla o prueba Collage inteligente."),
            ("Añade tus fotos", "Elige de 1 a 100 fotos. Las cuadrículas las equilibran automáticamente."),
            ("Hazlo a tu manera", "Intercambia fotos con una pulsación larga, encuadra y haz zoom, y añade texto, stickers, filtros y bordes."),
            ("Exporta", "Guarda en JPEG, PNG, PDF o ZIP, desde 1080 px hasta 8K, o imprime."),
-           ("Vuelve cuando quieras", "Tus diseños se quedan en Projects para seguir editándolos.")],
+           ("Vuelve cuando quieras", "Tus diseños se quedan en Proyectos para seguir editándolos.")],
     features_h2="Qué incluye",
     features=[("Cuadrícula clásica", "De 1 a 100 fotos, diseños con espaciado, márgenes y esquinas redondeadas."),
-              ("Freestyle", "Capas, grupos, guías de alineación, máscaras, bordes, sombras suaves, texto y stickers."),
+              ("Libre", "Capas, grupos, guías de alineación, máscaras, bordes, sombras suaves, texto y stickers."),
               ("Smart Collage", "Tus fotos se analizan en el dispositivo y los diseños se ordenan en once estilos."),
               ("Carruseles continuos", "Carruseles de Instagram que encajan a la perfección al deslizar."),
               ("Edición de fotos", "Exposición, contraste, calidez, grano, viñeta y filtros de inspiración analógica."),
               ("Exportación hasta 8K", "JPEG, PNG, PDF y ZIP; guarda, comparte o imprime.")],
     shots_h2="Dentro de la app",
-    shots_alt=["Pantalla de inicio de Collage Builder con Smart Collage y las opciones Grid, Freestyle y Carousel",
-               "Resultados de Smart Collage ordenados por encaje: Cinematic, Magazine, Fashion y Luxury",
+    shots_alt=["Pantalla de inicio de Collage Builder con Smart Collage y las opciones Cuadrícula, Libre y Carrusel",
+               "Resultados de Smart Collage ordenados por encaje: Cinemático, Revista, Moda y Lujo",
                "Editor de collage con los filtros Original, Clean, Golden, Nordic y Mono y un control de intensidad",
                "Pantalla de plantillas con búsqueda, filtros de estilo y tamaños 4:5, 1:1, 9:16, 16:9 y 2:3",
-               "Comparación Before & After con las opciones Side by side, Stacked y Diagonal",
+               "Comparación Antes y después con las opciones Lado a lado, Apilado y Diagonal",
                "Hoja de exportación con JPEG, PNG y PDF y tamaños hasta 4K",
-               "Pantalla Projects con diseños recientes",
-               "Pantalla de inicio en tema claro con Continue editing"],
+               "Pantalla Proyectos con diseños recientes",
+               "Pantalla de inicio en tema claro con Seguir editando"],
     privacy_h2="Privacidad desde el diseño",
     privacy_p="Collage Builder funciona en tu dispositivo. Tus fotos se procesan localmente y nunca se suben.",
     privacy_points=["Sin cuenta que crear", "Sin anuncios y sin rastreo", "Las fotos se analizan en tu dispositivo",
                     "Las fotos solo salen del móvil cuando exportas, compartes o imprimes"],
     faq_h2="Preguntas frecuentes",
-    faq=[("¿Cuántas fotos puedo poner en un collage?", "La cuadrícula clásica admite de 1 a 100 fotos y las equilibra automáticamente. En Freestyle puedes colocar todas las fotos que quieras en capas."),
-         ("¿Qué es Smart Collage?", "Eliges tus fotos y la app analiza en tu dispositivo caras, sujetos, nitidez, orientación y color. Después ordena diseños en once estilos, como Minimal, Editorial, Magazine, Cinematic y Polaroid. Toca Shuffle para ver variaciones nuevas o Use best para empezar a editar."),
-         ("¿Puedo hacer un carrusel de Instagram?", "Sí. La opción Carousel crea un diseño continuo que se exporta en diapositivas separadas que encajan al deslizar."),
+    faq=[("¿Cuántas fotos puedo poner en un collage?", "La cuadrícula clásica admite de 1 a 100 fotos y las equilibra automáticamente. Con la opción Libre puedes colocar todas las fotos que quieras en capas."),
+         ("¿Qué es Smart Collage?", "Eliges tus fotos y la app analiza en tu dispositivo caras, sujetos, nitidez, orientación y color. Después ordena diseños en once estilos, como Minimal, Editorial, Revista, Cinemático y Polaroid. Toca Mezclar para ver variaciones nuevas o Usar la mejor para empezar a editar."),
+         ("¿Puedo hacer un carrusel de Instagram?", "Sí. La opción Carrusel crea un diseño continuo que se exporta en diapositivas separadas que encajan al deslizar."),
          ("¿Qué formatos y tamaños de exportación hay?", "JPEG, PNG, PDF y ZIP, desde 1080 px hasta 8K. Los tamaños por encima de 2160 px requieren Pro."),
          ("¿Collage Builder es gratis?", "Sí, se descarga y se usa gratis. Collage Builder Pro es una suscripción opcional que desbloquea todas las plantillas, Smart Collage, la exportación de carruseles, fuentes, filtros y stickers premium, y la exportación en 4K/8K."),
          ("¿Se suben mis fotos?", "No. La app no tiene cuenta, ni anuncios, ni rastreo. Las fotos se procesan en tu dispositivo y solo salen de él cuando exportas, compartes o imprimes."),
@@ -116,7 +116,7 @@ HOME = dict(
 <h2>Herramienta del navegador frente a la app Collage Builder</h2>
 <div class="table-scroll"><table>
 <tr><th></th><th>Esta herramienta gratis</th><th>App Collage Builder</th></tr>
-<tr><td>Fotos</td><td>Hasta 9</td><td>De 1 a 100 en cuadrícula, sin límite en Freestyle</td></tr>
+<tr><td>Fotos</td><td>Hasta 9</td><td>De 1 a 100 en cuadrícula, sin límite en la opción Libre</td></tr>
 <tr><td>Diseños</td><td>Algunas cuadrículas por número de fotos</td><td>Cientos de diseños y plantillas, Smart Collage</td></tr>
 <tr><td>Edición</td><td>Espaciado, esquinas, fondo</td><td>Encuadre y zoom, filtros, ajustes, texto, stickers, máscaras</td></tr>
 <tr><td>Exportación</td><td>JPG o PNG, hasta 1920 px</td><td>JPEG, PNG, PDF y ZIP, hasta 8K</td></tr>
@@ -138,7 +138,7 @@ HOME = dict(
         empty="Aquí aparecerá la vista previa de las diapositivas",
         slide="Diapositiva", download_all="Descargar todas las diapositivas",
         note="Las diapositivas se cortan en tu navegador y tu imagen no se sube. Publícalas en orden: primero la diapositiva 1.",
-        upsell="¿Quieres diseñar un carrusel continuo con varias fotos, texto y stickers? La opción Carousel de Collage Builder lo hace en tu móvil.",
+        upsell="¿Quieres diseñar un carrusel continuo con varias fotos, texto y stickers? La opción Carrusel de Collage Builder lo hace en tu móvil.",
         body="""<h2>Cómo funciona un carrusel continuo</h2>
 <p>Una publicación en carrusel muestra varias imágenes que se van pasando una a una. Si cortas una sola imagen ancha en diapositivas iguales, los bordes coinciden a la perfección al deslizar y toda la publicación se percibe como una larga panorámica. El truco está en que todas las diapositivas tengan exactamente el mismo tamaño y que los cortes caigan justo donde termina una y empieza la siguiente.</p>
 <p>Esta herramienta hace los cálculos por ti. Si eliges tres diapositivas verticales de 1080×1350, la imagen se escala para que su altura sea de 1350 píxeles y su anchura cubra 3×1080 píxeles. Si tu imagen es más ancha, usa el control Posición del recorte para decidir qué parte se conserva; si es más alta, el control decide qué franja de la imagen se usa.</p>
@@ -155,7 +155,7 @@ HOME = dict(
 <li><b>Vigila las líneas de corte.</b> Evita que caras o textos queden justo en el borde de una diapositiva. Cambia el número de diapositivas si alguien cae sobre una línea.</li>
 <li><b>Usa el vertical 4:5 para ganar espacio.</b> Es el formato que más ocupa en el feed.</li>
 <li><b>Súbelas en orden.</b> La diapositiva 1 debe ir primero. Los nombres de archivo van numerados.</li>
-<li><b>Combina elementos.</b> En la app Collage Builder, la opción Carousel te permite colocar varias fotos, texto y stickers a lo largo de las diapositivas, para que los elementos pasen de una a otra.</li>
+<li><b>Combina elementos.</b> En la app Collage Builder, la opción Carrusel te permite colocar varias fotos, texto y stickers a lo largo de las diapositivas, para que los elementos pasen de una a otra.</li>
 </ul>""",
         faq=[("¿Pierde calidad mi foto?", "Las diapositivas se guardan como JPG de alta calidad a 1080 píxeles de ancho, el tamaño que muestran la mayoría de los feeds. Parte de una imagen grande para obtener el resultado más nítido."),
              ("¿Se sube mi imagen?", "No. Se corta en un lienzo dentro de tu navegador y nunca sale de tu dispositivo."),

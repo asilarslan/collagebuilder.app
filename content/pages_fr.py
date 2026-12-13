@@ -1,5 +1,5 @@
 # Pages de contenu françaises de collagebuilder.app (voir PAGES_SPEC.md).
-# Public visé : France, Belgique, Suisse, Québec. L’appli est en anglais : libellés d’interface en anglais.
+# Public visé : France, Belgique, Suisse, Québec. L’appli est traduite en français : libellés d’interface de la version française.
 # Règles : pas de prix, de notes, de chiffres d’utilisateurs ni de vitesses inventés ; Android uniquement.
 
 PAGES = [
@@ -31,13 +31,13 @@ dict(key="photo-grid", kind="k1", lang="fr", path="/fr/collages/grille-photo/",
 <p>Plus vous avez de photos, plus l’espacement doit être fin : avec cinquante images, de gros espaces blancs mangent la place des photos.</p>
 <h2>Créer une grille dans l’appli</h2>
 <ol>
-<li>Sur l’écran d’accueil, touchez <b>Grid</b> dans la rangée CREATE.</li>
+<li>Touchez le bouton <b>+</b> orange de la barre du bas, puis <b>Grille</b> dans la fenêtre <b>Créer</b>.</li>
 <li>Sélectionnez vos photos, de 1 à 100.</li>
 <li>Parcourez les mises en page proposées pour ce nombre de photos.</li>
 <li>Échangez deux photos d’un appui long, puis recadrez et zoomez dans chaque case pour bien placer les visages.</li>
 <li>Réglez l’espacement, les marges et les coins arrondis.</li>
-<li>Si besoin, retouchez une photo avec <b>Adjust</b> ou <b>Filters</b>.</li>
-<li>Touchez <b>Export</b> et choisissez le format et la taille.</li>
+<li>Si besoin, retouchez une photo avec <b>Ajuster</b> ou <b>Filtres</b>.</li>
+<li>Touchez <b>Exporter</b> et choisissez le format et la taille.</li>
 </ol>
 <h2>Format et export</h2>
 <div class="table-scroll"><table>
@@ -56,15 +56,15 @@ dict(key="photo-grid", kind="k1", lang="fr", path="/fr/collages/grille-photo/",
      related=["how-to-make-a-photo-collage", "collage-design-tips", "freestyle-collage"]),
 
 dict(key="freestyle-collage", kind="k1", lang="fr", path="/fr/collages/collage-libre/",
-     title="Collage libre : calques, texte et stickers avec Freestyle",
-     desc="Faites un collage libre sur Android avec Freestyle : calques, groupes, masques, ombres douces, texte, stickers et fonds papier. Conseils et étapes détaillées.",
-     h1="Le collage libre avec Freestyle",
+     title="Collage libre : calques, texte et stickers avec le mode Libre",
+     desc="Faites un collage libre sur Android avec le mode Libre : calques, groupes, masques, ombres douces, texte, stickers et fonds papier. Conseils et étapes détaillées.",
+     h1="Le collage libre avec le mode Libre",
      intro="Quand une grille devient trop sage, le collage libre vous laisse placer chaque photo où vous voulez. Calques, masques, texte et stickers : voici comment garder un résultat soigné.",
      img="freestyle",
      body="""<h2>Le principe du collage libre</h2>
 <p>Dans un collage libre, les photos ne sont pas enfermées dans des cases. Vous les posez, les faites pivoter, les superposez, et vous ajoutez autour du texte, des formes ou des stickers. C’est l’esprit du tableau en liège ou de la page de carnet : plus personnel, plus vivant, mais aussi plus exigeant, car c’est vous qui créez l’équilibre.</p>
-<p>Le mode <b>Freestyle</b> de Collage Builder a été pensé pour ça : calques et groupes, repères d’alignement et magnétisme, masques, bordures et ombres douces, texte avec de belles polices, stickers, formes et fonds papier.</p>
-<h2>Quand préférer Freestyle à une grille</h2>
+<p>Le mode <b>Libre</b> de Collage Builder a été pensé pour ça : calques et groupes, repères d’alignement et magnétisme, masques, bordures et ombres douces, texte avec de belles polices, stickers, formes et fonds papier.</p>
+<h2>Quand préférer le mode Libre à une grille</h2>
 <ul>
 <li>Pour une invitation, une carte ou une affiche avec un titre.</li>
 <li>Pour un collage qui ressemble à un carnet de voyage ou à du scrapbooking.</li>
@@ -88,39 +88,39 @@ dict(key="freestyle-collage", kind="k1", lang="fr", path="/fr/collages/collage-l
 </ol>
 <h2>Créer un collage libre dans l’appli</h2>
 <ol>
-<li>Sur l’accueil, touchez <b>Freestyle</b>.</li>
+<li>Touchez le bouton <b>+</b>, puis <b>Libre</b> dans la fenêtre <b>Créer</b>.</li>
 <li>Choisissez un fond papier ou une couleur.</li>
 <li>Ajoutez vos photos, puis redimensionnez et faites pivoter chacune.</li>
-<li>Appliquez un <b>Mask</b> ou une <b>Border</b> depuis les outils du bas.</li>
+<li>Appliquez un <b>Masque</b> ou une <b>Bordure</b> depuis les outils du bas.</li>
 <li>Ajoutez un titre, quelques stickers ou formes, et alignez-les grâce aux repères.</li>
-<li>Utilisez le bouton des calques pour régler l’ordre de superposition.</li>
-<li>Touchez <b>Export</b> une fois satisfait.</li>
+<li>Utilisez <b>Calques</b> pour régler l’ordre de superposition.</li>
+<li>Touchez <b>Exporter</b> une fois satisfait.</li>
 </ol>
 <h2>Export</h2>
 <p>Un collage libre contient souvent du texte fin : exportez en PNG pour garder des contours nets, ou en JPEG avec une qualité élevée. Pour imprimer une affiche, préférez une grande taille ou le PDF.</p>
 <h2>Retrouver et reprendre son collage</h2>
-<p>Un collage libre se peaufine rarement en une fois. Vos créations restent dans l’onglet Projects, où vous pouvez les rechercher et les trier par date, par nom ou par favoris. Revenez-y le lendemain avec un œil neuf : c’est souvent là qu’on repère le sticker de trop ou le titre mal aligné.</p>""",
-     faq=[("Combien de photos peut-on mettre en Freestyle ?", "Autant que vous voulez, chacune sur son calque. Pour garder une composition lisible, mieux vaut toutefois se limiter à quelques photos fortes."),
+<p>Un collage libre se peaufine rarement en une fois. Vos créations restent dans l’onglet Projets, où vous pouvez les rechercher et les trier par date, par nom ou par favoris. Revenez-y le lendemain avec un œil neuf : c’est souvent là qu’on repère le sticker de trop ou le titre mal aligné.</p>""",
+     faq=[("Combien de photos peut-on mettre en mode Libre ?", "Autant que vous voulez, chacune sur son calque. Pour garder une composition lisible, mieux vaut toutefois se limiter à quelques photos fortes."),
           ("Peut-on aligner les éléments précisément ?", "Oui. Des repères d’alignement apparaissent et les éléments s’aimantent aux bords et au centre quand vous les déplacez."),
-          ("Faut-il Pro pour Freestyle ?", "Freestyle fait partie de l’appli gratuite. Pro débloque notamment tous les modèles et les polices, filtres et stickers premium.")],
+          ("Faut-il Pro pour le mode Libre ?", "Le mode Libre fait partie de l’appli gratuite. Pro débloque notamment tous les modèles et les polices, filtres et stickers premium.")],
      related=["scrapbook-collage", "photo-grid", "collage-design-tips"]),
 
 dict(key="smart-collage", kind="k1", lang="fr", path="/fr/collages/smart-collage/",
      title="Smart Collage : des mises en page classées selon vos photos",
-     desc="Smart Collage analyse vos photos sur l’appareil et classe des designs en onze styles : Minimal, Editorial, Magazine, Cinematic, Polaroid. Mode d’emploi complet.",
+     desc="Smart Collage analyse vos photos sur l’appareil et classe des designs en onze styles : Minimal, Éditorial, Magazine, Cinéma, Polaroid. Mode d’emploi complet.",
      h1="Smart Collage : laisser l’appli proposer la mise en page",
      intro="Vous avez les photos, mais pas l’envie de tester vingt mises en page ? Smart Collage les analyse et vous propose des designs classés selon leur pertinence.",
      img="smart",
      body="""<h2>Comment fonctionne Smart Collage</h2>
 <p>Smart Collage part d’un constat simple : une mise en page réussie dépend des photos que l’on y met. Un portrait serré ne se place pas comme un paysage, une photo floue ne doit pas occuper la plus grande case. L’appli mesure donc, directement sur votre appareil, les visages, les sujets, la netteté, l’orientation et les couleurs de chaque image.</p>
-<p>À partir de ces mesures, elle classe des designs dans onze styles, parmi lesquels Minimal, Editorial, Magazine, Cinematic et Polaroid ; à l’écran, on croise aussi Fashion et Luxury. Le résultat s’affiche avec la mention « Ranked by how well each layout fits your photos. Tap one to edit. » : le premier design est celui qui s’adapte le mieux à votre sélection.</p>
+<p>À partir de ces mesures, elle classe des designs dans onze styles, parmi lesquels Minimal, Éditorial, Magazine, Cinéma et Polaroid, mais aussi Mode et Luxe. Les designs sont classés selon leur adéquation à vos photos : le premier est celui qui s’adapte le mieux à votre sélection, et il suffit d’en toucher un pour le modifier.</p>
 <h2>Les styles en bref</h2>
 <div class="table-scroll"><table>
 <tr><th>Style</th><th>Rendu</th><th>Idéal pour</th></tr>
 <tr><td>Minimal</td><td>Beaucoup de blanc, peu d’éléments</td><td>Photos fortes, intérieurs, produits</td></tr>
-<tr><td>Editorial</td><td>Mise en page de revue, typographie soignée</td><td>Portraits, mode, voyages</td></tr>
+<tr><td>Éditorial</td><td>Mise en page de revue, typographie soignée</td><td>Portraits, mode, voyages</td></tr>
 <tr><td>Magazine</td><td>Couverture et pages de magazine</td><td>Anniversaires, récapitulatifs</td></tr>
-<tr><td>Cinematic</td><td>Format large, ambiance de film</td><td>Paysages, soirées, road trips</td></tr>
+<tr><td>Cinéma</td><td>Format large, ambiance de film</td><td>Paysages, soirées, road trips</td></tr>
 <tr><td>Polaroid</td><td>Tirages instantanés avec cadre blanc</td><td>Souvenirs entre amis, famille</td></tr>
 </table></div>
 <h2>Bien choisir ses photos</h2>
@@ -132,23 +132,23 @@ dict(key="smart-collage", kind="k1", lang="fr", path="/fr/collages/smart-collage
 </ol>
 <h2>Créer un Smart Collage</h2>
 <ol>
-<li>Sur l’écran d’accueil, touchez <b>Try it</b> dans l’encart Smart Collage.</li>
+<li>Sur l’écran d’accueil, touchez <b>Essayer</b> dans l’encart <b>Collage intelligent</b>, ou touchez le bouton <b>+</b>, puis <b>Collage intelligent</b> en haut de la fenêtre <b>Créer</b>.</li>
 <li>Sélectionnez vos photos.</li>
-<li>Parcourez les designs classés : la carte en tête porte la mention <b>Best match</b>.</li>
-<li>Touchez <b>Shuffle</b> pour obtenir de nouvelles variantes si rien ne vous convient.</li>
-<li>Touchez <b>Use best</b> ou un design précis pour l’ouvrir dans l’éditeur.</li>
+<li>Parcourez les designs classés : la carte en tête porte la mention <b>Meilleure correspondance</b>.</li>
+<li>Touchez <b>Aléatoire</b> pour obtenir de nouvelles variantes si rien ne vous convient.</li>
+<li>Touchez <b>Utiliser le meilleur</b> ou un design précis pour l’ouvrir dans l’éditeur.</li>
 <li>Ajustez ensuite librement : échange des photos, filtres, texte, bordures.</li>
-<li>Exportez avec <b>Export</b>.</li>
+<li>Touchez <b>Exporter</b>.</li>
 </ol>
 <h2>Smart Collage et confidentialité</h2>
 <p>Toute l’analyse se fait sur le téléphone : vos photos ne sont pas envoyées en ligne, et l’appli fonctionne sans compte, sans publicité et sans pistage. Smart Collage fait partie de Collage Builder Pro, l’abonnement facultatif de l’appli.</p>
 <h2>Quand garder la main</h2>
-<p>Smart Collage est un excellent point de départ, pas une contrainte. Si vous tenez à ce qu’une photo précise soit la plus grande, ouvrez le design proposé et échangez les photos d’un appui long. Et si vous voulez une composition très personnelle, passez plutôt par Freestyle.</p>
+<p>Smart Collage est un excellent point de départ, pas une contrainte. Si vous tenez à ce qu’une photo précise soit la plus grande, ouvrez le design proposé et échangez les photos d’un appui long. Et si vous voulez une composition très personnelle, passez plutôt par le mode Libre.</p>
 <h2>Exporter le résultat</h2>
-<p>Une fois le design ajusté, touchez Export. Choisissez JPEG pour partager, PNG si le design contient beaucoup de texte fin, ou PDF pour imprimer. La taille Standard en 1080×1350 convient à un fil Instagram ; pour un tirage, montez en taille. Les exports au-delà de 2160 px font partie de Pro.</p>""",
+<p>Une fois le design ajusté, touchez Exporter. Choisissez JPEG pour partager, PNG si le design contient beaucoup de texte fin, ou PDF pour imprimer. La taille Standard en 1080×1350 convient à un fil Instagram ; pour un tirage, montez en taille. Les exports au-delà de 2160 px font partie de Pro.</p>""",
      faq=[("Smart Collage envoie-t-il mes photos sur un serveur ?", "Non. Les visages, sujets, netteté, orientation et couleurs sont mesurés sur votre appareil. Les photos ne quittent le téléphone que si vous exportez, partagez ou imprimez."),
-          ("Que fait le bouton Shuffle ?", "Il génère de nouvelles variantes de designs à partir des mêmes photos, pour explorer d’autres propositions."),
-          ("Peut-on modifier un design proposé ?", "Oui. Touchez un design ou Use best pour l’ouvrir dans l’éditeur, puis changez photos, filtres, texte ou bordures.")],
+          ("Que fait le bouton Aléatoire ?", "Il génère de nouvelles variantes de designs à partir des mêmes photos, pour explorer d’autres propositions."),
+          ("Peut-on modifier un design proposé ?", "Oui. Touchez un design ou Utiliser le meilleur pour l’ouvrir dans l’éditeur, puis changez photos, filtres, texte ou bordures.")],
      related=["magazine-collage", "photo-grid", "choosing-photos-for-a-collage"]),
 
 dict(key="instagram-carousel", kind="k1", lang="fr", path="/fr/collages/carrousel-instagram/",
@@ -159,7 +159,7 @@ dict(key="instagram-carousel", kind="k1", lang="fr", path="/fr/collages/carrouse
      img="cinematic",
      body="""<h2>Qu’est-ce qu’un carrousel continu ?</h2>
 <p>Une publication carrousel regroupe plusieurs images que l’on fait défiler. Dans un carrousel continu, ces images sont les morceaux d’un même grand visuel : une photo, un texte ou un sticker peut commencer sur une diapositive et se terminer sur la suivante. Au défilement, les bords se rejoignent exactement et l’ensemble donne une impression de mouvement très engageante.</p>
-<p>L’option <b>Carousel</b> de Collage Builder crée ce type de design et l’exporte en diapositives séparées, prêtes à publier dans l’ordre.</p>
+<p>Le mode <b>Carrousel</b> de Collage Builder crée ce type de design et l’exporte en diapositives séparées, prêtes à publier dans l’ordre.</p>
 <h2>Bien choisir le format</h2>
 <div class="table-scroll"><table>
 <tr><th>Format</th><th>Taille d’une diapositive</th><th>Remarque</th></tr>
@@ -183,12 +183,12 @@ dict(key="instagram-carousel", kind="k1", lang="fr", path="/fr/collages/carrouse
 </ol>
 <h2>Créer un carrousel dans l’appli</h2>
 <ol>
-<li>Sur l’accueil, touchez <b>Carousel</b> dans la rangée CREATE.</li>
-<li>Choisissez le nombre de diapositives et le format.</li>
+<li>Touchez le bouton <b>+</b>, puis <b>Carrousel</b> dans la fenêtre <b>Créer</b>.</li>
+<li>Réglez le nombre de <b>Diapositives</b> et le format.</li>
 <li>Ajoutez vos photos et placez-les, y compris à cheval sur deux diapositives.</li>
 <li>Ajoutez texte, stickers et formes pour guider le regard.</li>
 <li>Vérifiez qu’aucun visage ni texte ne tombe sur une ligne de coupe.</li>
-<li>Touchez <b>Export</b> : les diapositives sont enregistrées séparément, dans l’ordre.</li>
+<li>Touchez <b>Exporter</b> : les diapositives sont enregistrées séparément, dans l’ordre.</li>
 </ol>
 <p>L’export de carrousels fait partie de Pro, l’abonnement facultatif. Pour découper simplement une seule image large, le découpeur de carrousel gratuit de ce site fonctionne aussi dans le navigateur.</p>
 <h2>Publier sans erreur</h2>
@@ -208,13 +208,13 @@ dict(key="before-and-after", kind="k1", lang="fr", path="/fr/collages/avant-apre
      img="before-after",
      body="""<h2>Pourquoi l’avant/après fonctionne si bien</h2>
 <p>Notre cerveau adore les différences. Placer deux images du même sujet l’une à côté de l’autre rend un changement immédiatement lisible, sans explication. C’est pour cela que les comparaisons avant/après sont si présentes chez les artisans, les coiffeurs, les jardiniers, les passionnés de déco ou de sport, mais aussi pour montrer l’effet d’une retouche photo.</p>
-<p>Collage Builder propose un mode <b>Before & After</b> dédié, avec les étiquettes BEFORE et AFTER, une poignée à faire glisser et trois dispositions : <b>Side by side</b>, <b>Stacked</b> et <b>Diagonal</b>.</p>
+<p>Collage Builder propose un mode <b>Avant et après</b> dédié, avec les étiquettes <b>Avant</b> et <b>Après</b>, une poignée à faire glisser et trois dispositions : <b>Côte à côte</b>, <b>Empilé</b> et <b>Diagonale</b>.</p>
 <h2>Les trois dispositions</h2>
 <div class="table-scroll"><table>
 <tr><th>Disposition</th><th>Rendu</th><th>Quand l’utiliser</th></tr>
-<tr><td>Side by side</td><td>Les deux photos côte à côte</td><td>Photos verticales, portraits, coiffures</td></tr>
-<tr><td>Stacked</td><td>Une photo au-dessus de l’autre</td><td>Photos horizontales, pièces, façades, paysages</td></tr>
-<tr><td>Diagonal</td><td>Séparation en biais</td><td>Rendu plus dynamique, retouches, produits</td></tr>
+<tr><td>Côte à côte</td><td>Les deux photos côte à côte</td><td>Photos verticales, portraits, coiffures</td></tr>
+<tr><td>Empilé</td><td>Une photo au-dessus de l’autre</td><td>Photos horizontales, pièces, façades, paysages</td></tr>
+<tr><td>Diagonale</td><td>Séparation en biais</td><td>Rendu plus dynamique, retouches, produits</td></tr>
 </table></div>
 <h2>Prendre des photos vraiment comparables</h2>
 <ol class="checks">
@@ -226,12 +226,12 @@ dict(key="before-and-after", kind="k1", lang="fr", path="/fr/collages/avant-apre
 </ol>
 <h2>Créer un avant/après dans l’appli</h2>
 <ol>
-<li>Ouvrez le mode Before & After et sélectionnez vos deux photos.</li>
-<li>Choisissez <b>Side by side</b>, <b>Stacked</b> ou <b>Diagonal</b>.</li>
-<li>Si les photos sont inversées, touchez <b>Swap order</b>.</li>
-<li>Faites glisser la poignée pour comparer : l’appli l’indique par « Drag the handle to compare. »</li>
-<li>Pour aller plus loin (texte, recadrage, filtres), touchez <b>Open in editor</b>.</li>
-<li>Exportez avec <b>Export</b>.</li>
+<li>Touchez le bouton <b>+</b>, puis <b>Avant et après</b> dans la fenêtre <b>Créer</b>, et sélectionnez vos deux photos.</li>
+<li>Choisissez <b>Côte à côte</b>, <b>Empilé</b> ou <b>Diagonale</b>.</li>
+<li>Si les photos sont inversées, touchez <b>Inverser l’ordre</b>.</li>
+<li>Faites glisser la poignée pour comparer les deux photos.</li>
+<li>Pour aller plus loin (texte, recadrage, filtres), touchez <b>Ouvrir dans l’éditeur</b>.</li>
+<li>Touchez <b>Exporter</b>.</li>
 </ol>
 <h2>Idées d’avant/après</h2>
 <ul>
@@ -242,12 +242,12 @@ dict(key="before-and-after", kind="k1", lang="fr", path="/fr/collages/avant-apre
 <li><b>Ménage et rangement</b> : un placard ou un garage avant et après tri.</li>
 </ul>
 <h2>Format et export</h2>
-<p>Pour un fil Instagram, une disposition Stacked en portrait 4:5 (1080×1350) occupe bien l’écran ; Side by side fonctionne bien en carré 1:1. Ces formats peuvent changer : vérifiez sur la plateforme. Pour une comparaison de retouche où les détails comptent, exportez en PNG ou en JPEG avec une qualité élevée, afin de ne pas ajouter d’artefacts de compression qui brouilleraient la différence.</p>
+<p>Pour un fil Instagram, la disposition Empilé en portrait 4:5 (1080×1350) occupe bien l’écran  ; la disposition Côte à côte fonctionne bien en carré 1:1. Ces formats peuvent changer : vérifiez sur la plateforme. Pour une comparaison de retouche où les détails comptent, exportez en PNG ou en JPEG avec une qualité élevée, afin de ne pas ajouter d’artefacts de compression qui brouilleraient la différence.</p>
 <h2>Honnêteté avant tout</h2>
 <p>Un avant/après n’a de valeur que s’il est sincère. Évitez de flatter l’« après » avec une meilleure lumière ou un filtre caché : votre public s’en rend souvent compte, et la comparaison perd tout son intérêt.</p>""",
-     faq=[("Peut-on inverser l’avant et l’après ?", "Oui, touchez Swap order pour échanger les deux photos sans les réimporter."),
-          ("Quelle disposition choisir ?", "Side by side pour des photos verticales, Stacked pour des photos horizontales, Diagonal pour un rendu plus dynamique."),
-          ("Peut-on ajouter du texte sur un avant/après ?", "Oui. Touchez Open in editor pour ajouter du texte, des stickers, des filtres ou recadrer les photos.")],
+     faq=[("Peut-on inverser l’avant et l’après ?", "Oui, touchez Inverser l’ordre pour échanger les deux photos sans les réimporter."),
+          ("Quelle disposition choisir ?", "Côte à côte pour des photos verticales, Empilé pour des photos horizontales, Diagonale pour un rendu plus dynamique."),
+          ("Peut-on ajouter du texte sur un avant/après ?", "Oui. Touchez Ouvrir dans l’éditeur pour ajouter du texte, des stickers, des filtres ou recadrer les photos.")],
      related=["photo-stitching", "instagram-carousel", "collage-design-tips"]),
 
 dict(key="moodboard", kind="k1", lang="fr", path="/fr/collages/moodboard/",
@@ -258,7 +258,7 @@ dict(key="moodboard", kind="k1", lang="fr", path="/fr/collages/moodboard/",
      img="white-room",
      body="""<h2>À quoi sert un moodboard</h2>
 <p>Une planche d’inspiration, ou moodboard, n’est pas un simple collage de jolies photos. Elle sert à définir une direction : une ambiance pour refaire un salon, le style d’un mariage, l’univers visuel d’une petite marque, une garde-robe de saison. En réunissant images, matières et couleurs sur une seule page, on voit tout de suite si l’ensemble est cohérent, et on peut le partager avec un artisan, un photographe ou un client.</p>
-<p>Collage Builder propose des moodboards avec palettes : les couleurs dominantes accompagnent les images pour fixer la direction choisie.</p>
+<p>Collage Builder propose un mode <b>Moodboard</b> qui associe vos photos à une palette tirée de vos images : les couleurs dominantes accompagnent les photos pour fixer la direction choisie.</p>
 <h2>Que mettre sur un moodboard</h2>
 <ul>
 <li><b>Une image d’ambiance</b> qui résume l’intention : la pièce, la tenue ou le lieu idéal.</li>
@@ -278,12 +278,12 @@ dict(key="moodboard", kind="k1", lang="fr", path="/fr/collages/moodboard/",
 </ol>
 <h2>Créer un moodboard dans l’appli</h2>
 <ol>
-<li>Dans <b>Templates</b>, cherchez un moodboard ou une mise en page sobre, par exemple via les styles <b>Minimal</b> ou <b>Editorial</b>.</li>
-<li>Ajoutez vos photos, puis une palette de couleurs reprise de vos images.</li>
+<li>Touchez le bouton <b>+</b>, puis <b>Moodboard</b> dans la fenêtre <b>Créer</b>. Vous pouvez aussi chercher dans <b>Modèles</b> une mise en page sobre, par exemple avec les styles <b>Minimal</b> ou <b>Éditorial</b>.</li>
+<li>Ajoutez vos photos : l’appli affiche la <b>Palette tirée de vos photos</b>.</li>
 <li>Recadrez et zoomez dans chaque case pour montrer le bon détail.</li>
-<li>Pour une composition plus libre, passez par <b>Freestyle</b> : calques, formes et texte.</li>
-<li>Uniformisez les images avec <b>Filters</b> à faible intensité si les lumières diffèrent trop.</li>
-<li>Touchez <b>Export</b>.</li>
+<li>Pour une composition plus libre, passez par le mode <b>Libre</b> : calques, formes et texte.</li>
+<li>Uniformisez les images avec <b>Filtres</b> à faible intensité si les lumières diffèrent trop.</li>
+<li>Touchez <b>Exporter</b>.</li>
 </ol>
 <h2>Exemples de moodboards</h2>
 <div class="table-scroll"><table>
@@ -296,7 +296,7 @@ dict(key="moodboard", kind="k1", lang="fr", path="/fr/collages/moodboard/",
 <h2>Partager et imprimer</h2>
 <p>Pour un échange par message, un JPEG suffit. Pour une présentation à un client ou un artisan, le PDF garde une mise en page propre et s’imprime facilement. Si la planche doit être affichée au mur de l’atelier, exportez en grande taille et visez 300 DPI pour le format de tirage choisi.</p>
 <h2>Faire évoluer la planche</h2>
-<p>Un moodboard n’est jamais figé. Au fil du projet, remplacez les images d’inspiration par vos propres photos : l’échantillon de peinture retenu, le tissu commandé, la pièce en cours de travaux. La planche finit par documenter le projet réel, et vous pouvez la reprendre à tout moment depuis Projects.</p>""",
+<p>Un moodboard n’est jamais figé. Au fil du projet, remplacez les images d’inspiration par vos propres photos : l’échantillon de peinture retenu, le tissu commandé, la pièce en cours de travaux. La planche finit par documenter le projet réel, et vous pouvez la reprendre à tout moment depuis Projets.</p>""",
      faq=[("Quelle différence entre un moodboard et un collage ?", "Un collage raconte un souvenir ; un moodboard définit une direction visuelle pour un projet, avec une palette, des matières et des images d’inspiration."),
           ("Combien d’images mettre sur un moodboard ?", "Entre six et quinze images suffisent généralement. Au-delà, la planche perd en clarté."),
           ("Peut-on utiliser des images trouvées en ligne ?", "Pour un usage strictement personnel, c’est courant, mais pour publier ou présenter à un client, utilisez vos propres photos ou des images que vous avez le droit d’utiliser.")],
@@ -310,7 +310,7 @@ dict(key="photo-stitching", kind="k1", lang="fr", path="/fr/collages/assembler-p
      img="editor",
      body="""<h2>Qu’est-ce que l’assemblage de photos ?</h2>
 <p>Assembler des photos, c’est les placer les unes à la suite des autres pour former une seule image longue, verticale ou horizontale. Contrairement à une grille, il n’y a pas de mise en page complexe : l’ordre et l’alignement font tout. Le résultat se lit comme une bande dessinée ou un défilement.</p>
-<p>Collage Builder intègre l’assemblage de photos parmi ses autres façons de créer, à côté des grilles, des carrousels et des modèles.</p>
+<p>Collage Builder propose un mode <b>Assemblage</b> qui réunit vos photos en une seule longue image, verticale ou horizontale, à côté des grilles, des carrousels et des modèles.</p>
 <h2>Les usages les plus courants</h2>
 <ul>
 <li><b>Captures d’écran</b> : une conversation longue, un itinéraire, un tutoriel en plusieurs écrans.</li>
@@ -334,12 +334,12 @@ dict(key="photo-stitching", kind="k1", lang="fr", path="/fr/collages/assembler-p
 </ol>
 <h2>Assembler des photos dans l’appli</h2>
 <ol>
-<li>Choisissez l’assemblage parmi les façons de créer, ou partez d’une grille d’une seule colonne ou d’une seule rangée avec <b>Grid</b>.</li>
+<li>Touchez le bouton <b>+</b>, puis <b>Assemblage</b> dans la fenêtre <b>Créer</b>, et choisissez <b>Vertical</b> ou <b>Horizontal</b>.</li>
 <li>Sélectionnez vos photos dans l’ordre voulu.</li>
 <li>Réorganisez-les d’un appui long si besoin.</li>
-<li>Utilisez <b>Crop</b> pour retirer les parties inutiles, notamment sur les captures d’écran.</li>
-<li>Harmonisez avec <b>Adjust</b> : exposition, contraste, chaleur.</li>
-<li>Touchez <b>Export</b>.</li>
+<li>Utilisez <b>Rogner</b> pour retirer les parties inutiles, notamment sur les captures d’écran.</li>
+<li>Harmonisez avec <b>Ajuster</b> : exposition, contraste, chaleur.</li>
+<li>Touchez <b>Exporter</b>.</li>
 </ol>
 <h2>Export : attention aux images très longues</h2>
 <p>Une image assemblée peut être très haute ou très large. Certaines plateformes la recadrent ou la réduisent fortement, ce qui rend le texte illisible. Pour un fil social, mieux vaut parfois découper l’assemblage en carrousel. Pour garder des captures d’écran nettes, préférez le PNG, qui conserve le texte sans flou. Pour un tutoriel destiné à l’impression ou au partage par message, le PDF est une bonne option.</p>
@@ -347,7 +347,7 @@ dict(key="photo-stitching", kind="k1", lang="fr", path="/fr/collages/assembler-p
 <p>Les captures d’écran contiennent souvent des noms, numéros ou messages privés. Recadrez ou masquez ce qui ne doit pas être partagé avant d’exporter. L’appli traite tout sur votre appareil, mais l’image exportée, elle, sera vue par ceux à qui vous l’envoyez.</p>
 <h2>Petites astuces</h2>
 <p>Pour un panorama maison, prenez vos photos en gardant le téléphone à la même hauteur et en faisant chevaucher chaque image d’environ un tiers avec la précédente : les raccords seront plus faciles à aligner. Pour une recette, numérotez les étapes avec un petit texte dans un coin de chaque photo.</p>""",
-     faq=[("Comment assembler des captures d’écran sans marges ?", "Donnez-leur la même largeur, recadrez les barres d’état avec Crop et mettez l’espacement à zéro avant d’exporter."),
+     faq=[("Comment assembler des captures d’écran sans marges ?", "Donnez-leur la même largeur, recadrez les barres d’état avec Rogner et mettez l’espacement à zéro avant d’exporter."),
           ("Quel format d’export pour des captures d’écran ?", "Le PNG garde le texte net, sans artefacts de compression. Le JPEG suffit pour des photos."),
           ("Mon image assemblée est recadrée sur les réseaux, que faire ?", "Les images très longues sont souvent réduites ou recadrées. Découpez l’assemblage en plusieurs diapositives de carrousel au même format.")],
      related=["instagram-carousel", "before-and-after", "photo-grid"]),
@@ -360,7 +360,7 @@ dict(key="scrapbook-collage", kind="k1", lang="fr", path="/fr/collages/collage-s
      img="still-trio",
      body="""<h2>L’esprit scrapbooking</h2>
 <p>Le scrapbooking, c’est l’art de raconter des souvenirs en page : des photos, mais aussi des dates, des tickets, des petites notes et des décorations. En version numérique, on retrouve cette chaleur avec des fonds papier, des photos bordées de blanc, des ombres douces qui imitent le relief, des stickers et des textes au ton personnel.</p>
-<p>Collage Builder propose des mises en page scrapbook, magazine et souvenir, et son mode Freestyle offre tout ce qu’il faut pour composer une page sur mesure.</p>
+<p>Collage Builder propose des modes <b>Scrapbook</b>, <b>Magazine</b> et <b>Souvenirs</b>, et son mode <b>Libre</b> offre tout ce qu’il faut pour composer une page sur mesure.</p>
 <h2>Les ingrédients d’une belle page</h2>
 <ul>
 <li><b>Un fond papier</b> : kraft, papier crème, quadrillé ou légèrement texturé.</li>
@@ -387,16 +387,16 @@ dict(key="scrapbook-collage", kind="k1", lang="fr", path="/fr/collages/collage-s
 </table></div>
 <h2>Créer une page scrapbook dans l’appli</h2>
 <ol>
-<li>Ouvrez <b>Templates</b> et cherchez une mise en page scrapbook, ou touchez <b>Freestyle</b> sur l’accueil pour partir de zéro.</li>
+<li>Touchez le bouton <b>+</b>, puis <b>Scrapbook</b> dans la fenêtre <b>Créer</b>, ou choisissez <b>Libre</b> pour partir de zéro.</li>
 <li>Choisissez un fond papier.</li>
-<li>Ajoutez vos photos, appliquez une <b>Border</b> blanche et une ombre douce.</li>
+<li>Ajoutez vos photos, appliquez une <b>Bordure</b> blanche et une <b>Ombre</b> douce.</li>
 <li>Inclinez légèrement certaines photos et alignez les autres grâce aux repères.</li>
 <li>Ajoutez un titre et quelques textes avec une police manuscrite ou élégante.</li>
-<li>Terminez par quelques stickers, puis touchez <b>Export</b>.</li>
+<li>Terminez par quelques stickers, puis touchez <b>Exporter</b>.</li>
 </ol>
 <h2>Imprimer ses pages</h2>
 <p>Le scrapbooking numérique prend tout son sens une fois imprimé. Exportez chaque page en grande taille ou en PDF, au format de votre album : un format carré pour un album photo carré, un A4 pour un classeur. Visez 300 DPI, soit 2480×3508 px pour un A4. Gardez une marge autour du texte pour qu’il ne soit pas rogné à l’impression.</p>
-<p>Vos pages restent dans Projects : pratique pour garder le même style d’une page à l’autre et compléter l’album au fil des mois.</p>
+<p>Vos pages restent dans Projets : pratique pour garder le même style d’une page à l’autre et compléter l’album au fil des mois.</p>
 <h2>Une histoire, pas un inventaire</h2>
 <p>La meilleure page de scrapbooking n’est pas celle qui contient le plus de photos, mais celle qui raconte quelque chose. Avant de commencer, résumez la page en une phrase : « le jour où il a nagé seul », « notre dernier été dans cette maison ». Gardez seulement les photos qui servent cette phrase.</p>""",
      faq=[("Peut-on imiter le relief d’un vrai scrapbook ?", "Oui, en ajoutant une ombre douce et une bordure blanche aux photos et en choisissant un fond papier texturé."),
@@ -406,20 +406,20 @@ dict(key="scrapbook-collage", kind="k1", lang="fr", path="/fr/collages/collage-s
 
 dict(key="magazine-collage", kind="k1", lang="fr", path="/fr/collages/collage-magazine/",
      title="Collage magazine : une couverture et des pages de revue",
-     desc="Créez un collage façon magazine sur Android : couverture, titre, typographie et mises en page Editorial, Magazine, Fashion. Choix des photos et export soigné.",
+     desc="Créez un collage façon magazine sur Android : couverture, titre, typographie et styles Éditorial, Magazine et Mode. Choix des photos et export soigné.",
      h1="Le collage façon magazine",
      intro="Une photo pleine page, un grand titre, quelques accroches : le style magazine donne un air professionnel à vos photos. Idéal pour un anniversaire, une rétrospective ou un portrait.",
      img="magazine",
      body="""<h2>Les codes d’une page de magazine</h2>
 <p>Une couverture de magazine repose sur quelques règles simples : une photo forte qui occupe toute la page, un titre en haut en grandes lettres, des accroches courtes sur les côtés et beaucoup de soin dans la typographie. Les pages intérieures, elles, alternent grandes images, colonnes de texte et petites photos de détail. Appliqués à vos photos, ces codes transforment un simple portrait en objet de fierté.</p>
-<p>Collage Builder propose des mises en page magazine, ainsi que les styles <b>Magazine</b>, <b>Editorial</b>, <b>Fashion</b> et <b>Luxury</b> dans Smart Collage et les modèles.</p>
+<p>Collage Builder propose un mode <b>Magazine</b>, avec couvertures et doubles pages éditoriales, ainsi que les styles <b>Magazine</b>, <b>Éditorial</b>, <b>Mode</b> et <b>Luxe</b> dans Smart Collage et les modèles.</p>
 <h2>Quel style choisir</h2>
 <div class="table-scroll"><table>
 <tr><th>Style</th><th>Ambiance</th><th>Pour</th></tr>
 <tr><td>Magazine</td><td>Couverture grand public, titre fort</td><td>Anniversaires, cadeaux, humour</td></tr>
-<tr><td>Editorial</td><td>Revue élégante, mise en page aérée</td><td>Portraits, voyages, récits</td></tr>
-<tr><td>Fashion</td><td>Magazine de mode, cadrages audacieux</td><td>Tenues, looks, shootings</td></tr>
-<tr><td>Luxury</td><td>Sobre et raffiné</td><td>Mariages, produits, intérieurs</td></tr>
+<tr><td>Éditorial</td><td>Revue élégante, mise en page aérée</td><td>Portraits, voyages, récits</td></tr>
+<tr><td>Mode</td><td>Magazine de mode, cadrages audacieux</td><td>Tenues, looks, shootings</td></tr>
+<tr><td>Luxe</td><td>Sobre et raffiné</td><td>Mariages, produits, intérieurs</td></tr>
 </table></div>
 <h2>Les photos qui fonctionnent</h2>
 <ol class="checks">
@@ -438,12 +438,12 @@ dict(key="magazine-collage", kind="k1", lang="fr", path="/fr/collages/collage-ma
 </ul>
 <h2>Créer un collage magazine dans l’appli</h2>
 <ol>
-<li>Ouvrez <b>Templates</b> et filtrez par style, par exemple <b>Editorial</b> ou <b>Luxury</b>, ou laissez Smart Collage proposer des designs Magazine et Fashion.</li>
+<li>Touchez le bouton <b>+</b>, puis <b>Magazine</b> dans la fenêtre <b>Créer</b>. Vous pouvez aussi ouvrir <b>Modèles</b> et filtrer par style, par exemple <b>Éditorial</b> ou <b>Luxe</b>, ou laisser Smart Collage proposer des designs Magazine et Mode.</li>
 <li>Choisissez la taille : 4:5 pour un fil, 2:3 pour un tirage ou une épingle.</li>
 <li>Placez votre photo de couverture et recadrez-la pour laisser de l’espace au titre.</li>
 <li>Modifiez le titre et les accroches ; ajustez couleur et taille du texte.</li>
 <li>Appliquez un filtre discret, par exemple <b>Mono</b> pour un rendu noir et blanc chic.</li>
-<li>Touchez <b>Export</b>.</li>
+<li>Touchez <b>Exporter</b>.</li>
 </ol>
 <h2>Export et impression</h2>
 <p>Un magazine-cadeau mérite d’être imprimé. Exportez en grande taille ou en PDF et visez 300 DPI : 2480×3508 px pour un A4. Pour un partage en ligne, le portrait 4:5 en 1080×1350 convient au fil Instagram ; ce format recommandé peut changer, vérifiez sur la plateforme. Si votre couverture contient beaucoup de texte fin, le PNG garde les lettres bien nettes.</p>
@@ -455,20 +455,20 @@ dict(key="magazine-collage", kind="k1", lang="fr", path="/fr/collages/collage-ma
      related=["smart-collage", "birthday-collage", "print-a-photo-collage"]),
 
 dict(key="year-in-review", kind="k1", lang="fr", path="/fr/collages/retrospective-annee/",
-     title="Rétrospective de l’année en photos : My Year in Nine et plus",
-     desc="Faites la rétrospective de votre année en photos : My Year in Nine, mois par mois ou bilan d’anniversaire. Comment trier et composer votre bilan annuel.",
+     title="Rétrospective de l’année en photos : Mon année en neuf et plus",
+     desc="Faites la rétrospective de votre année en photos : Mon année en neuf, Mois par mois ou Rétro anniversaire. Comment trier et composer votre bilan annuel.",
      h1="Votre année en photos",
      intro="En décembre, la pellicule du téléphone déborde de souvenirs. Une rétrospective en collage permet d’en garder l’essentiel, en neuf photos ou en douze mois.",
      img="project",
      body="""<h2>Pourquoi faire une rétrospective en collage</h2>
 <p>Faire le bilan de l’année en images, c’est à la fois un joli rituel et un excellent moyen de trier ses photos. On redécouvre des moments oubliés, on mesure le chemin parcouru, et on obtient une image à partager ou à imprimer pour la famille. Le format s’est imposé sur les réseaux sociaux en fin d’année, mais il fonctionne tout aussi bien pour un anniversaire ou une rentrée.</p>
-<p>Collage Builder propose plusieurs formules de rétrospective : <b>My Year in Nine</b>, le récapitulatif mois par mois et le bilan d’anniversaire.</p>
+<p>Collage Builder propose une section <b>Rétrospective</b> avec trois formules : <b>Mon année en neuf</b>, <b>Mois par mois</b> et <b>Rétro anniversaire</b>. Vous choisissez des photos de l’année, et la meilleure de chaque mois est sélectionnée directement sur votre appareil.</p>
 <h2>Trois formules</h2>
 <div class="table-scroll"><table>
 <tr><th>Formule</th><th>Photos</th><th>Idéal pour</th></tr>
-<tr><td>My Year in Nine</td><td>9</td><td>Un best-of percutant, en grille carrée</td></tr>
+<tr><td>Mon année en neuf</td><td>9</td><td>Un best-of percutant, en grille carrée</td></tr>
 <tr><td>Mois par mois</td><td>12, une par mois</td><td>Raconter l’année dans l’ordre</td></tr>
-<tr><td>Bilan d’anniversaire</td><td>Variable</td><td>Une année de vie, d’un anniversaire au suivant</td></tr>
+<tr><td>Rétro anniversaire</td><td>Variable</td><td>Une année de vie, d’un anniversaire au suivant</td></tr>
 </table></div>
 <h2>Trier ses photos efficacement</h2>
 <ol class="checks">
@@ -479,20 +479,20 @@ dict(key="year-in-review", kind="k1", lang="fr", path="/fr/collages/retrospectiv
 <li><b>Demandez l’accord.</b> Si d’autres personnes apparaissent et que vous publiez, assurez-vous qu’elles sont d’accord.</li>
 </ol>
 <h2>Composer son récap</h2>
-<p>Pour My Year in Nine, placez la photo la plus forte au centre de la grille : c’est là que le regard se pose en premier. Pour un récap mois par mois, respectez l’ordre chronologique et ajoutez le nom des mois en petit texte. Un fond uni et un espacement fin gardent l’ensemble lisible malgré le nombre de photos. Un même filtre à faible intensité donne de l’unité à des photos prises en toutes saisons.</p>
+<p>Pour Mon année en neuf, placez la photo la plus forte au centre de la grille : c’est là que le regard se pose en premier. Pour un récap mois par mois, respectez l’ordre chronologique et ajoutez le nom des mois en petit texte. Un fond uni et un espacement fin gardent l’ensemble lisible malgré le nombre de photos. Un même filtre à faible intensité donne de l’unité à des photos prises en toutes saisons.</p>
 <h2>Créer une rétrospective dans l’appli</h2>
 <ol>
-<li>Ouvrez <b>Templates</b> et cherchez les modèles de rétrospective, ou touchez <b>Grid</b> pour une grille de 9 ou 12 photos.</li>
-<li>Sélectionnez vos photos dans l’ordre voulu.</li>
-<li>Échangez-les d’un appui long et recadrez chaque case.</li>
-<li>Ajoutez un titre, par exemple « Mon année » suivi de l’année.</li>
-<li>Uniformisez les couleurs avec <b>Filters</b> et le curseur Intensity.</li>
-<li>Touchez <b>Export</b>.</li>
+<li>Touchez le bouton <b>+</b> : la fenêtre <b>Créer</b> s’ouvre.</li>
+<li>Dans la section <b>Rétrospective</b>, touchez <b>Mon année en neuf</b>, <b>Mois par mois</b> ou <b>Rétro anniversaire</b>.</li>
+<li>Choisissez des photos de l’année : la meilleure de chaque mois est sélectionnée sur votre appareil.</li>
+<li>Échangez les photos d’un appui long et recadrez chaque case. Les légendes peuvent être modifiées dans l’éditeur, par exemple pour ajouter un titre comme « Mon année » suivi de l’année.</li>
+<li>Uniformisez les couleurs avec <b>Filtres</b> et le curseur <b>Intensité</b>.</li>
+<li>Touchez <b>Exporter</b>.</li>
 </ol>
 <h2>Partager ou imprimer</h2>
 <p>Pour un fil Instagram, une grille de neuf photos en carré 1:1 (1080×1080) ou en portrait 4:5 (1080×1350) fonctionne bien ; pour une story, choisissez 9:16 (1080×1920). Ces formats peuvent changer : vérifiez sur la plateforme. Un récap mois par mois imprimé en grand format fait aussi un très beau cadeau pour les grands-parents ; exportez alors en PDF ou en grande taille.</p>
-<p>Vos rétrospectives restent dans Projects : l’année prochaine, vous pourrez repartir de la même mise en page pour garder une collection cohérente.</p>""",
-     faq=[("Qu’est-ce que My Year in Nine ?", "C’est une rétrospective en neuf photos : une grille qui résume les meilleurs moments de votre année."),
+<p>Vos rétrospectives restent dans Projets : l’année prochaine, vous pourrez repartir de la même mise en page pour garder une collection cohérente.</p>""",
+     faq=[("Qu’est-ce que Mon année en neuf ?", "C’est une rétrospective en neuf photos : une grille qui résume les plus beaux moments de votre année. Touchez le bouton +, puis Mon année en neuf dans la section Rétrospective."),
           ("Combien de photos pour un récap mois par mois ?", "Douze, une par mois, idéalement dans l’ordre chronologique avec le nom de chaque mois."),
           ("Comment harmoniser des photos prises en toutes saisons ?", "Appliquez le même filtre à toutes les photos avec une intensité faible, et ajustez la chaleur si certaines sont trop froides ou trop chaudes.")],
      related=["photo-grid", "instagram-carousel", "choosing-photos-for-a-collage"]),
@@ -511,7 +511,7 @@ dict(key="birthday-collage", kind="k2", lang="fr", path="/fr/idees/collage-anniv
 <h3>3. Le chiffre de l’âge</h3>
 <p>Une grille dont le nombre de cases correspond à l’âge fêté, jusqu’à cent photos dans une grille classique : 30 photos pour 30 ans. Spectaculaire en grand format.</p>
 <h3>4. Les messages des proches</h3>
-<p>Une page Freestyle avec des photos de chaque invité et une courte phrase de chacun. Parfait quand les proches sont loin.</p>
+<p>Une page en mode Libre avec des photos de chaque invité et une courte phrase de chacun. Parfait quand les proches sont loin.</p>
 <h3>5. Le récap de l’année écoulée</h3>
 <p>Douze photos, une par mois, de l’anniversaire précédent jusqu’à aujourd’hui. Idéal pour le premier anniversaire d’un enfant.</p>
 <h2>Rassembler les bonnes photos</h2>
@@ -525,12 +525,12 @@ dict(key="birthday-collage", kind="k2", lang="fr", path="/fr/idees/collage-anniv
 <h2>Faire le collage dans l’appli</h2>
 <p>Avec Collage Builder sur Android, tout se fait sur le téléphone :</p>
 <ol>
-<li>Pour une grille, touchez <b>Grid</b> ; pour un design prêt à l’emploi, ouvrez <b>Templates</b> ou essayez <b>Smart Collage</b>.</li>
+<li>Touchez le bouton <b>+</b>, puis <b>Grille</b> pour une grille, ou <b>Rétro anniversaire</b> dans la section <b>Rétrospective</b> pour les anniversaires au fil des ans ; pour un design prêt à l’emploi, ouvrez <b>Modèles</b> ou essayez le <b>Collage intelligent</b>.</li>
 <li>Sélectionnez vos photos, jusqu’à 100 dans une grille.</li>
 <li>Réorganisez-les d’un appui long, par exemple dans l’ordre chronologique.</li>
-<li>Uniformisez les vieilles photos avec <b>Adjust</b> ou un filtre noir et blanc comme <b>Mono</b>.</li>
+<li>Uniformisez les vieilles photos avec <b>Ajuster</b> ou un filtre noir et blanc comme <b>Mono</b>.</li>
 <li>Ajoutez un titre : le prénom, l’âge, la date.</li>
-<li>Touchez <b>Export</b>.</li>
+<li>Touchez <b>Exporter</b>.</li>
 </ol>
 <h2>Quel format pour quel usage</h2>
 <div class="table-scroll"><table>
@@ -542,7 +542,7 @@ dict(key="birthday-collage", kind="k2", lang="fr", path="/fr/idees/collage-anniv
 </table></div>
 <p>Les formats recommandés par les plateformes peuvent changer : vérifiez sur la plateforme. Pour une affiche A3, visez 3508×4961 px ; l’export au-delà de 2160 px fait partie de Pro.</p>
 <h2>Petites touches qui font la différence</h2>
-<p>Ajoutez la date de naissance en petit sous le titre, reprenez la couleur préférée de la personne pour le fond, ou terminez la grille par une case vide « à suivre ». Si le collage est une surprise, gardez-le dans Projects jusqu’au jour J pour y ajouter les dernières photos reçues.</p>
+<p>Ajoutez la date de naissance en petit sous le titre, reprenez la couleur préférée de la personne pour le fond, ou terminez la grille par une case vide « à suivre ». Si le collage est une surprise, gardez-le dans Projets jusqu’au jour J pour y ajouter les dernières photos reçues.</p>
 <h2>Le jour de la fête</h2>
 <p>Pour une projection, préparez une version paysage en 16:9 et testez-la à l’avance sur l’écran ou le vidéoprojecteur. Pour un affichage sur une table, un tirage A3 posé sur un chevalet fait toujours son petit effet. Et pensez à garder une version au format story pour que les invités puissent la partager.</p>""",
      faq=[("Combien de photos pour un collage d’anniversaire ?", "Cela dépend de l’idée : neuf à douze pour un best-of, autant que l’âge fêté pour une grille spectaculaire, jusqu’à cent photos dans une grille classique."),
@@ -558,10 +558,10 @@ dict(key="travel-collage", kind="k2", lang="fr", path="/fr/idees/collage-voyage/
      img="single-frame",
      body="""<h2>Six idées pour vos photos de voyage</h2>
 <ul>
-<li><b>Le carnet de route</b> : une page Freestyle façon carnet, avec fond papier, nom des villes, dates et quelques stickers.</li>
+<li><b>Le carnet de route</b> : une page en mode Libre façon carnet, avec fond papier, nom des villes, dates et quelques stickers.</li>
 <li><b>Une grille par étape</b> : un collage par ville ou par journée, avec la même mise en page pour toute la série.</li>
 <li><b>Le panorama en carrousel</b> : un paysage large découpé en diapositives continues qui défilent.</li>
-<li><b>L’ambiance cinéma</b> : le style Cinematic de Smart Collage, au format large, pour un road trip.</li>
+<li><b>L’ambiance cinéma</b> : le style Cinéma de Smart Collage, au format large, pour un road trip.</li>
 <li><b>Les détails du voyage</b> : uniquement des gros plans, plats, portes, carrelages, panneaux.</li>
 <li><b>Le best-of en neuf</b> : les neuf meilleures photos du séjour dans une grille carrée.</li>
 </ul>
@@ -574,15 +574,15 @@ dict(key="travel-collage", kind="k2", lang="fr", path="/fr/idees/collage-voyage/
 <li><b>Pas de doublons.</b> Gardez une seule photo de chaque scène, la meilleure.</li>
 </ol>
 <h2>Trouver la bonne mise en page</h2>
-<p>Un voyage se raconte souvent dans l’ordre. Pour une grille, placez le plan large en grand, puis les moments et les détails autour. Pour un carnet de route, suivez l’itinéraire de haut en bas. Si vos photos sont surtout horizontales, une mise en page paysage 16:9 ou le style Cinematic les met en valeur ; si elles sont verticales, préférez le portrait 4:5 ou 2:3.</p>
+<p>Un voyage se raconte souvent dans l’ordre. Pour une grille, placez le plan large en grand, puis les moments et les détails autour. Pour un carnet de route, suivez l’itinéraire de haut en bas. Si vos photos sont surtout horizontales, une mise en page paysage 16:9 ou le style Cinéma les met en valeur ; si elles sont verticales, préférez le portrait 4:5 ou 2:3.</p>
 <h2>Faire votre collage de voyage dans l’appli</h2>
 <ol>
-<li>Sur l’accueil, touchez <b>Try it</b> pour laisser Smart Collage proposer des designs, ou <b>Grid</b> pour une grille classique.</li>
+<li>Sur l’accueil, touchez <b>Essayer</b> dans l’encart <b>Collage intelligent</b> pour laisser l’appli proposer des designs, ou touchez le bouton <b>+</b>, puis <b>Grille</b> pour une grille classique.</li>
 <li>Sélectionnez les photos du voyage.</li>
-<li>Avec Smart Collage, touchez <b>Shuffle</b> pour d’autres variantes, puis <b>Use best</b>.</li>
+<li>Avec Smart Collage, touchez <b>Aléatoire</b> pour d’autres variantes, puis <b>Utiliser le meilleur</b>.</li>
 <li>Harmonisez les couleurs avec un filtre, par exemple <b>Golden</b> pour une lumière chaude ou <b>Nordic</b> pour des tons froids, et réglez l’intensité.</li>
 <li>Ajoutez le nom du lieu et l’année en texte.</li>
-<li>Touchez <b>Export</b>.</li>
+<li>Touchez <b>Exporter</b>.</li>
 </ol>
 <h2>Formats conseillés</h2>
 <div class="table-scroll"><table>
@@ -594,7 +594,7 @@ dict(key="travel-collage", kind="k2", lang="fr", path="/fr/idees/collage-voyage/
 </table></div>
 <p>Ces formats peuvent changer : vérifiez sur la plateforme avant de publier.</p>
 <h2>Créer en voyage, sans connexion</h2>
-<p>Bonne nouvelle pour les zones sans réseau : Collage Builder traite vos photos sur l’appareil, sans compte et sans envoi en ligne. Vous pouvez composer vos collages le soir à l’hôtel ou dans le train, et les retrouver plus tard dans Projects pour les terminer au retour.</p>
+<p>Bonne nouvelle pour les zones sans réseau : Collage Builder traite vos photos sur l’appareil, sans compte et sans envoi en ligne. Vous pouvez composer vos collages le soir à l’hôtel ou dans le train, et les retrouver plus tard dans Projets pour les terminer au retour.</p>
 <h2>Un album de voyage à imprimer</h2>
 <p>Si vous faites un collage par étape avec la même mise en page, vous obtenez naturellement une série cohérente. Exportez chaque page en PDF ou en grande taille et faites-les imprimer ensemble : un petit album de voyage, bien plus souvent regardé qu’un dossier de photos sur un disque dur.</p>""",
      faq=[("Comment harmoniser des photos de voyage prises à des moments différents ?", "Appliquez le même filtre à toutes les photos avec une intensité modérée, puis ajustez la chaleur et l’exposition des photos qui détonnent."),
@@ -604,17 +604,17 @@ dict(key="travel-collage", kind="k2", lang="fr", path="/fr/idees/collage-voyage/
 
 dict(key="wedding-collage", kind="k2", lang="fr", path="/fr/idees/collage-mariage/",
      title="Collage photo de mariage : idées élégantes pour le grand jour",
-     desc="Idées de collage photo de mariage : faire-part, remerciements, souvenir encadré, livre d’or. Styles Luxury et Editorial, choix des photos et impression soignée.",
+     desc="Idées de collage photo de mariage : faire-part, remerciements, souvenir encadré, livre d’or. Styles Luxe et Éditorial, choix des photos et impression soignée.",
      h1="Idées de collage photo pour un mariage",
      intro="Avant, pendant et après le mariage, un collage photo trouve toujours sa place : save the date, cartes de remerciement, cadeau aux témoins. Voici comment rester élégant.",
      img="luxury",
      body="""<h2>Un collage pour chaque étape</h2>
 <div class="table-scroll"><table>
 <tr><th>Moment</th><th>Idée de collage</th><th>Style conseillé</th></tr>
-<tr><td>Annonce</td><td>Save the date avec deux ou trois photos du couple</td><td>Minimal, Editorial</td></tr>
+<tr><td>Annonce</td><td>Save the date avec deux ou trois photos du couple</td><td>Minimal, Éditorial</td></tr>
 <tr><td>Préparatifs</td><td>Moodboard de la décoration et des tenues</td><td>Minimal, palette</td></tr>
 <tr><td>Jour J</td><td>Photos des invités affichées à l’entrée</td><td>Polaroid, grille</td></tr>
-<tr><td>Après</td><td>Cartes de remerciement</td><td>Luxury, Editorial</td></tr>
+<tr><td>Après</td><td>Cartes de remerciement</td><td>Luxe, Éditorial</td></tr>
 <tr><td>Souvenir</td><td>Grand tirage encadré, cadeau aux témoins</td><td>Grille, Magazine</td></tr>
 </table></div>
 <h2>Choisir les photos</h2>
@@ -634,12 +634,12 @@ dict(key="wedding-collage", kind="k2", lang="fr", path="/fr/idees/collage-mariag
 </ul>
 <h2>Créer le collage dans l’appli</h2>
 <ol>
-<li>Ouvrez <b>Templates</b> et filtrez par style <b>Luxury</b>, <b>Minimal</b> ou <b>Editorial</b> ; des modèles sobres comme <b>Quiet Pair</b> ou <b>White Room</b> conviennent bien à quelques photos.</li>
+<li>Ouvrez <b>Modèles</b> et filtrez par style <b>Luxe</b>, <b>Minimal</b> ou <b>Éditorial</b> ; des modèles sobres comme <b>Quiet Pair</b> ou <b>White Room</b> conviennent bien à quelques photos.</li>
 <li>Choisissez la taille : 2:3 pour une carte imprimée, 4:5 pour un partage en ligne.</li>
 <li>Ajoutez vos photos et recadrez chacune dans sa case.</li>
 <li>Appliquez un filtre discret ou <b>Mono</b> pour un noir et blanc chic.</li>
 <li>Modifiez le texte : prénoms, date, message.</li>
-<li>Touchez <b>Export</b>, puis choisissez <b>PDF</b> ou <b>Print</b> pour imprimer.</li>
+<li>Touchez <b>Exporter</b>, puis choisissez <b>PDF</b> ou <b>Impression</b> pour imprimer.</li>
 </ol>
 <h2>Imprimer cartes et tirages</h2>
 <p>Pour des cartes de remerciement au format 10×15 cm, exportez en 1200×1800 px au minimum, soit 300 DPI. Pour un tirage A4 encadré, visez 2480×3508 px ; pour un A3, 3508×4961 px. Le PDF est pratique pour l’imprimeur. Les exports au-delà de 2160 px font partie de Pro, l’abonnement facultatif de Collage Builder. Prévoyez une petite marge autour du texte : les imprimeurs rognent parfois quelques millimètres sur les bords.</p>
@@ -647,7 +647,7 @@ dict(key="wedding-collage", kind="k2", lang="fr", path="/fr/idees/collage-mariag
 <p>Après la fête, créez un collage par table avec les photos des invités qui y étaient assis, et envoyez-le à chacun avec vos remerciements. Une attention simple, très appréciée, et bien plus personnelle qu’une carte générique.</p>
 <h2>Les erreurs à éviter</h2>
 <p>Trop de photos tue l’élégance : un collage de mariage n’est pas un album complet. Évitez aussi les stickers fantaisie et les polices trop chargées, qui vieillissent mal. Enfin, relisez soigneusement les prénoms et la date avant d’imprimer une centaine de cartes : une faute coûte cher à corriger après coup.</p>""",
-     faq=[("Quel style choisir pour un collage de mariage ?", "Les styles Luxury, Minimal et Editorial donnent un rendu élégant. Le noir et blanc unifie facilement des photos de sources différentes."),
+     faq=[("Quel style choisir pour un collage de mariage ?", "Les styles Luxe, Minimal et Éditorial donnent un rendu élégant. Le noir et blanc unifie facilement des photos de sources différentes."),
           ("Quelle résolution pour des cartes de remerciement ?", "Pour un format 10×15 cm, au moins 1200×1800 px, ce qui correspond à 300 DPI."),
           ("Peut-on utiliser les photos du photographe ?", "Vérifiez votre contrat ou demandez-lui : la plupart des photographes autorisent un usage personnel, mais les conditions varient.")],
      related=["moodboard", "print-a-photo-collage", "family-collage"]),
@@ -660,7 +660,7 @@ dict(key="baby-month-by-month", kind="k2", lang="fr", path="/fr/idees/bebe-mois-
      img="quiet-pair",
      body="""<h2>Le principe</h2>
 <p>Chaque mois, à la même date, on photographie bébé dans les mêmes conditions : même décor, même cadrage, parfois avec le même doudou à côté pour mesurer la croissance. Au bout d’un an, on assemble les douze photos dans une grille, souvent avec une photo de naissance en plus. Le résultat est saisissant, et c’est l’un des collages les plus imprimés et offerts aux grands-parents.</p>
-<p>Collage Builder propose justement des récapitulatifs mois par mois parmi ses façons de créer, à côté des grilles classiques.</p>
+<p>Collage Builder propose justement une formule <b>Mois par mois</b>, une photo pour chaque mois, dans la section <b>Rétrospective</b> de la fenêtre <b>Créer</b>, à côté des grilles classiques.</p>
 <h2>Réussir les photos mensuelles</h2>
 <ol class="checks">
 <li><b>Une date fixe.</b> Le jour du mois de la naissance, ou le plus proche possible. Une alarme dans le téléphone aide.</li>
@@ -680,19 +680,19 @@ dict(key="baby-month-by-month", kind="k2", lang="fr", path="/fr/idees/bebe-mois-
 </table></div>
 <h2>Faire le collage dans l’appli</h2>
 <ol>
-<li>Ouvrez le modèle mois par mois dans <b>Templates</b>, ou touchez <b>Grid</b> et sélectionnez douze ou treize photos.</li>
+<li>Touchez le bouton <b>+</b>, puis <b>Mois par mois</b> dans la section <b>Rétrospective</b>, ou <b>Grille</b> si vous préférez sélectionner vous-même douze ou treize photos.</li>
 <li>Placez les photos dans l’ordre chronologique ; échangez-les d’un appui long si besoin.</li>
 <li>Recadrez chaque case pour que bébé ait toujours la même taille apparente.</li>
-<li>Harmonisez les couleurs avec <b>Adjust</b> : la chaleur varie souvent d’un mois à l’autre.</li>
+<li>Harmonisez les couleurs avec <b>Ajuster</b> : la chaleur varie souvent d’un mois à l’autre.</li>
 <li>Ajoutez un petit texte dans chaque case : « 1 mois », « 2 mois »… et le prénom en titre.</li>
-<li>Touchez <b>Export</b>.</li>
+<li>Touchez <b>Exporter</b>.</li>
 </ol>
 <h2>Imprimer et offrir</h2>
-<p>Un collage mois par mois se regarde de près : imprimez-le assez grand. Pour un tirage 20×25 cm, exportez en 2400×3000 px ; pour un A4, en 2480×3508 px, soit 300 DPI. Le PDF est pratique pour l’imprimeur. Pensez à en commander plusieurs : grands-parents, parrain et marraine en voudront souvent un. Vous pouvez aussi utiliser la comparaison Before &amp; After pour montrer en une image la naissance et le premier anniversaire.</p>
+<p>Un collage mois par mois se regarde de près : imprimez-le assez grand. Pour un tirage 20×25 cm, exportez en 2400×3000 px ; pour un A4, en 2480×3508 px, soit 300 DPI. Le PDF est pratique pour l’imprimeur. Pensez à en commander plusieurs : grands-parents, parrain et marraine en voudront souvent un. Vous pouvez aussi utiliser le mode <b>Avant et après</b> pour montrer en une image la naissance et le premier anniversaire.</p>
 <h2>Confidentialité</h2>
 <p>Les photos de bébé sont précieuses. Collage Builder fonctionne sans compte, sans publicité et sans pistage, et traite les photos sur votre appareil : rien n’est envoyé en ligne tant que vous ne partagez pas vous-même. Avant de publier sur les réseaux, réfléchissez à ce que vous souhaitez rendre public ; un tirage pour la famille est parfois la meilleure destination.</p>
 <h2>Et après la première année ?</h2>
-<p>Beaucoup de parents continuent avec un collage par an, à chaque anniversaire, en gardant le même décor. Conservez votre mise en page dans Projects : vous la retrouverez d’une année sur l’autre pour une collection parfaitement cohérente.</p>""",
+<p>Beaucoup de parents continuent avec un collage par an, à chaque anniversaire, en gardant le même décor. Conservez votre mise en page dans Projets : vous la retrouverez d’une année sur l’autre pour une collection parfaitement cohérente.</p>""",
      faq=[("Que faire si j’ai raté un mois ?", "Utilisez la photo la plus proche de la date, ou laissez une case avec simplement le nom du mois. Personne ne vous en voudra."),
           ("Comment garder bébé à la même taille dans chaque case ?", "Prenez les photos à la même distance, puis recadrez et zoomez dans chaque case de la grille pour ajuster."),
           ("Quelle taille pour imprimer le collage ?", "Au moins 2400×3000 px pour un 20×25 cm, ou 2480×3508 px pour un A4, ce qui correspond à 300 DPI.")],
@@ -730,18 +730,18 @@ dict(key="family-collage", kind="k2", lang="fr", path="/fr/idees/collage-famille
 </table></div>
 <h2>Créer le collage dans l’appli</h2>
 <ol>
-<li>Touchez <b>Grid</b> pour une grille, ou ouvrez <b>Templates</b> pour un modèle prêt à l’emploi.</li>
+<li>Touchez le bouton <b>+</b>, puis <b>Grille</b> pour une grille ou <b>Souvenirs</b> pour une mise en page famille ; vous pouvez aussi ouvrir <b>Modèles</b> pour un modèle prêt à l’emploi.</li>
 <li>Sélectionnez les photos ; la grille les répartit automatiquement.</li>
 <li>Placez la photo de groupe la plus réussie dans la plus grande case.</li>
 <li>Échangez les photos d’un appui long pour équilibrer les générations.</li>
 <li>Appliquez <b>Mono</b> ou un filtre commun pour unifier les époques.</li>
 <li>Ajoutez un titre : le nom de famille, une date, un mot affectueux.</li>
-<li>Touchez <b>Export</b>, puis <b>Print</b> ou <b>PDF</b> si vous imprimez.</li>
+<li>Touchez <b>Exporter</b>, puis <b>Impression</b> ou <b>PDF</b> si vous imprimez.</li>
 </ol>
 <h2>Un cadeau pour les grands-parents</h2>
 <p>Les grands-parents préfèrent souvent un tirage à une image sur un téléphone. Exportez en grande taille ou en PDF : 2400×3000 px pour un 20×25 cm, 3508×4961 px pour une affiche A3, à 300 DPI. Les exports au-delà de 2160 px font partie de Pro. Un cadre simple, blanc ou bois clair, mettra le collage en valeur.</p>
 <h2>Faire vivre le collage</h2>
-<p>Un collage de famille peut devenir un rendez-vous annuel. Gardez la mise en page dans Projects et mettez-la à jour chaque année : nouvelles naissances, enfants qui grandissent, nouvelle maison. Collage Builder garde vos projets sur l’appareil, sans compte à créer, pour reprendre l’édition quand vous voulez.</p>
+<p>Un collage de famille peut devenir un rendez-vous annuel. Gardez la mise en page dans Projets et mettez-la à jour chaque année : nouvelles naissances, enfants qui grandissent, nouvelle maison. Collage Builder garde vos projets sur l’appareil, sans compte à créer, pour reprendre l’édition quand vous voulez.</p>
 <h2>Un mot sur les photos anciennes</h2>
 <p>Les vieux tirages ont souvent jauni ou pâli. Avant de les intégrer, corrigez l’exposition et la chaleur avec les réglages ; un léger grain peut même renforcer leur charme. Si une photo est vraiment abîmée, placez-la dans une petite case : elle garde sa valeur sentimentale sans attirer l’œil sur ses défauts.</p>""",
      faq=[("Comment mélanger photos anciennes et récentes ?", "Un passage en noir et blanc avec le filtre Mono, ou un même filtre à faible intensité, unifie facilement des photos de différentes époques."),
@@ -776,12 +776,12 @@ dict(key="pet-collage", kind="k2", lang="fr", path="/fr/idees/collage-animaux/",
 <p>Pour trois photos fortes, un modèle comme <b>Still Trio</b> met chacune en valeur. Pour une série de bêtises ou de siestes, une grille régulière souligne la répétition et fait sourire. Pour un portrait officiel, une seule grande photo avec un titre, façon <b>Single Frame</b>, suffit. Smart Collage mesure aussi la netteté et les sujets de vos photos pour proposer des designs adaptés : pratique quand la moitié des photos sont un peu floues.</p>
 <h2>Faire le collage dans l’appli</h2>
 <ol>
-<li>Sur l’accueil, touchez <b>Try it</b> pour Smart Collage, ou <b>Grid</b> pour une grille.</li>
+<li>Sur l’accueil, touchez <b>Essayer</b> dans l’encart <b>Collage intelligent</b>, ou touchez le bouton <b>+</b>, puis <b>Grille</b> pour une grille.</li>
 <li>Sélectionnez vos photos préférées.</li>
 <li>Recadrez chaque case pour centrer la tête de l’animal.</li>
-<li>Améliorez les photos avec <b>Adjust</b> : un peu d’exposition pour les pelages sombres, un peu moins pour les blancs.</li>
+<li>Améliorez les photos avec <b>Ajuster</b> : un peu d’exposition pour les pelages sombres, un peu moins pour les blancs.</li>
 <li>Ajoutez le nom de l’animal et quelques stickers.</li>
-<li>Touchez <b>Export</b>.</li>
+<li>Touchez <b>Exporter</b>.</li>
 </ol>
 <h2>Formats pour partager</h2>
 <div class="table-scroll"><table>
@@ -821,37 +821,37 @@ dict(key="how-to-make-a-photo-collage", kind="k3", lang="fr", path="/fr/guides/f
 <div class="table-scroll"><table>
 <tr><th>Type</th><th>Quand l’utiliser</th></tr>
 <tr><td>Grille</td><td>Plusieurs photos de même importance, de 1 à 100</td></tr>
-<tr><td>Freestyle</td><td>Composition libre avec texte, stickers, masques</td></tr>
+<tr><td>Libre</td><td>Composition libre avec texte, stickers, masques</td></tr>
 <tr><td>Smart Collage</td><td>Laisser l’appli proposer des designs adaptés</td></tr>
-<tr><td>Carousel</td><td>Publication en plusieurs diapositives continues</td></tr>
+<tr><td>Carrousel</td><td>Publication en plusieurs diapositives continues</td></tr>
 <tr><td>Modèle</td><td>Un design prêt à l’emploi, à remplir avec vos photos</td></tr>
 </table></div>
 <h2>Étape 4 : choisir le format</h2>
-<p>Décidez du format avant de placer les photos : changer de proportion à la fin oblige à tout recadrer. Pour un fil Instagram, le portrait 4:5 (1080×1350) prend le plus de place ; pour une story, le 9:16 (1080×1920) ; pour un tirage 10×15 cm, le 2:3. Ces formats peuvent changer : vérifiez sur la plateforme. Dans Templates, des filtres de taille (4:5, 1:1, 9:16, 16:9, 2:3) aident à trouver un modèle au bon format.</p>
+<p>Décidez du format avant de placer les photos : changer de proportion à la fin oblige à tout recadrer. Pour un fil Instagram, le portrait 4:5 (1080×1350) prend le plus de place ; pour une story, le 9:16 (1080×1920) ; pour un tirage 10×15 cm, le 2:3. Ces formats peuvent changer : vérifiez sur la plateforme. Dans Modèles, des filtres de taille (4:5, 1:1, 9:16, 16:9, 2:3) aident à trouver un modèle au bon format.</p>
 <h2>Étape 5 : composer dans l’appli</h2>
 <p>Voici le déroulé avec Collage Builder, sur Android :</p>
 <ol>
-<li>Sur l’écran d’accueil, touchez <b>Grid</b>, <b>Freestyle</b> ou <b>Carousel</b>, ouvrez un modèle depuis <b>Templates</b>, ou touchez <b>Try it</b> pour Smart Collage.</li>
+<li>Touchez le bouton <b>+</b> orange : dans la fenêtre <b>Créer</b>, choisissez <b>Grille</b>, <b>Libre</b>, <b>Carrousel</b>, <b>Collage intelligent</b> ou <b>Modèle</b>. Vous pouvez aussi partir d’un modèle depuis l’onglet <b>Modèles</b>.</li>
 <li>Sélectionnez vos photos.</li>
 <li>Échangez deux photos d’un appui long ; recadrez et zoomez dans chaque case.</li>
 <li>Réglez l’espacement, les marges et les coins arrondis.</li>
-<li>Utilisez les outils du bas : <b>Replace</b>, <b>Crop</b>, <b>Adjust</b>, <b>Filters</b>, <b>Mask</b>, <b>Border</b>.</li>
-<li>Ajoutez du texte ou des stickers si besoin ; annulez une action avec le bouton undo.</li>
+<li>Utilisez les outils du bas : <b>Remplacer</b>, <b>Rogner</b>, <b>Ajuster</b>, <b>Filtres</b>, <b>Masque</b>, <b>Bordure</b>.</li>
+<li>Ajoutez du texte ou des stickers si besoin ; annulez une action avec <b>Annuler</b>.</li>
 </ol>
 <h2>Étape 6 : harmoniser les couleurs</h2>
-<p>Des photos prises à des moments différents n’ont pas la même couleur. Corrigez d’abord l’exposition et la chaleur des photos qui détonnent avec <b>Adjust</b>, puis appliquez éventuellement un filtre commun, par exemple <b>Clean</b> ou <b>Golden</b>, à faible intensité grâce au curseur Intensity. Le noir et blanc avec <b>Mono</b> reste la solution la plus radicale pour unifier un ensemble disparate.</p>
+<p>Des photos prises à des moments différents n’ont pas la même couleur. Corrigez d’abord l’exposition et la chaleur des photos qui détonnent avec <b>Ajuster</b>, puis appliquez éventuellement un filtre commun, par exemple <b>Clean</b> ou <b>Golden</b>, à faible intensité grâce au curseur <b>Intensité</b>. Le noir et blanc avec <b>Mono</b> reste la solution la plus radicale pour unifier un ensemble disparate.</p>
 <h2>Étape 7 : exporter</h2>
 <ol>
-<li>Touchez <b>Export</b>.</li>
+<li>Touchez <b>Exporter</b>.</li>
 <li>Choisissez le format : JPEG pour partager, PNG pour du texte fin, PDF pour imprimer. Le ZIP regroupe plusieurs fichiers, par exemple les diapositives d’un carrousel.</li>
-<li>Choisissez la taille : Standard (1080×1350) pour les réseaux, High ou plus pour l’impression. Au-delà de 2160 px, il faut Pro.</li>
-<li>Réglez la qualité, puis enregistrez dans la galerie, partagez ou touchez <b>Print</b>.</li>
+<li>Choisissez la taille : Standard (1080×1350) pour les réseaux, Élevé ou plus pour l’impression. Au-delà de 2160 px, il faut Pro.</li>
+<li>Réglez la <b>Qualité</b>, puis enregistrez dans la galerie, partagez ou touchez <b>Impression</b>.</li>
 </ol>
 <h2>Étape 8 : garder une trace</h2>
-<p>Le collage reste dans l’onglet Projects, où vous pouvez le retrouver, le trier par date ou par nom, et le modifier plus tard. Pratique pour corriger une faute repérée après coup ou décliner le même collage dans un autre format.</p>""",
+<p>Le collage reste dans l’onglet Projets, où vous pouvez le retrouver, le trier par date ou par nom, et le modifier plus tard. Pratique pour corriger une faute repérée après coup ou décliner le même collage dans un autre format.</p>""",
      faq=[("Combien de temps faut-il pour faire un collage ?", "Cela dépend surtout du tri des photos. Une fois la sélection faite, une grille ou un design Smart Collage se compose rapidement."),
           ("Quel format choisir si je ne sais pas où je vais publier ?", "Le carré 1:1 est le plus universel. Pour un fil Instagram, le portrait 4:5 occupe plus de place."),
-          ("Peut-on modifier un collage après l’avoir exporté ?", "Oui, s’il est encore dans Projects : ouvrez-le, modifiez-le et exportez-le à nouveau.")],
+          ("Peut-on modifier un collage après l’avoir exporté ?", "Oui, s’il est encore dans Projets : ouvrez-le, modifiez-le et exportez-le à nouveau.")],
      related=["choosing-photos-for-a-collage", "collage-design-tips", "photo-grid"]),
 
 dict(key="collage-sizes-for-social-media", kind="k3", lang="fr", path="/fr/guides/tailles-collage-reseaux-sociaux/",
@@ -892,10 +892,10 @@ dict(key="collage-sizes-for-social-media", kind="k3", lang="fr", path="/fr/guide
 </ol>
 <h2>Régler la taille dans l’appli</h2>
 <ol>
-<li>Dans <b>Templates</b>, utilisez les filtres de taille : <b>4:5</b>, <b>1:1</b>, <b>9:16</b>, <b>16:9</b>, <b>2:3</b>, ou <b>Any size</b>.</li>
-<li>Pour une grille ou un collage Freestyle, choisissez la proportion avant de placer les photos.</li>
-<li>Collage Builder propose aussi des tailles exactes pour les réseaux sociaux parmi ses options de création.</li>
-<li>À l’export, la taille <b>Standard · 1080×1350</b> correspond au portrait 4:5 ; <b>High · 1728×2160</b> offre plus de définition.</li>
+<li>Dans <b>Modèles</b>, utilisez les filtres de taille : <b>4:5</b>, <b>1:1</b>, <b>9:16</b>, <b>16:9</b>, <b>2:3</b>, ou <b>Toutes tailles</b>.</li>
+<li>Pour une grille ou un collage en mode Libre, choisissez la proportion avant de placer les photos.</li>
+<li>Pour partir directement du bon format, touchez le bouton <b>+</b>, puis <b>Formats sociaux</b> dans la fenêtre <b>Créer</b> : des tailles exactes pour publications, stories et épingles.</li>
+<li>À l’export, la taille <b>Standard · 1080×1350</b> correspond au portrait 4:5 ; <b>Élevé · 1728×2160</b> offre plus de définition.</li>
 <li>Choisissez JPEG pour les photos, PNG si le collage contient beaucoup de texte fin.</li>
 </ol>
 <h2>Faut-il exporter plus grand ?</h2>
@@ -934,11 +934,11 @@ dict(key="print-a-photo-collage", kind="k3", lang="fr", path="/fr/guides/imprime
 </ol>
 <h2>Exporter pour l’impression dans l’appli</h2>
 <ol>
-<li>Ouvrez votre collage et touchez <b>Export</b>.</li>
-<li>Dans FORMAT, choisissez <b>PDF</b> pour un imprimeur ou un document, <b>PNG</b> ou <b>JPEG</b> avec une qualité élevée pour un laboratoire photo.</li>
-<li>Dans SIZE, choisissez une grande taille : <b>High · 1728×2160</b> pour un petit tirage, <b>4K</b> ou plus pour un A4 ou un A3. Collage Builder exporte de 1080 px jusqu’en 8K ; au-delà de 2160 px, il faut Pro.</li>
-<li>Montez le curseur Quality.</li>
-<li>Touchez <b>Print</b> pour imprimer directement, ou enregistrez le fichier pour l’envoyer à un service d’impression.</li>
+<li>Ouvrez votre collage et touchez <b>Exporter</b>.</li>
+<li>Dans <b>Format</b>, choisissez <b>PDF</b> pour un imprimeur ou un document, <b>PNG</b> ou <b>JPEG</b> avec une qualité élevée pour un laboratoire photo.</li>
+<li>Dans <b>Taille</b>, choisissez une grande taille : <b>Élevé · 1728×2160</b> pour un petit tirage, <b>4K</b> ou plus pour un A4 ou un A3. Collage Builder exporte de 1080 px jusqu’en 8K ; au-delà de 2160 px, il faut Pro.</li>
+<li>Montez le curseur <b>Qualité</b>.</li>
+<li>Touchez <b>Impression</b> pour imprimer directement, ou enregistrez le fichier pour l’envoyer à un service d’impression.</li>
 </ol>
 <h2>PDF, JPEG ou PNG ?</h2>
 <div class="table-scroll"><table>
@@ -991,7 +991,7 @@ dict(key="choosing-photos-for-a-collage", kind="k3", lang="fr", path="/fr/guides
 <h3>Le rythme</h3>
 <p>Alternez moments calmes et moments animés, personnes et décors. C’est ce qui donne envie de regarder chaque case.</p>
 <h2>Se faire aider par l’appli</h2>
-<p>Si le tri vous paraît fastidieux, Smart Collage peut prendre le relais pour la mise en page. Dans Collage Builder, touchez <b>Try it</b> sur l’accueil et sélectionnez vos photos : l’appli mesure sur votre appareil les visages, les sujets, la netteté, l’orientation et les couleurs, puis classe des designs selon leur adéquation. Les photos les plus nettes et les mieux cadrées vont naturellement aux cases importantes. Touchez <b>Shuffle</b> pour d’autres propositions, ou <b>Use best</b> pour ouvrir le design en tête.</p>
+<p>Si le tri vous paraît fastidieux, Smart Collage peut prendre le relais pour la mise en page. Dans Collage Builder, touchez <b>Essayer</b> dans l’encart <b>Collage intelligent</b> de l’accueil et sélectionnez vos photos : l’appli mesure sur votre appareil les visages, les sujets, la netteté, l’orientation et les couleurs, puis classe des designs selon leur adéquation. Les photos les plus nettes et les mieux cadrées vont naturellement aux cases importantes. Touchez <b>Aléatoire</b> pour d’autres propositions, ou <b>Utiliser le meilleur</b> pour ouvrir le design en tête.</p>
 <h2>Une question de droits et de respect</h2>
 <p>Utilisez uniquement des photos que vous avez le droit d’utiliser. Si d’autres personnes apparaissent, en particulier des enfants, demandez leur accord ou celui de leurs parents avant de publier. Et dans le doute, une photo gênante a toujours sa place… dans la galerie, pas dans le collage.</p>""",
      faq=[("Combien de photos mettre dans un collage Instagram ?", "Entre quatre et neuf pour une publication dans le fil. Au-delà, chaque photo devient trop petite sur un téléphone."),
@@ -1032,7 +1032,7 @@ dict(key="collage-design-tips", kind="k3", lang="fr", path="/fr/guides/conseils-
 <h2>Le texte</h2>
 <p>Un titre court vaut mieux qu’une longue phrase. Placez-le sur une zone calme de la photo ou sur le fond, jamais sur un visage. Vérifiez la lisibilité en regardant le collage en petit, comme dans un fil d’actualité : si le texte ne se lit plus, agrandissez-le ou supprimez-le.</p>
 <h2>Appliquer ces conseils dans l’appli</h2>
-<p>Dans Collage Builder, les réglages de la grille permettent de jouer sur l’espacement, les marges et les coins arrondis. En Freestyle, les repères d’alignement et le magnétisme aident à aligner les éléments, et les calques à gérer les superpositions. Pour la retouche, l’outil <b>Adjust</b> corrige exposition, contraste, chaleur, hautes lumières et ombres, tandis que <b>Filters</b> propose des filtres comme <b>Clean</b>, <b>Golden</b>, <b>Nordic</b> ou <b>Mono</b>, avec un curseur Intensity. Si vous manquez d’inspiration, les styles de Smart Collage, de Minimal à Cinematic, montrent des compositions toutes faites que vous pouvez ensuite ajuster.</p>
+<p>Dans Collage Builder, les réglages de la grille permettent de jouer sur l’espacement, les marges et les coins arrondis. En mode Libre, les repères d’alignement et le magnétisme aident à aligner les éléments, et les calques à gérer les superpositions. Pour la retouche, l’outil <b>Ajuster</b> corrige exposition, contraste, chaleur, hautes lumières et ombres, tandis que <b>Filtres</b> propose des filtres comme <b>Clean</b>, <b>Golden</b>, <b>Nordic</b> ou <b>Mono</b>, avec un curseur <b>Intensité</b>. Si vous manquez d’inspiration, les styles de Smart Collage, de Minimal à Cinéma, montrent des compositions toutes faites que vous pouvez ensuite ajuster.</p>
 <h2>Les erreurs les plus fréquentes</h2>
 <ul>
 <li><b>Trop de photos</b> pour un collage vu sur téléphone.</li>
