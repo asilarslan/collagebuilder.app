@@ -1,0 +1,10 @@
+:root {
+  --bg: #ffffff; --card: #ffffff; --ink: #161514; --muted: #5b5751; --line: #e9e3da; --soft: #f7f3ec;
+  --link: #d9481f; --grad: linear-gradient(135deg, #f26a3d, #e2502a); --on-brand: #fff;
+  --btn-shadow: 0 8px 24px rgba(226,80,42,.28); --card-shadow: 0 10px 30px rgba(22,21,20,.10); --phone-shadow: 0 24px 60px rgba(22,21,20,.28);
+  --glass: rgba(255,255,255,.92); --radius: 18px;
+  --display: "Playfair Display", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --hero-bg: radial-gradient(1000px 480px at 0% -10%, #fde3d6 0, transparent 60%), radial-gradient(900px 500px at 100% 0, #f3e6cf 0, transparent 60%), #fbf8f3;
+  --band: linear-gradient(135deg, #171615, #3a2a20); --band-soft: linear-gradient(135deg, #fde7dc, #f6ecd9); --band-soft-2: linear-gradient(135deg, #f6ecd9, #f1ede6);
+  --note-bg: #fff7ed; --note-line: #fed7aa; --stage: #1b1a19; --stage-ink: #e9d9c1;
+}

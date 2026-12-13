@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Collage Builder: Fotocollage erstellen mit der Android-App</title>
+<meta name="description" content="Fotocollage erstellen auf Android: Raster für 1 bis 100 Fotos, Freestyle mit Ebenen, Smart Collage, Karussells und Export bis 8K. Ohne Konto, ohne Werbung.">
+<link rel="canonical" href="https://collagebuilder.app/de/">
+<link rel="alternate" hreflang="en" href="https://collagebuilder.app/"><link rel="alternate" hreflang="de" href="https://collagebuilder.app/de/"><link rel="alternate" hreflang="es" href="https://collagebuilder.app/es/"><link rel="alternate" hreflang="fr" href="https://collagebuilder.app/fr/"><link rel="alternate" hreflang="x-default" href="https://collagebuilder.app/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Collage Builder">
+<meta property="og:url" content="https://collagebuilder.app/de/">
+<meta property="og:title" content="Collage Builder: Fotocollage erstellen mit der Android-App">
+<meta property="og:description" content="Fotocollage erstellen auf Android: Raster für 1 bis 100 Fotos, Freestyle mit Ebenen, Smart Collage, Karussells und Export bis 8K. Ohne Konto, ohne Werbung.">
+<meta property="og:image" content="https://collagebuilder.app/assets/img/og.jpg">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Collage Builder: Fotocollage erstellen mit der Android-App">
+<meta name="twitter:description" content="Fotocollage erstellen auf Android: Raster für 1 bis 100 Fotos, Freestyle mit Ebenen, Smart Collage, Karussells und Export bis 8K. Ohne Konto, ohne Werbung.">
+<meta name="twitter:image" content="https://collagebuilder.app/assets/img/og.jpg">
+<link rel="icon" href="/assets/img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/icon-180.png">
+<link rel="manifest" href="/manifest.json">
+<link rel="preload" as="image" href="/assets/img/screen-1.webp" fetchpriority="high">
+<style>:root {
+  --bg: #ffffff; --card: #ffffff; --ink: #161514; --muted: #5b5751; --line: #e9e3da; --soft: #f7f3ec;
+  --link: #d9481f; --grad: linear-gradient(135deg, #f26a3d, #e2502a); --on-brand: #fff;
+  --btn-shadow: 0 8px 24px rgba(226,80,42,.28); --card-shadow: 0 10px 30px rgba(22,21,20,.10); --phone-shadow: 0 24px 60px rgba(22,21,20,.28);
+  --glass: rgba(255,255,255,.92); --radius: 18px;
+  --display: "Playfair Display", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --hero-bg: radial-gradient(1000px 480px at 0% -10%, #fde3d6 0, transparent 60%), radial-gradient(900px 500px at 100% 0, #f3e6cf 0, transparent 60%), #fbf8f3;
+  --band: linear-gradient(135deg, #171615, #3a2a20); --band-soft: linear-gradient(135deg, #fde7dc, #f6ecd9); --band-soft-2: linear-gradient(135deg, #f6ecd9, #f1ede6);
+  --note-bg: #fff7ed; --note-line: #fed7aa; --stage: #1b1a19; --stage-ink: #e9d9c1;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.6; font-size: 17px; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--link); }
+h1, h2 { font-family: var(--display); }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+.narrow { max-width: 760px; }
+[hidden] { display: none !important; }
+
+/* header */
+.top { position: sticky; top: 0; z-index: 50; background: var(--glass); backdrop-filter: saturate(1.4) blur(12px); -webkit-backdrop-filter: saturate(1.4) blur(12px); border-bottom: 1px solid var(--line); }
+.top .wrap { display: flex; align-items: center; gap: 16px; height: 60px; }
+.brand { white-space: nowrap; display: flex; align-items: center; gap: 10px; font-weight: 700; color: var(--ink); text-decoration: none; font-size: 1.05rem; }
+.brand img { width: 32px; height: 32px; border-radius: 8px; }
+.top nav { margin-left: auto; display: flex; gap: 20px; align-items: center; }
+.top nav a { color: var(--ink); text-decoration: none; font-size: .95rem; font-weight: 500; }
+.top nav a:hover { color: var(--link); }
+.top .get { white-space: nowrap; background: var(--ink); color: var(--bg) !important; padding: 8px 14px; border-radius: 999px; }
+.lang { font-size: .9rem; border: 1px solid var(--line); border-radius: 8px; padding: 4px 6px; background: var(--card); color: var(--ink); }
+@media (max-width: 860px) { .top nav .hide-sm, .top .lang { display: none; } .top nav { gap: 10px; } .top .get { padding: 7px 12px; font-size: .9rem; } }
+
+/* hero */
+.hero { background: var(--hero-bg); padding: 44px 0 60px; overflow: hidden; }
+.hero .wrap { display: grid; grid-template-columns: 1.05fr .95fr; gap: 48px; align-items: center; }
+.eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: .9rem; font-weight: 600; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; }
+.hero h1 { font-size: clamp(2.2rem, 5.2vw, 3.6rem); line-height: 1.08; letter-spacing: -.02em; margin: 16px 0 14px; }
+.hero .sub { font-size: 1.15rem; color: var(--muted); max-width: 560px; }
+.ctas { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 26px; }
+.badge { display: inline-block; }
+.badge img { height: 54px; width: auto; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 54px; padding: 0 22px; border-radius: 12px; font-weight: 600; font-size: 1rem; text-decoration: none; border: 0; cursor: pointer; font-family: inherit; }
+.btn-primary { background: var(--grad); color: var(--on-brand); box-shadow: var(--btn-shadow); }
+.btn-ghost { background: var(--card); color: var(--ink); border: 1px solid var(--line); }
+.btn-sm { min-height: 40px; padding: 0 14px; font-size: .92rem; border-radius: 10px; }
+.btn:disabled { opacity: .5; cursor: default; }
+.compat { margin-top: 14px; font-size: .88rem; color: var(--muted); }
+.qr { display: none; align-items: center; gap: 12px; margin-top: 22px; font-size: .88rem; color: var(--muted); }
+.qr img { width: 84px; height: 84px; border: 1px solid var(--line); border-radius: 10px; background: #fff; padding: 4px; }
+@media (min-width: 900px) and (hover: hover) { .qr { display: flex; } }
+.phones { position: relative; height: 580px; max-width: 470px; margin: 0 auto; width: 100%; }
+.phones img { position: absolute; width: 250px; border-radius: 30px; box-shadow: var(--phone-shadow); border: 1px solid var(--line); }
+.phones .p1 { left: 0; top: 0; z-index: 2; }
+.phones .p2 { right: 0; top: 60px; transform: rotate(4deg); }
+@media (max-width: 860px) {
+  .hero { padding: 22px 0 40px; }
+  .hero .wrap { grid-template-columns: 1fr; gap: 28px; }
+  .hero h1 { margin-top: 12px; }
+  .hero .sub { font-size: 1.02rem; }
+  .phones { height: 440px; max-width: 360px; }
+  .phones img { width: 190px; border-radius: 24px; }
+}
+
+/* sections */
+section { padding: 64px 0; }
+section.alt { background: var(--soft); }
+h2 { font-size: clamp(1.6rem, 3.4vw, 2.2rem); line-height: 1.2; letter-spacing: -.01em; margin-bottom: 14px; }
+h3 { font-size: 1.15rem; margin-bottom: 6px; }
+.lead { color: var(--muted); font-size: 1.08rem; max-width: 720px; margin-bottom: 28px; }
+.center { text-align: center; }
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.grid2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+@media (max-width: 860px) { .grid3, .grid2 { grid-template-columns: 1fr; } }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+.card p { color: var(--muted); }
+.num { width: 36px; height: 36px; border-radius: 50%; background: var(--grad); color: var(--on-brand); display: grid; place-items: center; font-weight: 700; margin-bottom: 12px; }
+.shots { display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 6px 4px 14px; }
+.shots img:first-child { margin-left: auto; } .shots img:last-child { margin-right: auto; }
+.shots img { width: 220px; flex: 0 0 auto; border-radius: 26px; border: 1px solid var(--line); scroll-snap-align: center; box-shadow: var(--card-shadow); }
+.faq details { border-bottom: 1px solid var(--line); padding: 16px 0; }
+.faq summary { font-weight: 600; cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font-size: 1.3rem; line-height: 1; color: var(--link); }
+.faq details[open] summary::after { content: "–"; }
+.faq details p { color: var(--muted); margin-top: 8px; }
+.cta-band { background: var(--band); color: #fff; border-radius: 24px; padding: 40px 28px; text-align: center; }
+.cta-band p { opacity: .85; margin-bottom: 20px; }
+.cta-band .ctas { justify-content: center; }
+.cta-band .btn-ghost { background: transparent; color: #fff; border-color: rgba(255,255,255,.4); }
+.privacy-band { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 24px; padding: 32px; }
+.privacy-band ul { list-style: none; display: grid; gap: 10px; }
+.privacy-band li { padding-left: 30px; position: relative; }
+.privacy-band li::before { content: "✓"; position: absolute; left: 0; top: 0; width: 22px; height: 22px; border-radius: 50%; background: var(--grad); color: var(--on-brand); font-size: .8rem; display: grid; place-items: center; font-weight: 700; }
+@media (max-width: 760px) { .privacy-band { grid-template-columns: 1fr; padding: 24px; } }
+
+/* gallery of real app designs */
+.tgrid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; }
+.tcard { margin: 0; text-decoration: none; color: var(--ink); }
+.tcard img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 14px; box-shadow: var(--card-shadow); transition: transform .15s; border: 1px solid var(--line); }
+a.tcard:hover img { transform: translateY(-3px); }
+.tcard figcaption, .tcard span { display: block; font-size: .85rem; font-weight: 600; margin-top: 7px; text-align: center; }
+@media (max-width: 960px) { .tgrid { grid-template-columns: repeat(4, 1fr); } }
+@media (max-width: 560px) { .tgrid { grid-template-columns: repeat(3, 1fr); gap: 10px; } .tcard span { font-size: .78rem; } }
+
+/* cards with thumbnails */
+.ucards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+@media (max-width: 960px) { .ucards { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .ucards { grid-template-columns: 1fr; } }
+.ucards a { display: flex; gap: 12px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 10px; text-decoration: none; color: var(--ink); font-weight: 700; transition: border-color .2s; }
+.ucards a:hover { border-color: var(--link); }
+.ucards img { width: 56px; height: 56px; border-radius: 10px; object-fit: cover; flex: 0 0 56px; }
+.ucards span span { display: block; font-weight: 400; font-size: .85rem; color: var(--muted); margin-top: 2px; }
+.brands { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.brands a { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; text-decoration: none; color: var(--ink); font-weight: 700; transition: border-color .2s, transform .2s; }
+.brands a span { display: block; font-weight: 400; font-size: .88rem; color: var(--muted); margin-top: 4px; }
+.brands a:hover { border-color: var(--link); transform: translateY(-2px); }
+@media (max-width: 860px) { .brands { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .brands { grid-template-columns: 1fr; } }
+.quiz-band { display: flex; gap: 20px; align-items: center; justify-content: space-between; flex-wrap: wrap; background: var(--band-soft); border: 1px solid var(--line); border-radius: 24px; padding: 28px; }
+.quiz-band p { color: var(--muted); }
+.quiz-band.b2 { background: var(--band-soft-2); }
+.grid2 > .quiz-band { flex-direction: column; align-items: flex-start; justify-content: space-between; }
+
+/* article pages */
+.article { padding: 36px 0 24px; }
+.crumbs { font-size: .88rem; color: var(--muted); margin-bottom: 14px; }
+.crumbs a { color: var(--muted); }
+.article h1 { font-size: clamp(1.9rem, 4.4vw, 2.7rem); line-height: 1.15; letter-spacing: -.02em; margin-bottom: 14px; }
+.article .intro { font-size: 1.15rem; color: var(--muted); }
+.with-hero { display: grid; grid-template-columns: 1fr 200px; gap: 24px; align-items: center; }
+.art-hero { width: 200px; height: 200px; object-fit: cover; border-radius: 20px; box-shadow: var(--card-shadow); border: 1px solid var(--line); }
+@media (max-width: 640px) { .with-hero { grid-template-columns: 1fr 92px; gap: 14px; align-items: start; } .art-hero { width: 92px; height: 92px; border-radius: 16px; margin-top: 34px; } .with-hero figcaption { display: none; } }
+.prose h2 { margin-top: 40px; font-size: 1.6rem; }
+.prose h3 { margin-top: 22px; }
+.prose p, .prose ul, .prose ol { margin: 12px 0; }
+.prose ul, .prose ol { padding-left: 22px; }
+.prose li { margin: 6px 0; }
+.prose table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: .95rem; }
+.prose th, .prose td { text-align: left; padding: 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.prose th { background: var(--soft); }
+.table-scroll { overflow-x: auto; }
+.checks { list-style: none; padding: 0 !important; counter-reset: c; }
+.checks li { counter-increment: c; position: relative; padding: 14px 16px 14px 58px; border: 1px solid var(--line); border-radius: 14px; margin: 12px 0 !important; background: var(--card); }
+.checks li::before { content: counter(c); position: absolute; left: 16px; top: 14px; width: 28px; height: 28px; border-radius: 50%; background: var(--grad); color: var(--on-brand); font-weight: 700; display: grid; place-items: center; font-size: .9rem; }
+.checks li b { display: block; }
+.note-box { background: var(--note-bg); border: 1px solid var(--note-line); border-radius: 14px; padding: 14px 16px; margin: 20px 0; font-size: .95rem; }
+.inline-cta { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; background: var(--soft); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; margin: 28px 0; }
+.inline-cta p { flex: 1 1 260px; margin: 0 !important; font-weight: 600; }
+
+/* tools */
+.tool { background: var(--card); border: 1px solid var(--line); border-radius: 24px; padding: 22px; box-shadow: var(--card-shadow); }
+.tool .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 14px; }
+.tool label.f { display: flex; flex-direction: column; gap: 4px; font-size: .85rem; font-weight: 600; color: var(--muted); flex: 1 1 150px; }
+.tool select, .tool input[type=number], .tool input[type=color] { min-height: 44px; font: inherit; color: var(--ink); padding: 0 10px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); width: 100%; }
+.tool input[type=color] { padding: 4px; }
+.tool input[type=range] { width: 100%; accent-color: var(--link); }
+.tool .stage { position: relative; background: var(--stage); border-radius: 16px; overflow: hidden; margin: 14px auto 0; display: grid; place-items: center; min-height: 260px; }
+.tool canvas { display: block; max-width: 100%; height: auto; }
+.tool .empty { position: absolute; inset: 0; display: grid; place-items: center; color: var(--stage-ink); font-weight: 600; text-align: center; padding: 20px; }
+.tool .msg { font-size: .9rem; color: var(--muted); margin-top: 10px; }
+.tool .hint { font-size: .85rem; color: var(--muted); margin-top: 10px; }
+.layouts { display: grid; grid-template-columns: repeat(auto-fill, minmax(54px, 1fr)); gap: 8px; margin-top: 14px; }
+.layouts button { aspect-ratio: 1; border: 2px solid var(--line); border-radius: 10px; background: var(--bg); padding: 5px; cursor: pointer; }
+.layouts button[aria-pressed="true"] { border-color: var(--link); }
+.layouts svg { width: 100%; height: 100%; display: block; }
+.slides { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 10px; margin-top: 14px; }
+.slides a { display: block; text-decoration: none; color: var(--muted); font-size: .8rem; text-align: center; }
+.slides img { width: 100%; border-radius: 8px; border: 1px solid var(--line); margin-bottom: 4px; }
+.filebtn { position: relative; overflow: hidden; }
+.filebtn input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+.upsell { margin-top: 18px; padding: 18px; border-radius: 16px; background: var(--band-soft); border: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+.upsell strong { flex: 1 1 260px; font-size: 1.02rem; }
+.qr-mini { display: none; align-items: center; gap: 10px; font-size: .82rem; color: var(--muted); }
+.qr-mini img { width: 72px; height: 72px; background: #fff; border-radius: 8px; padding: 3px; }
+@media (min-width: 900px) and (hover: hover) { .qr-mini { display: flex; } }
+.wave { width: 100%; height: 120px; display: block; background: var(--stage); border-radius: 12px; cursor: crosshair; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: .88rem; color: var(--muted); margin-top: 10px; }
+.meta b { color: var(--ink); }
+
+/* footer */
+footer { border-top: 1px solid var(--line); padding: 36px 0 48px; font-size: .92rem; color: var(--muted); }
+footer .cols { display: flex; flex-wrap: wrap; gap: 28px 48px; justify-content: space-between; }
+footer ul { list-style: none; }
+footer li { margin: 6px 0; }
+footer a { color: var(--muted); text-decoration: none; }
+footer a:hover { color: var(--link); }
+footer .h { font-weight: 700; color: var(--ink); margin-bottom: 6px; }
+
+/* legal pages */
+.legal h2 { font-size: 1.25rem; margin-top: 28px; }
+.legal p { margin: 10px 0; color: var(--ink); }
+
+/* sticky mobile CTA */
+.sticky-cta { position: fixed; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 60; display: none; }
+.sticky-cta a { width: 100%; }
+@media (max-width: 760px) { .sticky-cta.show { display: block; } body { padding-bottom: 80px; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Collage Builder: Photo Editor", "operatingSystem": "Android", "applicationCategory": "PhotographyApplication", "url": "https://collagebuilder.app/de/", "downloadUrl": "https://play.google.com/store/apps/details?id=com.asilarslan.collagebuilder", "installUrl": "https://play.google.com/store/apps/details?id=com.asilarslan.collagebuilder", "image": "https://collagebuilder.app/assets/img/icon-512.png", "screenshot": ["https://collagebuilder.app/assets/img/screen-1.webp", "https://collagebuilder.app/assets/img/screen-2.webp", "https://collagebuilder.app/assets/img/screen-3.webp", "https://collagebuilder.app/assets/img/screen-4.webp", "https://collagebuilder.app/assets/img/screen-5.webp", "https://collagebuilder.app/assets/img/screen-6.webp", "https://collagebuilder.app/assets/img/screen-7.webp", "https://collagebuilder.app/assets/img/screen-8.webp"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wie viele Fotos passen in eine Collage?", "acceptedAnswer": {"@type": "Answer", "text": "Das klassische Raster nimmt 1 bis 100 Fotos auf und verteilt sie automatisch. In Freestyle platzierst du so viele Fotos auf Ebenen, wie du möchtest."}}, {"@type": "Question", "name": "Was ist Smart Collage?", "acceptedAnswer": {"@type": "Answer", "text": "Du wählst Fotos aus, und die App misst auf deinem Gerät Gesichter, Motive, Schärfe, Ausrichtung und Farbe. Danach sortiert sie Designs in elf Stilen, etwa Minimal, Editorial, Magazine, Cinematic und Polaroid. Mit Shuffle bekommst du neue Varianten, mit Use best startest du direkt die Bearbeitung."}}, {"@type": "Question", "name": "Kann ich ein Instagram-Karussell erstellen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Mit der Option Carousel gestaltest du ein durchgehendes Design, das als einzelne Slides exportiert wird, die beim Wischen nahtlos aneinander anschließen."}}, {"@type": "Question", "name": "Welche Exportformate und Größen gibt es?", "acceptedAnswer": {"@type": "Answer", "text": "JPEG, PNG, PDF und ZIP, von 1080 px bis 8K. Größen über 2160 px erfordern Pro."}}, {"@type": "Question", "name": "Ist Collage Builder kostenlos?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, Download und Nutzung sind kostenlos. Collage Builder Pro ist ein optionales Abo und schaltet alle Vorlagen, Smart Collage, den Karussell-Export, Premium-Schriften, Filter und Sticker sowie den 4K/8K-Export frei."}}, {"@type": "Question", "name": "Werden meine Fotos hochgeladen?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Die App kommt ohne Konto, ohne Werbung und ohne Tracking aus. Fotos werden auf deinem Gerät verarbeitet und verlassen es nur, wenn du exportierst, teilst oder druckst."}}, {"@type": "Question", "name": "Gibt es eine iPhone-Version?", "acceptedAnswer": {"@type": "Answer", "text": "Die App gibt es bei Google Play für Android. Der kostenlose Collage-Maker und der Karussell-Teiler auf dieser Website funktionieren in jedem Browser."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Collage Builder", "url": "https://collagebuilder.app/de/", "inLanguage": "de"}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/de/"><img src="/assets/img/icon-64.png" alt="" width="32" height="32">Collage Builder</a>
+<nav><a class="hide-sm" href="/de/collagen/">Collagen</a>
+<a class="hide-sm" href="/de/ideen/">Ideen</a>
+<a class="hide-sm" href="/de/ratgeber/">Ratgeber</a>
+<a class="hide-sm" href="/de/collage-erstellen/">Kostenlos Collage erstellen</a>
+<select class="lang" aria-label="Language"><option value="/">English</option><option value="/de/" selected>Deutsch</option><option value="/es/">Español</option><option value="/fr/">Français</option></select>
+<a class="get" href="https://play.google.com/store/apps/details?id=com.asilarslan.collagebuilder&hl=de&referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dweb-nav-de" rel="noopener">App holen</a>
+</nav></div></header>
+<main>
+<section class="hero" data-hero><div class="wrap">
+<div>
+<span class="eyebrow">🧩 Fotocollage-App für Android</span>
+<h1>Mach aus deinen Fotos Designs, die bleiben.</h1>
+<p class="sub">Klassische Raster für 1 bis 100 Fotos, freie Layouts mit Text und Stickern und Smart-Collage-Designs, die passend zu deinen Fotos sortiert werden. Export bis 8K, ohne Konto und ohne Werbung.</p>
+<div class="ctas"><a class="badge" href="https://play.google.com/store/apps/details?id=com.asilarslan.collagebuilder&hl=de&referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dweb-hero-de" rel="noopener"><img src="/assets/img/google-play-de.png" alt="Jetzt bei Google Play" width="171" height="54" style="height:54px;width:auto"></a><a class="btn btn-ghost" href="/de/collage-erstellen/">Collage erstellen</a></div>
+<p class="compat">Kostenlos bei Google Play · optionales Pro-Abo · Android-Smartphones · App auf Englisch</p>
+<div class="qr"><img src="/assets/img/qr-google-play.svg" alt="QR code" width="84" height="84" loading="lazy"><span>Mit der Handykamera scannen und die App holen</span></div>
+</div>
+<div class="media"><div class="phones">
+<img class="p1" src="/assets/img/screen-1.webp" alt="Startbildschirm von Collage Builder mit Smart Collage sowie Grid, Freestyle und Carousel" width="600" height="1333" fetchpriority="high">
+<img class="p2" src="/assets/img/screen-2.webp" alt="Smart-Collage-Ergebnisse nach Passung sortiert: Cinematic, Magazine, Fashion und Luxury" width="600" height="1333">
+</div></div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+<h2>Designs aus Collage Builder</h2><p class="lead">Echte Layouts aus der App: Raster, Freestyle-Seiten, Smart-Collage-Stile, Vorlagen und Vorher-nachher-Vergleiche.</p>
+<div class="tgrid"><a class="tcard" href="/de/collagen/fotogitter/"><img src="/assets/img/thumb-grid.webp" alt="Grid" width="400" height="400" loading="lazy"><span>Grid</span></a><a class="tcard" href="/de/collagen/freestyle-collage/"><img src="/assets/img/thumb-freestyle.webp" alt="Freestyle" width="400" height="400" loading="lazy"><span>Freestyle</span></a><a class="tcard" href="/de/collagen/smart-collage/"><img src="/assets/img/thumb-smart.webp" alt="Smart Collage" width="400" height="400" loading="lazy"><span>Smart Collage</span></a><a class="tcard" href="/de/collagen/smart-collage/"><img src="/assets/img/thumb-cinematic.webp" alt="Cinematic" width="400" height="400" loading="lazy"><span>Cinematic</span></a><a class="tcard" href="/de/collagen/magazin-collage/"><img src="/assets/img/thumb-magazine.webp" alt="Magazine" width="400" height="400" loading="lazy"><span>Magazine</span></a><a class="tcard" href="/de/collagen/magazin-collage/"><img src="/assets/img/thumb-fashion.webp" alt="Fashion" width="400" height="400" loading="lazy"><span>Fashion</span></a><figure class="tcard"><img src="/assets/img/thumb-luxury.webp" alt="Luxury" width="400" height="400" loading="lazy"><span>Luxury</span></figure><figure class="tcard"><img src="/assets/img/thumb-quiet-pair.webp" alt="Quiet Pair" width="400" height="400" loading="lazy"><span>Quiet Pair</span></figure><a class="tcard" href="/de/collagen/fotogitter/"><img src="/assets/img/thumb-still-trio.webp" alt="Still Trio" width="400" height="400" loading="lazy"><span>Still Trio</span></a><figure class="tcard"><img src="/assets/img/thumb-white-room.webp" alt="White Room" width="400" height="400" loading="lazy"><span>White Room</span></figure><figure class="tcard"><img src="/assets/img/thumb-single-frame.webp" alt="Single Frame" width="400" height="400" loading="lazy"><span>Single Frame</span></figure><a class="tcard" href="/de/collagen/vorher-nachher-bild/"><img src="/assets/img/thumb-before-after.webp" alt="Before &amp; After" width="400" height="400" loading="lazy"><span>Before &amp; After</span></a></div>
+<div class="ctas" style="justify-content:center"><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.asilarslan.collagebuilder&hl=de&referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dweb-gallery-de" rel="noopener">Collage Builder holen</a></div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Collage-Arten</h2><p class="lead">Alle Wege zur Collage in der App, mit Tipps zu Fotos, Layouts und Export.</p>
+<div class="ucards"><a href="/de/collagen/fotogitter/"><img src="/assets/img/thumb-grid.webp" alt="" width="56" height="56" loading="lazy"><span>Fotogitter: die klassische Raster-Collage<span>Fotogitter erstellen: So legst du 1 bis 100 Fotos in ein sauberes Raster,…</span></span></a><a href="/de/collagen/freestyle-collage/"><img src="/assets/img/thumb-freestyle.webp" alt="" width="56" height="56" loading="lazy"><span>Freestyle-Collage: Fotos frei anordnen<span>Freie Fotocollage gestalten: Bilder auf Ebenen platzieren, drehen und…</span></span></a><a href="/de/collagen/smart-collage/"><img src="/assets/img/thumb-smart.webp" alt="" width="56" height="56" loading="lazy"><span>Smart Collage: Layouts, die zu deinen Fotos passen<span>Smart Collage analysiert deine Fotos auf dem Gerät und sortiert Designs in elf…</span></span></a><a href="/de/collagen/instagram-karussell/"><img src="/assets/img/thumb-editor.webp" alt="" width="56" height="56" loading="lazy"><span>Nahtloses Instagram-Karussell gestalten<span>Nahtloses Instagram-Karussell erstellen: Fotos und Text über mehrere Slides…</span></span></a><a href="/de/collagen/vorher-nachher-bild/"><img src="/assets/img/thumb-before-after.webp" alt="" width="56" height="56" loading="lazy"><span>Vorher-nachher-Bild erstellen<span>Vorher-nachher-Bild erstellen: nebeneinander, übereinander oder diagonal, mit…</span></span></a><a href="/de/collagen/moodboard-erstellen/"><img src="/assets/img/thumb-white-room.webp" alt="" width="56" height="56" loading="lazy"><span>Moodboard erstellen: Stimmung sichtbar machen<span>Moodboard erstellen auf dem Handy: Bilder, Farbpalette und Stichworte zu einer…</span></span></a><a href="/de/collagen/fotos-zusammenfuegen/"><img src="/assets/img/thumb-quiet-pair.webp" alt="" width="56" height="56" loading="lazy"><span>Fotos zusammenfügen: nebeneinander oder untereinander<span>Fotos zusammenfügen auf Android: zwei oder mehr Bilder nahtlos nebeneinander…</span></span></a><a href="/de/collagen/scrapbook-collage/"><img src="/assets/img/thumb-project.webp" alt="" width="56" height="56" loading="lazy"><span>Scrapbook-Collage: Erinnerungen wie im Album<span>Scrapbook-Collage digital gestalten: Fotos mit Papierhintergrund, Rahmen,…</span></span></a><a href="/de/collagen/magazin-collage/"><img src="/assets/img/thumb-magazine.webp" alt="" width="56" height="56" loading="lazy"><span>Magazin-Collage: dein Foto auf dem Titelblatt<span>Magazin-Collage erstellen: Fotos wie ein Titelblatt oder eine Modestrecke…</span></span></a><a href="/de/collagen/jahresrueckblick-collage/"><img src="/assets/img/thumb-still-trio.webp" alt="" width="56" height="56" loading="lazy"><span>Jahresrückblick-Collage: das Jahr auf einen Blick<span>Jahresrückblick als Fotocollage: Dein Jahr in neun Bildern, Monat für Monat…</span></span></a></div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+<h2>Collage-Ideen</h2><p class="lead">Geburtstag, Reise, Hochzeit, Baby, Familie und Haustier: was du gestalten kannst und wie.</p>
+<div class="ucards"><a href="/de/ideen/geburtstagscollage/"><img src="/assets/img/thumb-luxury.webp" alt="" width="56" height="56" loading="lazy"><span>Geburtstagscollage: Ideen, die wirklich ankommen<span>Ideen für eine Geburtstagscollage: Fotos aus allen Lebensjahren, Rückblick aufs…</span></span></a><a href="/de/ideen/urlaubscollage/"><img src="/assets/img/thumb-cinematic.webp" alt="" width="56" height="56" loading="lazy"><span>Urlaubscollage: Reisefotos, die eine Geschichte erzählen<span>Urlaubscollage gestalten: Reisefotos als Raster, Panorama-Karussell oder…</span></span></a><a href="/de/ideen/hochzeitscollage/"><img src="/assets/img/thumb-white-room.webp" alt="" width="56" height="56" loading="lazy"><span>Hochzeitscollage: Ideen für den schönsten Tag<span>Hochzeitscollage gestalten: Ideen für Dankeskarten, Gästebuch, Wandbild und…</span></span></a><a href="/de/ideen/baby-collage-monate/"><img src="/assets/img/thumb-single-frame.webp" alt="" width="56" height="56" loading="lazy"><span>Baby-Collage: das erste Jahr Monat für Monat<span>Baby-Collage Monat für Monat: So fotografierst du die Monatsbilder, wählst ein…</span></span></a><a href="/de/ideen/familiencollage/"><img src="/assets/img/thumb-still-trio.webp" alt="" width="56" height="56" loading="lazy"><span>Familiencollage: Ideen für Erinnerungen, die verbinden<span>Familiencollage gestalten: Ideen für Generationenbilder, Familienstammbaum,…</span></span></a><a href="/de/ideen/haustier-collage/"><img src="/assets/img/thumb-quiet-pair.webp" alt="" width="56" height="56" loading="lazy"><span>Haustier-Collage: Ideen für Hund, Katze und Co.<span>Haustier-Collage gestalten: Ideen für Hund, Katze und Co., vom Welpen bis…</span></span></a></div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Kostenlose Collage-Tools</h2>
+<div class="grid2" style="margin-top:20px">
+<div class="quiz-band"><div><h2>Kostenloser Online-Collage-Maker</h2><p>Ein paar Fotos auswählen, Layout wählen und die Collage herunterladen, direkt im Browser.</p></div><a class="btn btn-primary" href="/de/collage-erstellen/">Collage erstellen</a></div>
+<div class="quiz-band b2"><div><h2>Karussell-Teiler</h2><p>Schneide ein breites Bild in gleich große Slides, die beim Wischen nahtlos ineinander übergehen.</p></div><a class="btn btn-primary" href="/de/karussell-teilen/">Bild teilen</a></div>
+</div></div></section>
+
+<section class="alt"><div class="wrap">
+<h2>Ratgeber</h2>
+<div class="brands" style="margin-top:20px"><a href="/de/ratgeber/fotocollage-erstellen/">Fotocollage erstellen: Schritt für Schritt<span>Fotocollage erstellen auf dem Handy: Schritt-für-Schritt-Anleitung von der Fotoauswahl…</span></a><a href="/de/ratgeber/collage-groessen-social-media/">Die richtigen Collage-Größen für Social Media<span>Die richtige Collage-Größe für Instagram, Facebook, Pinterest, X und YouTube: Pixelmaße,…</span></a><a href="/de/ratgeber/fotocollage-drucken/">Fotocollage drucken: so wird der Ausdruck scharf<span>Fotocollage drucken in bester Qualität: Wie viele Pixel du für 10×15, A4 und A3 brauchst,…</span></a><a href="/de/ratgeber/fotos-fuer-collage-auswaehlen/">Fotos für eine Collage auswählen<span>Die richtigen Fotos für deine Collage auswählen: Hauptbild finden, Nähe und Weite…</span></a><a href="/de/ratgeber/collage-gestalten-tipps/">Collage gestalten: 10 Tipps für schönere Ergebnisse<span>Collage gestalten wie ein Profi: zehn Design-Tipps zu Hauptbild, Weißraum, Abständen,…</span></a></div>
+</div></section>
+
+<section id="how"><div class="wrap">
+<h2>So funktioniert’s</h2>
+<div class="grid3" style="margin-top:24px"><div class="card"><div class="num">1</div><h3>Startpunkt wählen</h3><p>Tippe auf Grid, Freestyle oder Carousel, öffne eine Vorlage oder probier Smart Collage.</p></div><div class="card"><div class="num">2</div><h3>Fotos hinzufügen</h3><p>Wähle 1 bis 100 Fotos. Raster verteilen sie automatisch.</p></div><div class="card"><div class="num">3</div><h3>Anpassen</h3><p>Fotos per langem Tippen tauschen, verschieben und zoomen, Text, Sticker, Filter und Rahmen hinzufügen.</p></div><div class="card"><div class="num">4</div><h3>Exportieren</h3><p>Als JPEG, PNG, PDF oder ZIP speichern, von 1080 px bis 8K, oder drucken.</p></div><div class="card"><div class="num">5</div><h3>Später weitermachen</h3><p>Deine Designs bleiben unter Projects gespeichert, sodass du weiter bearbeiten kannst.</p></div></div>
+<h2 style="margin-top:56px">Das bekommst du</h2>
+<div class="grid3" style="margin-top:24px"><div class="card"><h3>Klassisches Raster</h3><p>1 bis 100 Fotos, Layouts mit Abständen, Rändern und abgerundeten Ecken.</p></div><div class="card"><h3>Freestyle</h3><p>Ebenen, Gruppen, Hilfslinien, Masken, Rahmen, weiche Schatten, Text und Sticker.</p></div><div class="card"><h3>Smart Collage</h3><p>Deine Fotos werden auf dem Gerät analysiert, Designs in elf Stilen nach Passung sortiert.</p></div><div class="card"><h3>Nahtlose Karussells</h3><p>Instagram-Karussells, die beim Wischen perfekt aneinander anschließen.</p></div><div class="card"><h3>Fotobearbeitung</h3><p>Belichtung, Kontrast, Wärme, Körnung, Vignette und filmähnliche Filter.</p></div><div class="card"><h3>Export bis 8K</h3><p>JPEG, PNG, PDF und ZIP; speichern, teilen oder drucken.</p></div></div>
+<h2 style="margin-top:56px" class="center">Einblick in die App</h2>
+<div class="shots"><img src="/assets/img/screen-1.webp" alt="Startbildschirm von Collage Builder mit Smart Collage sowie Grid, Freestyle und Carousel" width="600" height="1333" loading="lazy"><img src="/assets/img/screen-2.webp" alt="Smart-Collage-Ergebnisse nach Passung sortiert: Cinematic, Magazine, Fashion und Luxury" width="600" height="1333" loading="lazy"><img src="/assets/img/screen-3.webp" alt="Collage-Editor mit den Filtern Original, Clean, Golden, Nordic und Mono und einem Intensitätsregler" width="600" height="1333" loading="lazy"><img src="/assets/img/screen-4.webp" alt="Vorlagen-Ansicht mit Suche, Stilfiltern und den Formaten 4:5, 1:1, 9:16, 16:9 und 2:3" width="600" height="1333" loading="lazy"><img src="/assets/img/screen-5.webp" alt="Vorher-nachher-Vergleich mit den Optionen Side by side, Stacked und Diagonal" width="600" height="1333" loading="lazy"><img src="/assets/img/screen-6.webp" alt="Export-Dialog mit JPEG, PNG und PDF und Größen bis 4K" width="600" height="1333" loading="lazy"><img src="/assets/img/screen-7.webp" alt="Projects-Ansicht mit zuletzt bearbeiteten Designs" width="600" height="1333" loading="lazy"><img src="/assets/img/screen-8.webp" alt="Startbildschirm im hellen Design mit Continue editing" width="600" height="1333" loading="lazy"></div>
+</div></section>
+
+<section class="alt"><div class="wrap"><div class="privacy-band">
+<div><h2>Privatsphäre ab Werk</h2><p style="color:var(--muted)">Collage Builder arbeitet auf deinem Gerät. Deine Fotos werden lokal verarbeitet und nie hochgeladen.</p></div>
+<ul><li>Kein Konto nötig</li><li>Keine Werbung und kein Tracking</li><li>Fotos werden auf deinem Gerät analysiert</li><li>Fotos verlassen dein Handy nur, wenn du exportierst, teilst oder druckst</li></ul>
+</div></div></section>
+
+<section id="faq"><div class="wrap narrow"><h2>Häufige Fragen</h2><div class="faq"><details><summary>Wie viele Fotos passen in eine Collage?</summary><p>Das klassische Raster nimmt 1 bis 100 Fotos auf und verteilt sie automatisch. In Freestyle platzierst du so viele Fotos auf Ebenen, wie du möchtest.</p></details><details><summary>Was ist Smart Collage?</summary><p>Du wählst Fotos aus, und die App misst auf deinem Gerät Gesichter, Motive, Schärfe, Ausrichtung und Farbe. Danach sortiert sie Designs in elf Stilen, etwa Minimal, Editorial, Magazine, Cinematic und Polaroid. Mit Shuffle bekommst du neue Varianten, mit Use best startest du direkt die Bearbeitung.</p></details><details><summary>Kann ich ein Instagram-Karussell erstellen?</summary><p>Ja. Mit der Option Carousel gestaltest du ein durchgehendes Design, das als einzelne Slides exportiert wird, die beim Wischen nahtlos aneinander anschließen.</p></details><details><summary>Welche Exportformate und Größen gibt es?</summary><p>JPEG, PNG, PDF und ZIP, von 1080 px bis 8K. Größen über 2160 px erfordern Pro.</p></details><details><summary>Ist Collage Builder kostenlos?</summary><p>Ja, Download und Nutzung sind kostenlos. Collage Builder Pro ist ein optionales Abo und schaltet alle Vorlagen, Smart Collage, den Karussell-Export, Premium-Schriften, Filter und Sticker sowie den 4K/8K-Export frei.</p></details><details><summary>Werden meine Fotos hochgeladen?</summary><p>Nein. Die App kommt ohne Konto, ohne Werbung und ohne Tracking aus. Fotos werden auf deinem Gerät verarbeitet und verlassen es nur, wenn du exportierst, teilst oder druckst.</p></details><details><summary>Gibt es eine iPhone-Version?</summary><p>Die App gibt es bei Google Play für Android. Der kostenlose Collage-Maker und der Karussell-Teiler auf dieser Website funktionieren in jedem Browser.</p></details></div></div></section>
+<section><div class="wrap"><div class="cta-band">
+<h2>Bereit für deine erste Collage?</h2><p>Raster, Freestyle-Seiten und Smart-Collage-Designs, exportiert bis 8K.</p>
+<div class="ctas"><a class="badge" href="https://play.google.com/store/apps/details?id=com.asilarslan.collagebuilder&hl=de&referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dweb-bottom-de" rel="noopener"><img src="/assets/img/google-play-de.png" alt="Jetzt bei Google Play" width="171" height="54" style="height:54px;width:auto"></a></div>
+</div></div></section>
+</main>
+<footer><div class="wrap cols">
+<div><div class="h">App</div><ul>
+<li><a href="https://play.google.com/store/apps/details?id=com.asilarslan.collagebuilder&hl=de&referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dweb-footer-de" rel="noopener">Google Play</a></li>
+<li><a href="/de/collage-erstellen/">Kostenlos online eine Collage erstellen</a></li>
+<li><a href="/de/karussell-teilen/">Nahtloses Karussell erstellen</a></li>
+</ul>
+<div class="h" style="margin-top:14px">Sprache</div><ul><li><a href="/" hreflang="en">English</a></li><li><a href="/de/" hreflang="de">Deutsch</a></li><li><a href="/es/" hreflang="es">Español</a></li><li><a href="/fr/" hreflang="fr">Français</a></li></ul></div>
+<div><div class="h">Collage-Arten</div><ul><li><a href="/de/collagen/fotogitter/">Fotogitter: die klassische Raster-Collage</a></li><li><a href="/de/collagen/freestyle-collage/">Freestyle-Collage: Fotos frei anordnen</a></li><li><a href="/de/collagen/smart-collage/">Smart Collage: Layouts, die zu deinen Fotos passen</a></li><li><a href="/de/collagen/instagram-karussell/">Nahtloses Instagram-Karussell gestalten</a></li><li><a href="/de/collagen/vorher-nachher-bild/">Vorher-nachher-Bild erstellen</a></li><li><a href="/de/collagen/moodboard-erstellen/">Moodboard erstellen: Stimmung sichtbar machen</a></li><li><a href="/de/collagen/fotos-zusammenfuegen/">Fotos zusammenfügen: nebeneinander oder untereinander</a></li><li><a href="/de/collagen/scrapbook-collage/">Scrapbook-Collage: Erinnerungen wie im Album</a></li><li><a href="/de/collagen/magazin-collage/">Magazin-Collage: dein Foto auf dem Titelblatt</a></li><li><a href="/de/collagen/jahresrueckblick-collage/">Jahresrückblick-Collage: das Jahr auf einen Blick</a></li></ul></div>
+<div><div class="h">Ideen & Ratgeber</div><ul><li><a href="/de/ideen/geburtstagscollage/">Geburtstagscollage: Ideen, die wirklich ankommen</a></li><li><a href="/de/ideen/urlaubscollage/">Urlaubscollage: Reisefotos, die eine Geschichte erzählen</a></li><li><a href="/de/ideen/hochzeitscollage/">Hochzeitscollage: Ideen für den schönsten Tag</a></li><li><a href="/de/ideen/baby-collage-monate/">Baby-Collage: das erste Jahr Monat für Monat</a></li><li><a href="/de/ideen/familiencollage/">Familiencollage: Ideen für Erinnerungen, die verbinden</a></li><li><a href="/de/ideen/haustier-collage/">Haustier-Collage: Ideen für Hund, Katze und Co.</a></li><li><a href="/de/ratgeber/fotocollage-erstellen/">Fotocollage erstellen: Schritt für Schritt</a></li><li><a href="/de/ratgeber/collage-groessen-social-media/">Die richtigen Collage-Größen für Social Media</a></li><li><a href="/de/ratgeber/fotocollage-drucken/">Fotocollage drucken: so wird der Ausdruck scharf</a></li><li><a href="/de/ratgeber/fotos-fuer-collage-auswaehlen/">Fotos für eine Collage auswählen</a></li><li><a href="/de/ratgeber/collage-gestalten-tipps/">Collage gestalten: 10 Tipps für schönere Ergebnisse</a></li></ul></div>
+<div><div class="h">Rechtliches</div><ul>
+<li><a href="/privacy.html">Datenschutzerklärung</a></li>
+<li><a href="/terms.html">Nutzungsbedingungen</a></li>
+<li><a href="mailto:support@asilarslan.com">Support</a></li></ul>
+<p style="margin-top:12px">© 2026 Collage Builder</p>
+<p style="margin-top:8px;max-width:260px;font-size:.82rem">Collage Builder ist eine unabhängige App. Instagram und andere Plattformnamen gehören ihren Inhabern; es besteht keine Verbindung.</p></div>
+</div></footer>
+<div class="sticky-cta"><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.asilarslan.collagebuilder&hl=de&referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dweb-sticky-de" rel="noopener">Collage Builder holen</a></div>
+<script src="/assets/site.js?v=d6187268" defer></script>
+</body>
+</html>
